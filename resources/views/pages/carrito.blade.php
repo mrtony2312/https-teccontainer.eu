@@ -975,17 +975,16 @@
                                                     <td data-title="{{ __('Envío') }}">
                                                         <ul id="shipping_method" class="woocommerce-shipping-methods">
                                                             <li>
-                                                                {{ __('Envío estándar') }}: <span
+                                                                <span id="js-cart-shipping-label">{{ __('Envío gratuito en Italia para pedidos de menos de 1.500 €') }}</span>: <span
                                                                     class="woocommerce-Price-amount amount"><bdi><span
                                                                             class="woocommerce-Price-currencySymbol"
-                                                                            translate="no">&euro;</span><span id="js-cart-shipping-amount">400,00</span></bdi></span>
+                                                                            translate="no">&euro;</span><span id="js-cart-shipping-amount">0,00</span></bdi></span>
                                                             </li>
                                                         </ul>
                                                         <p class="woocommerce-shipping-destination">
-                                                            {{ __('Para Italia, Alemania y España. La entrega con grúa o la instalación se presupuestan aparte: consulte la') }}
-                                                            <a href="{{ route('shop.shipping-policy') }}">{{ __('Política de Envíos') }}</a>. </p>
-
-
+                                                            {{ __('Envío gratuito en Italia para pedidos de menos de 1.500 €. A partir de 1.500 € en Italia, y para Alemania y España: 400 €. La entrega con grúa o la instalación se presupuestan aparte: consulte la') }}
+                                                            <a href="{{ route('shop.shipping-policy') }}">{{ __('Política de Envíos') }}</a>.
+                                                        </p>
 
                                                         <form class="woocommerce-shipping-calculator"
                                                             action="{{ route('shop.carrito') }}" method="post" onsubmit="return false;">
@@ -1435,96 +1434,7 @@
                     <div class="wd-negative-gap elementor-element elementor-element-76b4abf e-flex e-con-boxed e-con e-parent"
                         data-id="76b4abf" data-element_type="container" data-e-type="container">
                         <div class="e-con-inner">
-                            <div class="elementor-element elementor-element-855aa62 wd-width-100 elementor-widget elementor-widget-wd_title"
-                                data-id="855aa62" data-element_type="widget" data-e-type="widget"
-                                data-widget_type="wd_title.default">
-                                <div class="elementor-widget-container">
-                                    <div
-                                        class="title-wrapper wd-set-mb reset-last-child wd-title-color-primary wd-title-style-default wd-title-size-default text-center">
-
-
-                                        <div class="liner-continer">
-                                            <h4 class="woodmart-title-container title wd-fontsize-l">{{ __('You May Be Interested In…') }}</h4>
-                                        </div>
-
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="elementor-element elementor-element-830df00 wd-width-100 elementor-widget elementor-widget-wd_products"
-                                data-id="830df00" data-element_type="widget" data-e-type="widget"
-                                data-widget_type="wd_products.default">
-                                <div class="elementor-widget-container">
-                                    <style id="wd-style-blocks-117-inline-css" data-type="wd-style-blocks-117">
-                                        .wd.wd .wd-947bcea5 {
-                                            --wd-line-count: 1;
-                                        }
-
-                                        .wd.wd .wd-34a257bd {
-                                            pointer-events: auto;
-                                        }
-
-                                        .wd.wd .wd-2d36d2a1 :is(.price, del) {
-                                            color: #242424;
-                                        }
-
-                                        .wd.wd .wd-2d36d2a1 .price del {
-                                            color: #9e9e9e;
-                                        }
-
-                                        .wd.wd .wd-b02becae {
-                                            align-items: center;
-                                            align-content: center;
-                                            flex-wrap: wrap;
-                                            --wd-col-gap: 5px;
-                                            min-height: 25px;
-                                        }
-
-                                        .wd.wd .wd-06832d7b {
-                                            justify-content: space-between;
-                                            padding: 25px;
-                                            top: 0px;
-                                            right: 0px;
-                                            bottom: 0px;
-                                            left: 0px;
-                                            pointer-events: none;
-                                        }
-
-                                        @media (max-width: 1024px) {
-                                            .wd.wd .wd-06832d7b {
-                                                padding: 15px;
-                                            }
-                                        }
-                                    </style>
-
-                                    <div id="carousel-935"
-                                        class="wd-carousel-container  wd-products-element wd-products products wd-loop-builder-on wd-loop-item-wrap-117">
-
-
-                                        <div class="wd-carousel-inner">
-                                            <div class=" wd-carousel wd-grid" data-scroll_per_page="yes"
-                                                style="--wd-col-lg:4;--wd-col-md:3;--wd-col-sm:2;--wd-gap-lg:20px;--wd-gap-sm:10px;">
-                                                <div class="wd-carousel-wrap">
-                                                    @foreach ($suggestedProducts as $product)
-                                                    <div class="wd-carousel-item">
-                                                        @include('partials.product-card', ['product' => $product])
-                                                    </div>
-                                                    @endforeach
-                                                </div>
-                                            </div>
-
-                                            <div class="wd-nav-arrows wd-pos-sep wd-hover-1 wd-icon-1">
-                                                <div class="wd-btn-arrow wd-prev">
-                                                    <div class="wd-arrow-inner"></div>
-                                                </div>
-                                                <div class="wd-btn-arrow wd-next">
-                                                    <div class="wd-arrow-inner"></div>
-                                                </div>
-                                            </div>
-                                        </div>
-
-                                    </div>
-                                </div>
-                            </div>
+                            @include('partials.featured-products', ['products' => $featuredProducts])
                         </div>
                     </div>
                 </div>
@@ -1625,7 +1535,11 @@
                 subtotalEl.textContent = Shop.formatPrice(totals.subtotal);
             }
             if (shippingEl) {
-                shippingEl.textContent = Shop.formatPrice(totals.shipping);
+                Shop.paintShippingAmount(shippingEl, totals.shipping);
+            }
+            var shippingLabel = document.getElementById('js-cart-shipping-label');
+            if (shippingLabel && window.mmShippingLabels) {
+                shippingLabel.textContent = totals.shipping === 0 ? window.mmShippingLabels.freeItaly : window.mmShippingLabels.paid;
             }
             if (totalEl) {
                 totalEl.textContent = Shop.formatPrice(totals.total);

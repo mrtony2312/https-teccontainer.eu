@@ -1,0 +1,481 @@
+@font-face {
+  font-family: 'icomoon';
+  src:  url('fonts/icomoon.eot?8iuoul');
+  src:  url('fonts/icomoon.eot?8iuoul#iefix') format('embedded-opentype'),
+    url('fonts/icomoon.ttf?8iuoul') format('truetype'),
+    url('fonts/icomoon.woff?8iuoul') format('woff'),
+    url('fonts/icomoon.svg?8iuoul#icomoon') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+.omniva-pdp [class^="icon-"], .omniva-pdp [class*=" icon-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'icomoon' !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.omniva-pdp .icon-Package:before {
+  content: "\e989";
+}
+.omniva-pdp .icon-Responsive:before {
+  content: "\e982";
+}
+.omniva-pdp .icon-Optimal:before {
+  content: "\e983";
+}
+.omniva-pdp .icon-Speed:before {
+  content: "\e984";
+}
+.omniva-pdp .icon-Mobile:before {
+  content: "\e985";
+}
+.omniva-pdp .icon-Thunder2:before {
+  content: "\e986";
+}
+.omniva-pdp .icon-Bag:before {
+  content: "\e987";
+}
+.omniva-pdp .icon-ArrowCircleDown:before {
+  content: "\e988";
+}
+.omniva-pdp .icon-Verified .path1:before {
+  content: "\e980";
+  color: rgb(22, 163, 74);
+}
+.omniva-pdp .icon-Verified .path2:before {
+  content: "\e981";
+  margin-left: -1em;
+  color: rgb(242, 242, 242);
+}
+.omniva-pdp .icon-Video:before {
+  content: "\e97f";
+}
+.omniva-pdp .icon-Magnetic:before {
+  content: "\e97b";
+}
+.omniva-pdp .icon-Charging:before {
+  content: "\e97c";
+}
+.omniva-pdp .icon-Fast:before {
+  content: "\e97d";
+}
+.omniva-pdp .icon-Power:before {
+  content: "\e97e";
+}
+.omniva-pdp .icon-Star:before {
+  content: "\e97a";
+}
+.omniva-pdp .icon-Browse:before {
+  content: "\e979";
+}
+.omniva-pdp .icon-LinkinLogo:before {
+  content: "\e974";
+}
+.omniva-pdp .icon-XLogo:before {
+  content: "\e975";
+}
+.omniva-pdp .icon-FacebookLogo:before {
+  content: "\e976";
+}
+.omniva-pdp .icon-InstagramLogo:before {
+  content: "\e977";
+}
+.omniva-pdp .icon-ArrowUpRight:before {
+  content: "\e973";
+}
+.omniva-pdp .icon-LetterEnvelope:before {
+  content: "\e971";
+}
+.omniva-pdp .icon-Phone:before {
+  content: "\e972";
+}
+.omniva-pdp .icon-Search1:before {
+  content: "\e970";
+}
+.omniva-pdp .icon-Newsletter:before {
+  content: "\e96f";
+}
+.omniva-pdp .icon-CheckCircle2:before {
+  content: "\e96b";
+}
+.omniva-pdp .icon-Shipped:before {
+  content: "\e96c";
+}
+.omniva-pdp .icon-Confirm:before {
+  content: "\e96d";
+}
+.omniva-pdp .icon-Location:before {
+  content: "\e96e";
+}
+.omniva-pdp .icon-3D:before {
+  content: "\e96a";
+}
+.omniva-pdp .icon-CheckLight:before {
+  content: "\e962";
+}
+.omniva-pdp .icon-Pen:before {
+  content: "\e963";
+}
+.omniva-pdp .icon-Rocket:before {
+  content: "\e964";
+}
+.omniva-pdp .icon-HearthFill2:before {
+  content: "\e965";
+}
+.omniva-pdp .icon-ArrowRight2:before {
+  content: "\e966";
+}
+.omniva-pdp .icon-Spark:before {
+  content: "\e967";
+}
+.omniva-pdp .icon-Stock:before {
+  content: "\e968";
+}
+.omniva-pdp .icon-Grid2:before {
+  content: "\e969";
+}
+.omniva-pdp .icon-EyeSlice:before {
+  content: "\e961";
+}
+.omniva-pdp .icon-ArrowShortRight:before {
+  content: "\e960";
+}
+.omniva-pdp .icon-BadgePercent:before {
+  content: "\e95c";
+}
+.omniva-pdp .icon-NoteSticky:before {
+  content: "\e95d";
+}
+.omniva-pdp .icon-TruckSide:before {
+  content: "\e95e";
+}
+.omniva-pdp .icon-Gift:before {
+  content: "\e95f";
+}
+.omniva-pdp .icon-Edit:before {
+  content: "\e95b";
+}
+.omniva-pdp .icon-Close2:before {
+  content: "\e95a";
+}
+.omniva-pdp .icon-Box2:before {
+  content: "\e958";
+}
+.omniva-pdp .icon-Truck:before {
+  content: "\e959";
+}
+.omniva-pdp .icon-Trash:before {
+  content: "\e957";
+}
+.omniva-pdp .icon-EyeStroke:before {
+  content: "\e956";
+}
+.omniva-pdp .icon-Compare:before {
+  content: "\e955";
+}
+.omniva-pdp .icon-ShopCart:before {
+  content: "\e950";
+}
+.omniva-pdp .icon-Search2:before {
+  content: "\e951";
+}
+.omniva-pdp .icon-User2:before {
+  content: "\e952";
+}
+.omniva-pdp .icon-StoreFront:before {
+  content: "\e953";
+}
+.omniva-pdp .icon-Hearth2:before {
+  content: "\e954";
+}
+.omniva-pdp .icon-Sidebar:before {
+  content: "\e94f";
+}
+.omniva-pdp .icon-OpenMenu:before {
+  content: "\e94d";
+}
+.omniva-pdp .icon-Filter:before {
+  content: "\e916";
+}
+.omniva-pdp .icon-Grid4Col:before {
+  content: "\e917";
+}
+.omniva-pdp .icon-List:before {
+  content: "\e923";
+}
+.omniva-pdp .icon-Grid2Col:before {
+  content: "\e924";
+}
+.omniva-pdp .icon-Grid3Col:before {
+  content: "\e925";
+}
+.omniva-pdp .icon-Search:before {
+  content: "\e926";
+}
+.omniva-pdp .icon-User:before {
+  content: "\e927";
+}
+.omniva-pdp .icon-CheckSquare .path1:before {
+  content: "\e900";
+  color: rgb(26, 26, 26);
+}
+.omniva-pdp .icon-CheckSquare .path2:before {
+  content: "\e901";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.omniva-pdp .icon-CheckSquare .path3:before {
+  content: "\e902";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.omniva-pdp .icon-Eye:before {
+  content: "\e903";
+}
+.omniva-pdp .icon-Error .path1:before {
+  content: "\e904";
+  color: rgb(228, 101, 101);
+}
+.omniva-pdp .icon-Error .path2:before {
+  content: "\e905";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.omniva-pdp .icon-Error .path3:before {
+  content: "\e906";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.omniva-pdp .icon-Fire .path1:before {
+  content: "\e907";
+  color: rgb(242, 114, 28);
+}
+.omniva-pdp .icon-Fire .path2:before {
+  content: "\e908";
+  margin-left: -1em;
+  color: rgb(234, 85, 19);
+}
+.omniva-pdp .icon-Fire .path3:before {
+  content: "\e909";
+  margin-left: -1em;
+  color: rgb(242, 114, 28);
+}
+.omniva-pdp .icon-Fire .path4:before {
+  content: "\e90a";
+  margin-left: -1em;
+  color: rgb(234, 85, 19);
+}
+.omniva-pdp .icon-Fire .path5:before {
+  content: "\e90b";
+  margin-left: -1em;
+  color: rgb(234, 85, 19);
+}
+.omniva-pdp .icon-Quote:before {
+  content: "\e90c";
+}
+.omniva-pdp .icon-GridView:before {
+  content: "\e90d";
+}
+.omniva-pdp .icon-Close:before {
+  content: "\e90f";
+}
+.omniva-pdp .icon-Fire2:before {
+  content: "\e910";
+}
+.omniva-pdp .icon-Success .path1:before {
+  content: "\e911";
+  color: rgb(145, 194, 131);
+}
+.omniva-pdp .icon-Success .path2:before {
+  content: "\e912";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.omniva-pdp .icon-Success .path3:before {
+  content: "\e913";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.omniva-pdp .icon-CheckCircle:before {
+  content: "\e914";
+}
+.omniva-pdp .icon-CheckCircleStroke:before {
+  content: "\e915";
+}
+.omniva-pdp .icon-HearchStroke:before {
+  content: "\e918";
+}
+.omniva-pdp .icon-ShoppingBag:before {
+  content: "\e919";
+}
+.omniva-pdp .icon-ArrowUpDown:before {
+  content: "\e91a";
+}
+.omniva-pdp .icon-ArrowRight:before {
+  content: "\e91b";
+}
+.omniva-pdp .icon-ArrowLeft:before {
+  content: "\e928";
+}
+.omniva-pdp .icon-ArrowUp:before {
+  content: "\e929";
+}
+.omniva-pdp .icon-ArrowDown:before {
+  content: "\e92a";
+}
+.omniva-pdp .icon-Shield .path1:before {
+  content: "\e91c";
+  color: rgb(186, 190, 203);
+}
+.omniva-pdp .icon-Shield .path2:before {
+  content: "\e91d";
+  margin-left: -1em;
+  color: rgb(158, 163, 178);
+}
+.omniva-pdp .icon-Shield .path3:before {
+  content: "\e91e";
+  margin-left: -1em;
+  color: rgb(230, 235, 241);
+}
+.omniva-pdp .icon-Shield .path4:before {
+  content: "\e91f";
+  margin-left: -1em;
+  color: rgb(200, 207, 214);
+}
+.omniva-pdp .icon-Shield .path5:before {
+  content: "\e920";
+  margin-left: -1em;
+  color: rgb(236, 20, 34);
+}
+.omniva-pdp .icon-Shield .path6:before {
+  content: "\e921";
+  margin-left: -1em;
+  color: rgb(198, 12, 30);
+}
+.omniva-pdp .icon-Shield .path7:before {
+  content: "\e922";
+  margin-left: -1em;
+  color: rgb(158, 163, 178);
+}
+.omniva-pdp .icon-Thunder:before {
+  content: "\e92d";
+}
+.omniva-pdp .icon-ArrowCaretRightShape:before {
+  content: "\e92e";
+}
+.omniva-pdp .icon-ArrowCaretLeftShape:before {
+  content: "\e92f";
+}
+.omniva-pdp .icon-ArrowRightV2:before {
+  content: "\e930";
+}
+.omniva-pdp .icon-ArrowCaretDown:before {
+  content: "\e90e";
+}
+.omniva-pdp .icon-ArrowCaretLeft:before {
+  content: "\e931";
+}
+.omniva-pdp .icon-ArrowCaretRight:before {
+  content: "\e932";
+}
+.omniva-pdp .icon-ArrowCaretUp:before {
+  content: "\e92b";
+}
+.omniva-pdp .icon-Box:before {
+  content: "\e933";
+}
+.omniva-pdp .icon-Return:before {
+  content: "\e934";
+}
+.omniva-pdp .icon-Chating:before {
+  content: "\e935";
+}
+.omniva-pdp .icon-Credit:before {
+  content: "\e936";
+}
+.omniva-pdp .icon-Facebook:before {
+  content: "\e937";
+}
+.omniva-pdp .icon-X:before {
+  content: "\e938";
+}
+.omniva-pdp .icon-Pinterest:before {
+  content: "\e939";
+}
+.omniva-pdp .icon-Tiktok:before {
+  content: "\e93a";
+}
+.omniva-pdp .icon-Telegram:before {
+  content: "\e93b";
+}
+.omniva-pdp .icon-WhatsApp:before {
+  content: "\e93c";
+}
+.omniva-pdp .icon-Letter:before {
+  content: "\e93d";
+}
+.omniva-pdp .icon-QuoteStroke:before {
+  content: "\e93e";
+}
+.omniva-pdp .icon-Plus:before {
+  content: "\e93f";
+}
+.omniva-pdp .icon-Minus:before {
+  content: "\e92c";
+}
+.omniva-pdp .icon-Instagram:before {
+  content: "\e940";
+}
+.omniva-pdp .icon-X2:before {
+  content: "\e941";
+}
+.omniva-pdp .icon-Tiktok2:before {
+  content: "\e942";
+}
+.omniva-pdp .icon-Pinterest2:before {
+  content: "\e943";
+}
+.omniva-pdp .icon-Instagram2:before {
+  content: "\e944";
+}
+.omniva-pdp .icon-Star2:before {
+  content: "\e945";
+}
+.omniva-pdp .icon-ArrowRightUp:before {
+  content: "\e946";
+}
+.omniva-pdp .icon-Facebook2:before {
+  content: "\e947";
+}
+.omniva-pdp .icon-CheckHaftCircle:before {
+  content: "\e948";
+}
+.omniva-pdp .icon-DotLocation:before {
+  content: "\e949";
+}
+.omniva-pdp .icon-ShipDrive:before {
+  content: "\e94a";
+}
+.omniva-pdp .icon-CopterPack:before {
+  content: "\e94b";
+}
+.omniva-pdp .icon-MoneyReturn:before {
+  content: "\e94c";
+}
+.omniva-pdp .icon-Checked:before {
+  content: "\e94e";
+}
+.omniva-pdp .icon-ArrowDownV2:before {
+  content: "\e978";
+}

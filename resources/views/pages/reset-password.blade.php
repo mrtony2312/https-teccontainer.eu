@@ -35,19 +35,19 @@
                         <input type="hidden" name="token" value="{{ $token }}">
 
                         <p class="woocommerce-form-row form-row form-row-wide">
-                            <label for="email">{{ __('Correo electrónico&nbsp;') }}<span class="required" aria-hidden="true">*</span></label>
+                            <label for="email">{{ __('Correo electrónico') }}<span class="required" aria-hidden="true">*</span></label>
                             <input class="woocommerce-Input woocommerce-Input--text input-text" type="email"
                                 name="email" id="email" value="{{ old('email', $email) }}" required autocomplete="email" />
                         </p>
 
                         <p class="woocommerce-form-row form-row form-row-wide">
-                            <label for="password">{{ __('Nueva contraseña&nbsp;') }}<span class="required" aria-hidden="true">*</span></label>
+                            <label for="password">{{ __('Nueva contraseña') }}<span class="required" aria-hidden="true">*</span></label>
                             <input class="woocommerce-Input woocommerce-Input--text input-text" type="password"
                                 name="password" id="password" required autocomplete="new-password" />
                         </p>
 
                         <p class="woocommerce-form-row form-row form-row-wide">
-                            <label for="password_confirmation">{{ __('Confirmar contraseña&nbsp;') }}<span class="required" aria-hidden="true">*</span></label>
+                            <label for="password_confirmation">{{ __('Confirmar contraseña') }}<span class="required" aria-hidden="true">*</span></label>
                             <input class="woocommerce-Input woocommerce-Input--text input-text" type="password"
                                 name="password_confirmation" id="password_confirmation" required autocomplete="new-password" />
                         </p>

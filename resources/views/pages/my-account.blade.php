@@ -133,7 +133,7 @@
 
                                     <p
                                         class="woocommerce-FormRow woocommerce-FormRow--wide form-row form-row-wide form-row-username">
-                                        <label for="username">{{ __('Nombre de usuario o correo electrónico&nbsp;') }}<span
+                                        <label for="username">{{ __('Nombre de usuario o correo electrónico') }}<span
                                                 class="required" aria-hidden="true">*</span><span
                                                 class="screen-reader-text">{{ __('Obligatorio') }}</span></label>
                                         <input type="email"
@@ -142,7 +142,7 @@
                                     </p>
                                     <p
                                         class="woocommerce-FormRow woocommerce-FormRow--wide form-row form-row-wide form-row-password">
-                                        <label for="password">{{ __('Contraseña&nbsp;') }}<span class="required"
+                                        <label for="password">{{ __('Contraseña') }}<span class="required"
                                                 aria-hidden="true">*</span><span
                                                 class="screen-reader-text">{{ __('Obligatorio') }}</span></label>
                                         <input class="woocommerce-Input woocommerce-Input--text input-text"
@@ -188,7 +188,7 @@
 
                                     <p
                                         class="woocommerce-form-row woocommerce-form-row--wide form-row form-row-wide">
-                                        <label for="reg_name">{{ __('Nombre completo&nbsp;') }}<span
+                                        <label for="reg_name">{{ __('Nombre completo') }}<span
                                                 class="required" aria-hidden="true">*</span><span
                                                 class="screen-reader-text">{{ __('Obligatorio') }}</span></label>
                                         <input type="text"
@@ -199,7 +199,7 @@
 
                                     <p
                                         class="woocommerce-form-row woocommerce-form-row--wide form-row form-row-wide">
-                                        <label for="reg_email">{{ __('Dirección de correo electrónico&nbsp;') }}<span
+                                        <label for="reg_email">{{ __('Dirección de correo electrónico') }}<span
                                                 class="required" aria-hidden="true">*</span><span
                                                 class="screen-reader-text">{{ __('Obligatorio') }}</span></label>
                                         <input type="email"
@@ -210,7 +210,7 @@
 
                                     <p
                                         class="woocommerce-form-row woocommerce-form-row--wide form-row form-row-wide">
-                                        <label for="reg_password">{{ __('Contraseña&nbsp;') }}<span
+                                        <label for="reg_password">{{ __('Contraseña') }}<span
                                                 class="required" aria-hidden="true">*</span><span
                                                 class="screen-reader-text">{{ __('Obligatorio') }}</span></label>
                                         <input type="password"

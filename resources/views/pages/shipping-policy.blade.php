@@ -44,9 +44,8 @@
 
 									<h3>{{ __('Plazos de entrega') }}</h3>
 									<ul>
-										<li><strong>{{ __('Tiempo de preparación del pedido:') }}</strong> {{ __('de 1 a 3 días laborables, a partir de la confirmación del pago.') }}</li>
-										<li><strong>{{ __('Tiempo de transporte:') }}</strong> {{ __('de 3 a 7 días laborables después de la entrega al transportista.') }}</li>
-										<li><strong>{{ __('Tiempo total estimado:') }}</strong> {{ __('de 4 a 10 días laborables, suma de la preparación y del transporte.') }}</li>
+										<li><strong>{{ __('Italia:') }}</strong> {{ __('entrega estimada de 3 a 5 días.') }}</li>
+										<li><strong>{{ __('Alemania y España:') }}</strong> {{ __('entrega estimada de 4 a 10 días laborables.') }}</li>
 									</ul>
 									<p>{{ __('Estos plazos son estimaciones y no constituyen una garantía absoluta: pueden variar en función de:') }}</p>
 									<ul>
@@ -57,14 +56,14 @@
 									</ul>
 
 									<h3>{{ __('Gastos de envío') }}</h3>
-									<p>{{ __('El envío estándar tiene un coste de') }} <strong>400 €</strong> {{ __('para los pedidos destinados a Italia, Alemania y España, salvo condiciones comerciales específicas indicadas expresamente en la ficha del producto. El coste de envío aplicable se muestra siempre claramente en el carrito, antes de la confirmación del pedido, y nunca se añade por sorpresa en un paso posterior.') }}</p>
+									<p>{{ __('El envío estándar es gratuito en Italia para los pedidos de menos de 1.500 €. A partir de 1.500 € con destino a Italia, y para Alemania y España, el envío estándar tiene un coste de 400 €. El coste aplicable se muestra siempre en el carrito antes de confirmar el pedido.') }}</p>
 									<p>{{ __('Recibirá el número de seguimiento en cuanto el paquete se entregue al transportista.') }}</p>
 									<p>{{ __('La entrega se realiza en la dirección indicada en el momento del pedido. Es responsabilidad del cliente asegurarse de que alguien esté presente para la recepción, en particular para bultos voluminosos o pesados.') }}</p>
 
 									<h3>{{ __('Entrega con grúa e instalación') }}</h3>
 									<p>{{ __('La tarifa de envío estándar indicada arriba') }} <strong>{{ __('no incluye') }}</strong> {{ __('la eventual entrega con grúa ni la instalación del producto. Estos dos servicios son distintos del envío estándar:') }}</p>
 									<ul>
-										<li><strong>{{ __('Envío estándar:') }}</strong> {{ __('entrega del producto embalado en la dirección indicada, al coste fijo indicado arriba.') }}</li>
+										<li><strong>{{ __('Envío estándar:') }}</strong> {{ __('gratuito en Italia para pedidos de menos de 1.500 €. A partir de 1.500 € en Italia, y para Alemania y España, entrega del producto embalado por 400 €.') }}</li>
 										<li><strong>{{ __('Entrega con grúa:') }}</strong> {{ __('necesaria para algunos productos voluminosos o para accesos difíciles; disponible bajo presupuesto personalizado, calculado según la ciudad, la dirección y las condiciones de acceso.') }}</li>
 										<li><strong>{{ __('Instalación:') }}</strong> {{ __('servicio opcional, disponible bajo presupuesto personalizado según el producto y el lugar de instalación.') }}</li>
 									</ul>

@@ -27,6 +27,7 @@ class StoreOrderRequest extends FormRequest
             // Other destinations require a custom quote via customer service
             // and cannot complete checkout here.
             'billing_country' => ['required', 'string', 'size:2', 'in:IT,DE,ES'],
+            'destination_country' => ['nullable', 'string', 'size:2', 'in:IT,DE,ES'],
             'billing_address_1' => ['required', 'string', 'max:190'],
             'billing_address_2' => ['nullable', 'string', 'max:190'],
             'billing_postcode' => ['required', 'string', 'max:20'],

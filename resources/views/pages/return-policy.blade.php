@@ -40,6 +40,7 @@
 										<h2>{{ __('1. Objeto') }}</h2>
 										<p>{{ __('La presente Política de Devoluciones y Reembolsos regula las condiciones aplicables a las devoluciones, cambios y reembolsos de los productos adquiridos a través del sitio web') }} <strong><a
 													href="../">{{ __('https://teccontainer.eu') }}</a></strong>{{ __(', de conformidad con la normativa italiana y europea en materia de protección de los consumidores.') }}</p>
+										<p>{{ __('El envío estándar es gratuito en Italia para los pedidos de menos de 1.500 €. A partir de 1.500 € con destino a Italia, y para Alemania y España, el envío estándar tiene un coste de 400 €.') }}</p>
 										<h2>{{ __('2. Derecho de desistimiento') }}</h2>
 										<p>{{ __('De acuerdo con el') }} <strong>{{ __('Decreto Legislativo 206/2005 (Codice del Consumo)') }}</strong>{{ __(', el consumidor dispone de un plazo de') }} <strong>{{ __('14 días naturales') }}</strong> {{ __('desde la recepción del pedido para ejercer su derecho de desistimiento sin necesidad de justificar su decisión.') }}</p>
 										<p>{{ __('Para ejercer este derecho, deberá comunicar su decisión mediante un correo electrónico a:') }}</p>

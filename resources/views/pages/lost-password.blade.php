@@ -80,7 +80,7 @@
 
 								<p>{{ __('¿Perdiste tu contraseña? Por favor, introduce tu nombre de usuario o correo electrónico. Recibirás un enlace para crear una contraseña nueva por correo electrónico.') }} </p>
 								<p class="woocommerce-form-row woocommerce-form-row--first form-row form-row-first">
-									<label for="user_login">{{ __('Nombre de usuario o correo electrónico&nbsp;') }}<span
+									<label for="user_login">{{ __('Nombre de usuario o correo electrónico') }}<span
 											class="required" aria-hidden="true">*</span><span
 											class="screen-reader-text">{{ __('Obligatorio') }}</span></label>
 									<input class="woocommerce-Input woocommerce-Input--text input-text" type="text"

@@ -7,7 +7,7 @@
 
     var CART_KEY = 'shop_cart_v1';
     var FAV_KEY = 'shop_favorites_v1';
-    var ROUTES = { cart: '/carrito', checkout: '/finalizar-compra' };
+    var ROUTES = window.mmRoutes || { cart: '/carrito', checkout: '/finalizar-compra' };
 
     function readJSON(key, fallback) {
         try {
@@ -97,14 +97,22 @@
         writeCart([]);
     }
 
-    /* Flat standard-shipping rate for the three countries currently served
-       (Italy, Germany, Spain) — see resources/views/pages/shipping-policy.blade.php.
-       Crane delivery / installation are quoted separately and are not part
-       of this estimate. The server recomputes this independently in
-       OrderController and does not trust any client-supplied total. */
-    var STANDARD_SHIPPING_RATE = 400;
+    /* Italy is free under 1,500 EUR. From that amount, and for Germany and
+       Spain, shipping is 400 EUR. The server recomputes this and ignores the client total. */
+    var FREE_ITALY_UNDER = 1500;
+    var STANDARD_SHIPPING = 400;
 
-    function totals(items) {
+    function shippingFor(country, subtotal) {
+        var code = String(country || 'IT').toUpperCase();
+
+        if (code === 'IT' && subtotal < FREE_ITALY_UNDER) {
+            return 0;
+        }
+
+        return STANDARD_SHIPPING;
+    }
+
+    function totals(items, country) {
         items = items || readCart();
         var count = 0;
         var subtotal = 0;
@@ -115,7 +123,7 @@
         });
 
         subtotal = Math.round(subtotal * 100) / 100;
-        var shipping = count > 0 ? STANDARD_SHIPPING_RATE : 0;
+        var shipping = count > 0 ? shippingFor(country, subtotal) : 0;
 
         return {
             count: count,
@@ -123,6 +131,28 @@
             shipping: shipping,
             total: Math.round((subtotal + shipping) * 100) / 100,
         };
+    }
+
+    function paintShippingAmount(amountEl, shipping) {
+        if (!amountEl) {
+            return;
+        }
+
+        var symbol = amountEl.parentElement ? amountEl.parentElement.querySelector('.woocommerce-Price-currencySymbol') : null;
+        var freeWord = (window.mmShippingLabels && window.mmShippingLabels.freeWord) || 'Gratuito';
+
+        if (shipping === 0) {
+            amountEl.textContent = freeWord;
+            if (symbol) {
+                symbol.style.display = 'none';
+            }
+            return;
+        }
+
+        amountEl.textContent = formatPrice(shipping);
+        if (symbol) {
+            symbol.style.display = '';
+        }
     }
 
     function readFavorites() {
@@ -360,7 +390,7 @@
 
     function deliveryEstimateHtml(modifierClass) {
         var labels = window.mmDeliveryLabels || {
-            shipping: '✅ Envío a Italia, Alemania y España · 400 €',
+            shipping: '✅ Envío gratuito en Italia para pedidos de menos de 1.500 € · 400 € a partir de ese importe y hacia Alemania y España',
             estimate: '📦 Entrega estimada: entre el',
             and: 'y el',
         };
@@ -402,6 +432,8 @@
         removeFromCart: removeFromCart,
         clearCart: clearCart,
         totals: totals,
+        shippingFor: shippingFor,
+        paintShippingAmount: paintShippingAmount,
         readFavorites: readFavorites,
         isFavorite: isFavorite,
         toggleFavorite: toggleFavorite,
@@ -518,7 +550,7 @@
                 }
             }
             addToCart(buyProduct, buyQty);
-            window.location.href = ROUTES.checkout;
+            window.location.href = buyNowBtn.getAttribute('href') || ROUTES.checkout;
             return;
         }
 

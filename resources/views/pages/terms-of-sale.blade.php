@@ -107,15 +107,11 @@
 										</ol>
 										<p class="isSelectedEnd">{{ __('Tras la confirmación del pedido, el cliente recibirá un correo electrónico con el resumen de la compra.') }}</p>
 										<h2>{{ __('7. Formas de pago') }}</h2>
-										<p class="isSelectedEnd">{{ __('El sitio web podrá aceptar, entre otros, los siguientes medios de pago:') }}</p>
+										<p class="isSelectedEnd">{{ __('El único medio de pago aceptado es la transferencia bancaria.') }}</p>
 										<ul data-spread="false">
-											<li>{{ __('Tarjetas de crédito y débito.') }}</li>
 											<li>{{ __('Transferencia bancaria.') }}</li>
-											<li>{{ __('PayPal.') }}</li>
-											<li>{{ __('Stripe.') }}</li>
-											<li>{{ __('Otros métodos disponibles durante el proceso de compra.') }}</li>
 										</ul>
-										<p class="isSelectedEnd">{{ __('El pago se realizará mediante plataformas seguras que garantizan la protección de los datos financieros del cliente.') }}</p>
+										<p class="isSelectedEnd">{{ __('El pago se realiza por transferencia bancaria. Los datos bancarios se envían por correo electrónico al finalizar el pedido.') }}</p>
 										<h2>{{ __('8. Envíos') }}</h2>
 										<p class="isSelectedEnd">{{ __('Los pedidos se entregarán en la dirección indicada por el cliente.') }}</p>
 										<p class="isSelectedEnd">{{ __('Los plazos de entrega son orientativos y pueden variar según:') }}</p>
@@ -126,8 +122,8 @@
 											<li>{{ __('Circunstancias excepcionales.') }}</li>
 										</ul>
 										<p class="isSelectedEnd">{{ __('El riesgo sobre los productos se transmitirá al consumidor en el momento de la entrega.') }}</p>
-										<p class="isSelectedEnd">{{ __('El envío estándar a Italia, Alemania y España tiene un coste de 400 €, salvo que se indique una condición comercial distinta en la ficha del producto. Este coste se muestra siempre en el carrito antes de confirmar el pedido. La entrega con grúa y la instalación no están incluidas en el envío estándar: contáctenos para recibir un presupuesto personalizado según la ciudad, la dirección y las condiciones de acceso.') }}</p>
-										<p class="isSelectedEnd">{{ __('El tiempo total estimado de entrega es de 4 a 10 días laborables: de 1 a 3 días laborables de preparación desde la confirmación del pago y de 3 a 7 días laborables de transporte.') }}</p>
+										<p class="isSelectedEnd">{{ __('El envío estándar es gratuito en Italia para los pedidos de menos de 1.500 €. A partir de 1.500 € con destino a Italia, y para Alemania y España, el envío estándar tiene un coste de 400 €, salvo que se indique una condición comercial distinta en la ficha del producto. Este coste se muestra siempre en el carrito antes de confirmar el pedido. La entrega con grúa y la instalación no están incluidas en el envío estándar: contáctenos para recibir un presupuesto personalizado según la ciudad, la dirección y las condiciones de acceso.') }}</p>
+										<p class="isSelectedEnd">{{ __('La entrega estimada en Italia es de 3 a 5 días.') }}</p>
 										<h2>{{ __('9. Recepción del pedido') }}</h2>
 										<p class="isSelectedEnd">{{ __('El cliente deberá comprobar el estado del pedido en el momento de la entrega.') }}</p>
 										<p class="isSelectedEnd">{{ __('Si detecta daños visibles o incidencias en el embalaje, deberá hacerlo constar en el albarán del transportista y comunicarlo al vendedor en un plazo máximo de 48 horas.') }}</p>

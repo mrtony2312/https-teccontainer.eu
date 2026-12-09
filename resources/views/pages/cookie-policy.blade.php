@@ -138,9 +138,6 @@
 												<p>{{ __('YouTube.') }}</p>
 											</li>
 											<li>
-												<p>{{ __('Stripe o plataformas de pago.') }}</p>
-											</li>
-											<li>
 												<p>{{ __('Empresas de chat en línea.') }}</p>
 											</li>
 										</ul>

@@ -404,14 +404,29 @@ class ShopController extends Controller
 
     public function carrito(string $locale, string $cartSegment): View
     {
-        $suggestedProducts = Product::query()->with('category')->inRandomOrder()->limit(4)->get();
+        $featuredProducts = $this->featuredProductSelection($locale);
 
-        return view('pages.carrito', compact('suggestedProducts'));
+        return view('pages.carrito', compact('featuredProducts'));
     }
 
     public function checkout(string $locale, string $checkoutSegment): View
     {
-        return view('pages.checkout');
+        $featuredProducts = $this->featuredProductSelection($locale);
+
+        return view('pages.checkout', compact('featuredProducts'));
+    }
+
+    private function featuredProductSelection(string $locale, int $limit = 12): Collection
+    {
+        return Product::query()
+            ->with('category')
+            ->listedInLocale($locale)
+            ->whereHas('category', fn (Builder $query) => $query->where('is_visible', true))
+            ->orderByRaw('featured_position IS NULL')
+            ->orderBy('featured_position')
+            ->orderBy('id')
+            ->limit($limit)
+            ->get();
     }
 
     public function orderConfirmation(string $locale, string $checkoutSegment, string $orderConfirmationSegment, string $orderNumber): View

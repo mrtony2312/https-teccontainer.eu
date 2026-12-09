@@ -7,6 +7,7 @@ use App\Mail\OrderAdminNotificationMail;
 use App\Mail\OrderConfirmationMail;
 use App\Models\Order;
 use App\Models\Product;
+use App\Support\GoogleShoppingFeed;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\DB;
@@ -42,11 +43,10 @@ class OrderController extends Controller
         });
 
         $subtotal = round((float) $lines->sum('line_total'), 2);
-        // Flat standard-shipping rate for Italy, Germany and Spain — the only
-        // destinations StoreOrderRequest currently allows at checkout. Crane
-        // delivery and installation are quoted separately by customer service
-        // and are not part of this total.
-        $shipping = 400.0;
+        // Italy is free under 1,500 EUR of merchandise. From that amount, and
+        // for Germany and Spain, the flat rate applies. Crane delivery is extra.
+        $destination = strtoupper((string) ($data['destination_country'] ?? $data['billing_country']));
+        $shipping = GoogleShoppingFeed::amountForCountry($destination, $subtotal);
         $total = round($subtotal + $shipping, 2);
 
         $order = DB::transaction(function () use ($data, $lines, $subtotal, $shipping, $total) {

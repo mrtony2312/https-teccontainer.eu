@@ -2488,6 +2488,12 @@
         min-height: 30px;
     }
 
+    .mm-top-bar-shipping {
+        margin: 0 auto 0 0;
+        color: #ffffff;
+        font-weight: 600;
+    }
+
     .mm-top-bar-label {
         text-transform: uppercase;
         letter-spacing: 0.04em;
@@ -2530,7 +2536,14 @@
     @media (max-width: 480px) {
         .mm-top-bar-inner {
             justify-content: center;
+            flex-wrap: wrap;
             padding: 6px 12px;
+        }
+
+        .mm-top-bar-shipping {
+            margin: 0;
+            width: 100%;
+            text-align: center;
         }
 
         .mm-top-bar-label {

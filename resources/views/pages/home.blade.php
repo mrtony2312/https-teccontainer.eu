@@ -39,7 +39,7 @@
                                     </h1>
 
                                     <p class="mm-hero-stat">
-                                        {{ __('Desde') }} <strong>149 €</strong> {{ __('· Entrega en') }} <strong>{{ __('4-10 días laborables') }}</strong> {{ __('en Italia, Alemania y España') }}
+                                        {{ __('Desde') }} <strong>149 €</strong> {{ __('· Entrega en') }} <strong>{{ __('3 a 5 días') }}</strong> {{ __('en Italia') }}
                                     </p>
 
                                     <div class="mm-badges-row">
@@ -232,21 +232,7 @@
                                         href={{ asset('/wp-content/themes/woodmart/css/parts/woo-opt-stretch-cont-predefined8833.css') }}
                                         type="text/css" media="all" />
                                     <div class="wd-products-element">
-
-
-
-
-                                        <div class="products wd-products pagination-links grid-columns-6 elements-grid grid-masonry wd-grid-f-col wd-loop-builder-off wd-stretch-cont-lg wd-products-with-bg"
-                                            data-paged="1"
-                                            data-atts="{&quot;speed&quot;:null,&quot;slides_per_view&quot;:null,&quot;wrap&quot;:null,&quot;autoplay&quot;:null,&quot;autoheight&quot;:null,&quot;hide_pagination_control&quot;:null,&quot;dynamic_pagination_control&quot;:null,&quot;hide_prev_next_buttons&quot;:null,&quot;carousel_arrows_position&quot;:null,&quot;hide_scrollbar&quot;:null,&quot;scroll_per_page&quot;:null,&quot;center_mode&quot;:null,&quot;carousel_sync&quot;:null,&quot;sync_parent_id&quot;:null,&quot;sync_child_id&quot;:null,&quot;sync_group_id&quot;:null,&quot;scroll_carousel_init&quot;:null,&quot;disable_overflow_carousel&quot;:null,&quot;include&quot;:null,&quot;orderby&quot;:&quot;rand&quot;,&quot;meta_key&quot;:null,&quot;ajax_recently_viewed&quot;:null,&quot;pagination&quot;:&quot;links&quot;,&quot;pagination_arrows_position&quot;:null,&quot;items_per_page&quot;:24,&quot;list_spacing&quot;:null,&quot;columns&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:6,&quot;sizes&quot;:[]},&quot;products_masonry&quot;:&quot;&quot;,&quot;products_different_sizes&quot;:&quot;&quot;,&quot;product_quantity&quot;:&quot;&quot;,&quot;product_hover&quot;:&quot;standard&quot;,&quot;product_custom_hover&quot;:null,&quot;sale_countdown&quot;:&quot;1&quot;,&quot;stretch_product&quot;:&quot;1&quot;,&quot;stock_progress_bar&quot;:&quot;0&quot;,&quot;highlighted_products&quot;:&quot;0&quot;,&quot;products_divider&quot;:null,&quot;products_bordered_grid&quot;:&quot;&quot;,&quot;products_bordered_grid_style&quot;:null,&quot;products_with_background&quot;:&quot;1&quot;,&quot;products_shadow&quot;:&quot;0&quot;,&quot;img_size&quot;:&quot;large&quot;,&quot;img_size_custom&quot;:null,&quot;grid_gallery_control&quot;:null,&quot;grid_gallery_enable_arrows&quot;:null,&quot;elementor&quot;:true,&quot;force_not_ajax&quot;:&quot;no&quot;}"
-                                            data-source="shortcode" data-columns="6"
-                                            style="--wd-col-lg:6;--wd-col-md:4;--wd-col-sm:2;--wd-gap-lg:20px;--wd-gap-sm:10px;">
-
-                                            @foreach ($featuredProducts as $product)
-                                                @include('partials.product-card', ['product' => $product])
-                                            @endforeach
-
-                                        </div>
+                                        @include('partials.featured-products', ['products' => $featuredProducts, 'title' => ''])
 
                                         @include('partials.pagination', ['paginator' => $featuredProducts])
 
@@ -291,7 +277,7 @@
                                                 </svg>
                                             </div>
                                             <h3>{{ __('Envío a Italia, Alemania y España') }}</h3>
-                                            <p>{{ __('Envío estándar a 400 € a estos tres países. Entrega con grúa e instalación disponibles mediante presupuesto personalizado.') }}</p>
+                                            <p>{{ __('Envío gratuito en Italia para pedidos de menos de 1.500 €. A partir de 1.500 € en Italia, y para Alemania y España, el envío estándar cuesta 400 €. Entrega con grúa e instalación disponibles mediante presupuesto personalizado.') }}</p>
                                         </div>
 
                                         <div class="mm-why-card">
@@ -594,12 +580,12 @@
 
                                         <details class="mm-faq-item">
                                             <summary>{{ __('¿Cuánto tarda en llegar mi pedido?') }}</summary>
-                                            <p>{{ __('El tiempo total estimado de entrega es de 4 a 10 días laborables: de 1 a 3 días laborables de preparación desde la confirmación del pago y de 3 a 7 días laborables de transporte. Estos plazos son estimaciones y pueden variar según la disponibilidad del producto, el destino, el volumen y el peso del pedido, y circunstancias excepcionales. Recibirá el número de seguimiento en cuanto el paquete se entregue al transportista.') }}</p>
+                                            <p>{{ __('La entrega estimada en Italia es de 3 a 5 días. Estos plazos son estimaciones y pueden variar según la disponibilidad del producto, la zona de destino, el volumen y el peso del pedido, y circunstancias excepcionales. Recibirá el número de seguimiento en cuanto el paquete se entregue al transportista.') }}</p>
                                         </details>
 
                                         <details class="mm-faq-item">
                                             <summary>{{ __('¿Cuánto cuesta el envío?') }}</summary>
-                                            <p>{{ __('El envío estándar a Italia, Alemania y España tiene un coste de 400 €, salvo que se indique una condición comercial distinta en la ficha del producto. Este coste se muestra siempre en el carrito antes de confirmar el pedido. La entrega con grúa y la instalación no están incluidas en el envío estándar: contáctenos para recibir un presupuesto personalizado según la ciudad, la dirección y las condiciones de acceso.') }}</p>
+                                            <p>{{ __('El envío estándar es gratuito en Italia para los pedidos de menos de 1.500 €. A partir de 1.500 € con destino a Italia, y para Alemania y España, el envío estándar tiene un coste de 400 €, salvo que se indique una condición comercial distinta en la ficha del producto. Este coste se muestra siempre en el carrito antes de confirmar el pedido. La entrega con grúa y la instalación no están incluidas en el envío estándar: contáctenos para recibir un presupuesto personalizado según la ciudad, la dirección y las condiciones de acceso.') }}</p>
                                         </details>
 
                                         <details class="mm-faq-item">
@@ -609,7 +595,7 @@
 
                                         <details class="mm-faq-item">
                                             <summary>{{ __('¿Qué métodos de pago aceptan?') }}</summary>
-                                            <p>{{ __('Aceptamos varios métodos de pago seguros, entre ellos tarjetas de crédito y débito, PayPal, Stripe y otros sistemas disponibles durante el proceso de compra. Todas las transacciones se realizan mediante plataformas de pago seguras.') }}</p>
+                                            <p>{{ __('El único método de pago disponible es la transferencia bancaria. Recibirá los datos bancarios por correo electrónico al finalizar el pedido.') }}</p>
                                         </details>
 
                                         <details class="mm-faq-item">

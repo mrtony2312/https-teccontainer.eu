@@ -45,35 +45,16 @@
 										<p>{{ __('Todos los precios publicados en el Sitio Web se expresan en') }} <strong>{{ __('euros (€)') }}</strong>.</p>
 										<p>{{ __('Salvo indicación expresa en contrario, los precios incluyen el Impuesto sobre el Valor Añadido (IVA) aplicable conforme a la legislación italiana.') }}</p>
 										<h2>{{ __('3. Formas de pago aceptadas') }}</h2>
-										<p>{{ __('Para facilitar las compras, el Sitio Web podrá ofrecer uno o varios de los siguientes métodos de pago:') }}</p>
+										<p>{{ __('El único método de pago disponible en el Sitio Web es la transferencia bancaria.') }}</p>
 										<ul>
-											<li>
-												<p>{{ __('Tarjetas de crédito y débito (Visa, Mastercard u otras compatibles).') }}
-												</p>
-											</li>
-											<li>
-												<p>{{ __('PayPal.') }}</p>
-											</li>
-											<li>
-												<p>{{ __('Stripe.') }}</p>
-											</li>
 											<li>
 												<p>{{ __('Transferencia bancaria.') }}</p>
 											</li>
-											<li>
-												<p>{{ __('Apple Pay (cuando esté disponible).') }}</p>
-											</li>
-											<li>
-												<p>{{ __('Google Pay (cuando esté disponible).') }}</p>
-											</li>
-											<li>
-												<p>{{ __('Otros métodos de pago que puedan incorporarse en el futuro.') }}</p>
-											</li>
 										</ul>
-										<p>{{ __('Únicamente aparecerán durante el proceso de compra los métodos de pago disponibles para el cliente.') }}</p>
+										<p>{{ __('Durante el proceso de compra solo se muestra la transferencia bancaria. Los datos bancarios se envían por correo electrónico al finalizar el pedido.') }}</p>
 										<h2>{{ __('4. Seguridad de los pagos') }}</h2>
-										<p>{{ __('Todos los pagos se procesan mediante plataformas de pago seguras que utilizan protocolos de cifrado SSL/TLS y cumplen con los estándares internacionales de seguridad para la protección de la información financiera.') }}</p>
-										<p>{{ __('Tec Container Srl no almacena ni tiene acceso a los datos completos de las tarjetas bancarias utilizadas por los clientes.') }}</p>
+										<p>{{ __('El sitio web utiliza una conexión cifrada SSL/TLS. El pago se realiza por transferencia bancaria, fuera de las plataformas de tarjeta.') }}</p>
+										<p>{{ __('El pago se realiza por transferencia bancaria. Tec Container Srl no solicita ni almacena datos de tarjetas bancarias.') }}</p>
 										<h2>{{ __('5. Confirmación del pago') }}</h2>
 										<p>{{ __('El pedido se considerará confirmado una vez que el pago haya sido autorizado y validado correctamente.') }}</p>
 										<p>{{ __('El cliente recibirá un correo electrónico con la confirmación de su pedido.') }}
@@ -83,7 +64,7 @@
 										<p>{{ __('Con el fin de garantizar la seguridad de las transacciones, Tec Container Srl podrá realizar verificaciones adicionales cuando existan indicios de fraude o uso indebido de los medios de pago.') }}</p>
 										<p>{{ __('En estos casos, podrá solicitar documentación adicional o cancelar el pedido si no es posible verificar la legitimidad de la operación.') }}</p>
 										<h2>{{ __('7. Pago rechazado') }}</h2>
-										<p>{{ __('Si una entidad financiera rechaza el pago, el pedido no será aceptado y el cliente será informado para que pueda utilizar otro método de pago.') }}</p>
+										<p>{{ __('Si no recibimos la transferencia, el pedido no se preparará y el cliente será informado.') }}</p>
 										<p>{{ __('Tec Container Srl no será responsable de los costes o comisiones que pueda aplicar la entidad emisora del medio de pago.') }}</p>
 										<h2>{{ __('8. Facturación') }}</h2>
 										<p>{{ __('Una vez confirmado el pedido, el cliente recibirá la correspondiente factura conforme a la legislación fiscal italiana.') }}</p>

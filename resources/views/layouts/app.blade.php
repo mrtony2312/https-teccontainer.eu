@@ -294,14 +294,23 @@
 
     <script>
         window.mmDeliveryLabels = {
-            shipping: @json(__('✅ Envío a Italia, Alemania y España · 400 €')),
+            shipping: @json(__('✅ Envío gratuito en Italia para pedidos de menos de 1.500 € · 400 € a partir de ese importe y hacia Alemania y España')),
             estimate: @json(__('📦 Entrega estimada: entre el')),
             and: @json(__('y el')),
+        };
+        window.mmShippingLabels = {
+            freeWord: @json(__('Gratuito')),
+            freeItaly: @json(__('Envío gratuito en Italia para pedidos de menos de 1.500 €')),
+            paid: @json(__('Envío estándar')),
         };
         window.mmCartLabels = {
             price: @json(__('Precio')),
             quantity: @json(__('Cantidad')),
             subtotal: @json(__('Subtotal')),
+        };
+        window.mmRoutes = {
+            cart: @json(route('shop.carrito')),
+            checkout: @json(route('shop.checkout')),
         };
     </script>
     <script src="{{ asset('assets/js/shop.js') }}?v={{ filemtime(public_path('assets/js/shop.js')) }}"></script>

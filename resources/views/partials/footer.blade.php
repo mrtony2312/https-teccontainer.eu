@@ -1,386 +1,184 @@
-<footer class="wd-footer footer-container color-scheme-light">
-    <link rel="stylesheet" id="wd-footer-base-css"
-        href={{ asset('/wp-content/themes/woodmart/css/parts/footer-base8833.css') }} type="text/css" media="all" />
-    <div class="container main-footer wd-entry-content">
-        <link rel="stylesheet" id="elementor-post-78-css"
-            href={{ asset('/wp-content/uploads/elementor/css/post-789304.css') }} type="text/css" media="all">
-        <link rel='stylesheet' id='widget-heading-css'
-            href={{ asset('/wp-content/plugins/elementor/assets/css/widget-heading.min4189.css') }} media='all' />
-        <div data-elementor-type="wp-post" data-elementor-id="78" class="elementor elementor-78">
-            <div class="wd-negative-gap elementor-element elementor-element-7a17cac e-flex e-con-boxed e-con e-parent"
-                data-id="7a17cac" data-element_type="container" data-e-type="container">
-                <div class="e-con-inner">
-                    <div class="elementor-element elementor-element-c27035a e-con-full e-flex e-con e-child"
-                        data-id="c27035a" data-element_type="container" data-e-type="container">
-                        <div class="elementor-element elementor-element-fb5c8fd e-con-full e-flex e-con e-child"
-                            data-id="fb5c8fd" data-element_type="container" data-e-type="container">
-                            <div class="elementor-element elementor-element-fdcdee7 e-con-full e-flex e-con e-child"
-                                data-id="fdcdee7" data-element_type="container" data-e-type="container">
-                                <div class="elementor-element elementor-element-3293301 elementor-widget elementor-widget-wd_image_or_svg"
-                                    data-id="3293301" data-element_type="widget" data-e-type="widget"
-                                    data-widget_type="wd_image_or_svg.default">
-                                    <div class="elementor-widget-container">
-
-                                        <div class="wd-image text-left">
-                                            <a href="{{ url('/') }}" aria-label="{{ __('Enlace de imagen') }}">
-                                                <img width="150" height="38"
-                                                    src="{{ asset('assets/images/logo/tec-container-logo-white.png') }}"
-                                                    class="attachment-167x24 size-167x24" alt="{{ config('app.name') }}"
-                                                    decoding="async" loading="lazy" /> </a>
-                                        </div>
-
-                                    </div>
-                                </div>
-                                <div class="elementor-element elementor-element-8929eaa elementor-widget elementor-widget-wd_text_block"
-                                    data-id="8929eaa" data-element_type="widget" data-e-type="widget"
-                                    data-widget_type="wd_text_block.default">
-                                    <div class="elementor-widget-container">
-                                        <link rel="stylesheet" id="wd-text-block-css"
-                                            href={{ asset('/wp-content/themes/woodmart/css/parts/el-text-block8833.css') }}
-                                            type="text/css" media="all" />
-                                        <div class="wd-text-block reset-last-child text-left">
-
-                                            <p>{!! __('En <strong>:app</strong> encontrará una amplia selección de materiales de construcción, productos para jardín, pérgolas, piscinas, barbacoas, pellet, mobiliario de exterior y equipamiento profesional. Trabajamos para ofrecer productos de calidad y precios competitivos. El envío estándar a Italia, Alemania y España tiene un coste de <strong>400 €</strong>. Este coste se muestra siempre en el carrito antes de confirmar el pedido. La entrega con grúa y la instalación no están incluidas.', ['app' => config('app.name')]) !!}</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="elementor-element elementor-element-8a8e9df e-con-full e-flex e-con e-child"
-                                data-id="8a8e9df" data-element_type="container" data-e-type="container">
-                                <div class="elementor-element elementor-element-7221ba1 elementor-widget__width-initial elementor-widget-tablet__width-initial elementor-widget elementor-widget-wd_toggle"
-                                    data-id="7221ba1" data-element_type="widget" data-e-type="widget"
-                                    data-widget_type="wd_toggle.default">
-                                    <div class="elementor-widget-container">
-                                        <link rel="stylesheet" id="wd-el-toggle-css"
-                                            href={{ asset('/wp-content/themes/woodmart/css/parts/el-toggle8833.css') }}
-                                            type="text/css" media="all" />
-                                        <div
-                                            class="wd-el-toggle wd-state-static-lg wd-state-static-md-sm wd-state-closed-sm wd-active-lg wd-active-md-sm wd-icon-rotate">
-                                            <div class="wd-el-toggle-head wd-role-btn" tabindex="0">
-                                                <div class="wd-el-toggle-title title">
-                                                    {{ __('Atención al Cliente') }} </div>
-                                                <div class="wd-el-toggle-icon"></div>
-                                            </div>
-                                            <div class="wd-el-toggle-content">
-                                                <div class="wd-el-toggle-content-inner">
-                                                    <div class="elementor-element elementor-element-a154b20 e-con-full e-flex e-con e-child"
-                                                        data-id="a154b20" data-element_type="container"
-                                                        data-e-type="container">
-                                                        <div class="elementor-element elementor-element-29c5940 elementor-widget elementor-widget-wd_extra_menu_list"
-                                                            data-id="29c5940" data-element_type="widget"
-                                                            data-e-type="widget"
-                                                            data-widget_type="wd_extra_menu_list.default">
-                                                            <div class="elementor-widget-container">
-                                                                <link rel="stylesheet"
-                                                                    id="wd-mod-nav-menu-label-css"
-                                                                    href={{ asset('/wp-content/themes/woodmart/css/parts/mod-nav-menu-label8833.css') }}
-                                                                    type="text/css" media="all" />
-                                                                <ul
-                                                                    class="wd-sub-menu wd-sub-accented mega-menu-list">
-                                                                    <li
-                                                                        class="item-with-label item-label-primary">
-
-                                                                        <ul class="sub-sub-menu">
-
-                                                                            <li
-                                                                                class="item-with-label item-label-primary">
-                                                                                <a
-                                                                                    href="{{ route('shop.contact') }}">
-
-                                                                                    {{ __('Contacto') }}
-                                                                                </a>
-                                                                            </li>
-
-                                                                            <li
-                                                                                class="item-with-label item-label-green">
-                                                                                <a
-                                                                                    href="{{ route('shop.shipping-policy') }}">
-
-                                                                                    {{ __('Política de Envíos') }}
-                                                                                </a>
-                                                                            </li>
-
-                                                                            <li
-                                                                                class="item-with-label item-label-primary">
-                                                                                <a
-                                                                                    href="{{ route('shop.return-policy') }}">
-
-                                                                                    {{ __('Política de Devoluciones y Reembolsos') }}
-                                                                                </a>
-                                                                            </li>
-
-                                                                            <li
-                                                                                class="item-with-label item-label-primary">
-                                                                                <a
-                                                                                    href="{{ route('shop.payment-policy') }}">
-
-                                                                                    {{ __('Política de Pago') }}
-                                                                                </a>
-                                                                            </li>
-                                                                        </ul>
-                                                                    </li>
-                                                                </ul>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="elementor-element elementor-element-eb77bf9 elementor-widget__width-initial elementor-widget-tablet__width-initial elementor-widget elementor-widget-wd_toggle"
-                                    data-id="eb77bf9" data-element_type="widget" data-e-type="widget"
-                                    data-widget_type="wd_toggle.default">
-                                    <div class="elementor-widget-container">
-                                        <div
-                                            class="wd-el-toggle wd-state-static-lg wd-state-static-md-sm wd-state-closed-sm wd-active-lg wd-active-md-sm wd-icon-rotate">
-                                            <div class="wd-el-toggle-head wd-role-btn" tabindex="0">
-                                                <div class="wd-el-toggle-title title">
-                                                    {{ __('Información Legal') }} </div>
-                                                <div class="wd-el-toggle-icon"></div>
-                                            </div>
-                                            <div class="wd-el-toggle-content">
-                                                <div class="wd-el-toggle-content-inner">
-                                                    <div class="elementor-element elementor-element-4deb5af e-con-full e-flex e-con e-child"
-                                                        data-id="4deb5af" data-element_type="container"
-                                                        data-e-type="container">
-                                                        <div class="elementor-element elementor-element-f386791 elementor-widget elementor-widget-wd_extra_menu_list"
-                                                            data-id="f386791" data-element_type="widget"
-                                                            data-e-type="widget"
-                                                            data-widget_type="wd_extra_menu_list.default">
-                                                            <div class="elementor-widget-container">
-                                                                <ul
-                                                                    class="wd-sub-menu wd-sub-accented mega-menu-list">
-                                                                    <li
-                                                                        class="item-with-label item-label-primary">
-
-                                                                        <ul class="sub-sub-menu">
-
-                                                                            <li
-                                                                                class="item-with-label item-label-primary">
-                                                                                <a
-                                                                                    href="{{ route('shop.legal-notice') }}">
-
-                                                                                    {{ __('Aviso Legal') }}
-                                                                                </a>
-                                                                            </li>
-
-                                                                            <li
-                                                                                class="item-with-label item-label-green">
-                                                                                <a
-                                                                                    href="{{ route('shop.terms-of-use') }}">
-
-                                                                                    {{ __('Condiciones Generales de Uso') }}
-                                                                                </a>
-                                                                            </li>
-
-                                                                            <li
-                                                                                class="item-with-label item-label-primary">
-                                                                                <a
-                                                                                    href="{{ route('shop.terms-of-sale') }}">
-
-                                                                                    {{ __('Condiciones Generales de Venta') }}
-                                                                                </a>
-                                                                            </li>
-
-                                                                            <li
-                                                                                class="item-with-label item-label-primary">
-                                                                                <a
-                                                                                    href="{{ route('shop.privacy-policy') }}">
-
-                                                                                    {{ __('Política de Privacidad') }}
-                                                                                </a>
-                                                                            </li>
-
-                                                                            <li
-                                                                                class="item-with-label item-label-primary">
-                                                                                <a
-                                                                                    href="{{ route('shop.cookie-policy') }}">
-
-                                                                                    {{ __('Política de Cookies') }}
-                                                                                </a>
-                                                                            </li>
-                                                                        </ul>
-                                                                    </li>
-                                                                </ul>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="elementor-element elementor-element-29542d2 e-con-full e-flex e-con e-child"
-                            data-id="29542d2" data-element_type="container" data-e-type="container"
-                            data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-                            <div class="elementor-element elementor-element-0529992 e-con-full e-flex e-con e-child"
-                                data-id="0529992" data-element_type="container" data-e-type="container">
-                                <div class="elementor-element elementor-element-50645bc elementor-widget elementor-widget-heading"
-                                    data-id="50645bc" data-element_type="widget" data-e-type="widget"
-                                    data-widget_type="heading.default">
-                                    <h2 class="elementor-heading-title elementor-size-default">{{ __('Categorías') }}</h2>
-                                </div>
-                                <div class="elementor-element elementor-element-97c0eb8 elementor-widget elementor-widget-wd_mega_menu"
-                                    data-id="97c0eb8" data-element_type="widget" data-e-type="widget"
-                                    data-widget_type="wd_mega_menu.default">
-                                    <div class="elementor-widget-container">
-                                        <link rel="stylesheet" id="wd-el-menu-css"
-                                            href={{ asset('/wp-content/themes/woodmart/css/parts/el-menu8833.css') }}
-                                            type="text/css" media="all" />
-                                        <link rel="stylesheet" id="wd-el-menu-wpb-elem-css"
-                                            href={{ asset('/wp-content/themes/woodmart/css/parts/el-menu-wpb-elem8833.css') }}
-                                            type="text/css" media="all" />
-                                        <div class="wd-menu widget_nav_mega_menu wd-nav-wrapper text-center">
-                                            <ul id="menu-category-menu-edc"
-                                                class="menu wd-nav wd-nav-horizontal wd-gap-s wd-style-default">
-                                                @foreach ($navTree as $entry)
-                                                    @if ($entry['children']->isNotEmpty())
-                                                        @foreach ($entry['children'] as $child)
-                                                            <li class="menu-item menu-item-type-taxonomy menu-item-object-product_cat item-level-0 menu-simple-dropdown wd-event-hover {{ $child['active'] ? 'current-menu-item current_page_item' : '' }}">
-                                                                <a href="{{ $child['href'] }}"
-                                                                    class="woodmart-nav-link"><span
-                                                                        class="nav-link-text">{{ $child['label'] }}</span></a>
-                                                            </li>
-                                                        @endforeach
-                                                    @else
-                                                        <li class="menu-item menu-item-type-taxonomy menu-item-object-product_cat item-level-0 menu-simple-dropdown wd-event-hover {{ $entry['active'] ? 'current-menu-item current_page_item' : '' }}">
-                                                            <a href="{{ $entry['href'] }}"
-                                                                class="woodmart-nav-link"><span
-                                                                    class="nav-link-text">{{ $entry['label'] }}</span></a>
-                                                        </li>
-                                                    @endif
-                                                @endforeach
-                                            </ul>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
+<div class="omniva-pdp">
+    <link rel="stylesheet" href="{{ asset('omniva/assets/fonts/fonts.css') }}">
+    <link rel="stylesheet" href="{{ asset('omniva/assets/icon/icomoon/style.scoped.css') }}">
+    <link rel="stylesheet" href="{{ asset('omniva/assets/css/bootstrap.min.scoped.css') }}">
+    <link rel="stylesheet" href="{{ asset('omniva/assets/css/styles.scoped.css') }}">
+    <style>
+        .omniva-pdp .tf-footer {
+            background: #fff;
+            color: #1a1a1a;
+        }
+        .omniva-pdp .method-list img {
+            display: block;
+            width: 38px;
+            height: 24px;
+            object-fit: contain;
+        }
+        @media (max-width: 575px) {
+            .omniva-pdp .footer-col-block.open .tf-collapse-content {
+                display: block;
+            }
+        }
+    </style>
+    <footer class="tf-footer">
+        <span class="br-line fake-class top-0"></span>
+        <div class="footer-inner">
+            <div class="container">
+                <div class="footer-inner_wrap">
+                    <div class="ft-infor">
+                        <a href="{{ route('home') }}" class="logo-site">
+                            <img loading="lazy" width="153" height="36" src="{{ asset('assets/images/logo/tec-container-logo.png') }}" alt="{{ config('app.name') }}">
+                        </a>
+                        <ul class="list-infor-contact tf-list vertical gap-15">
+                            <li class="infor-contact_item">
+                                <span class="ic-w">
+                                    <i class="icon icon-DotLocation"></i>
+                                </span>
+                                <a href="https://www.google.com/maps/search/?api=1&amp;query=Via+Fieschi+1%2F7+16121+Genova" class="text-caption fw-medium link-underline link-black" target="_blank" rel="noopener noreferrer">
+                                    {{ __('Via Fieschi 1/7') }}, {{ __('16121 Genova (GE), Italia') }}
+                                </a>
+                            </li>
+                            <li class="infor-contact_item">
+                                <span class="ic-w">
+                                    <i class="icon icon-LetterEnvelope"></i>
+                                </span>
+                                <a href="mailto:contatto@teccontainer.eu" class="text-caption fw-medium link-underline link-black">
+                                    contatto@teccontainer.eu
+                                </a>
+                            </li>
+                            <li class="infor-contact_item">
+                                <span class="ic-w">
+                                    <i class="icon icon-Phone"></i>
+                                </span>
+                                <a href="{{ route('shop.contact') }}" class="text-caption fw-medium link-underline link-black">
+                                    {{ __('Contacto') }}
+                                </a>
+                            </li>
+                        </ul>
+                        <p class="text-caption fw-medium">
+                            {{ __('Tec Container Srl') }} · {{ __('Partita IVA / Codice Fiscale') }}: 02877170106
+                        </p>
+                        <a href="https://www.google.com/maps/search/?api=1&amp;query=Via+Fieschi+1%2F7+16121+Genova" class="tf-btn-line gap-6" target="_blank" rel="noopener noreferrer">
+                            <span class="text-caption fw-medium">{{ __('Cómo llegar') }}</span>
+                            <i class="icon icon-ArrowUpRight"></i>
+                        </a>
+                        <div class="social-list social-color">
+                            <a href="{{ route('shop.contact') }}" class="social-facebook" aria-label="Facebook">
+                                <span class="icon"><i class="icon-FacebookLogo" aria-hidden="true"></i></span>
+                            </a>
+                            <a href="{{ route('shop.contact') }}" class="social-instagram" aria-label="Instagram">
+                                <span class="icon"><i class="icon-InstagramLogo" aria-hidden="true"></i></span>
+                            </a>
+                            <a href="{{ route('shop.contact') }}" class="social-linkin" aria-label="LinkedIn">
+                                <span class="icon"><i class="icon-LinkinLogo" aria-hidden="true"></i></span>
+                            </a>
+                            <a href="{{ route('shop.contact') }}" class="social-x" aria-label="X">
+                                <span class="icon"><i class="icon-XLogo" aria-hidden="true"></i></span>
+                            </a>
                         </div>
                     </div>
-                    <div class="elementor-element elementor-element-8fe6ad4 e-con-full e-flex e-con e-child"
-                        data-id="8fe6ad4" data-element_type="container" data-e-type="container">
-                        <div class="elementor-element elementor-element-c6bfab0 wd-width-100 elementor-widget elementor-widget-wd_title"
-                            data-id="c6bfab0" data-element_type="widget" data-e-type="widget"
-                            data-widget_type="wd_title.default">
-                            <div class="elementor-widget-container">
-                                <link rel="stylesheet" id="wd-section-title-css"
-                                    href={{ asset('/wp-content/themes/woodmart/css/parts/el-section-title8833.css') }}
-                                    type="text/css" media="all" />
-                                <div
-                                    class="title-wrapper wd-set-mb reset-last-child wd-title-color-default wd-title-style-default wd-title-size-default text-left">
-
-
-                                    <div class="liner-continer">
-                                        <h4 class="woodmart-title-container title wd-fontsize-l">{{ __('Contacto') }}</h4>
-                                    </div>
-
-                                </div>
-                            </div>
-                        </div>
-                        <div class="elementor-element elementor-element-b553f7d elementor-widget elementor-widget-html"
-                            data-id="b553f7d" data-element_type="widget" data-e-type="widget"
-                            data-widget_type="html.default">
-                            <div class="mm-footer-company">
-                                <strong class="mm-footer-company-name">{{ __('Tec Container Srl') }}</strong>
-                                <p class="mm-footer-address">
-                                    {{ __('Società a Responsabilità Limitata (Srl)') }}<br>
-                                    {{ __('Partita IVA / Codice Fiscale') }}: 02877170106<br>
-                                    {{ __('Registro Mercantil') }}: CCIAA di Genova<br>
-                                    {{ __('Código SDI') }}: SUBM70N<br>
-                                    {{ __('Capital social') }}: 10.400 €
-                                </p>
-                                <p class="mm-footer-address">{{ __('Via Fieschi 1/7') }}<br>{{ __('16121 Genova (GE), Italia') }}</p>
-                                <p class="mm-footer-contact">
-                                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none"
-                                        stroke="currentColor" stroke-width="1.5">
-                                        <path
-                                            d="M3 6l9 7 9-7M3 6v12a1 1 0 001 1h16a1 1 0 001-1V6a1 1 0 00-1-1H4a1 1 0 00-1 1z" />
-                                    </svg>
-                                    <a href="mailto:contatto@teccontainer.eu">contatto@teccontainer.eu</a>
-                                </p>
-                                <p class="mm-footer-contact">
-                                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none"
-                                        stroke="currentColor" stroke-width="1.5">
-                                        <circle cx="12" cy="12" r="9" />
-                                        <path d="M3 12h18M12 3a15 15 0 010 18M12 3a15 15 0 000 18" />
-                                    </svg>
-                                    <a href="{{ url('/') }}">{{ __('teccontainer.eu') }}</a>
-                                </p>
-                            </div>
+                    <div class="footer-col-block foot-col-link-1 ms-auto">
+                        <p class="footer-heading footer-heading-mobile">{{ __('Atención al Cliente') }}</p>
+                        <div class="tf-collapse-content">
+                            <ul class="footer-menu-list">
+                                <li><a href="{{ route('shop.contact') }}" class="text-caption fw-medium link-black link-underline">{{ __('Contacto') }}</a></li>
+                                <li><a href="{{ route('shop.shipping-policy') }}" class="text-caption fw-medium link-black link-underline">{{ __('Política de Envíos') }}</a></li>
+                                <li><a href="{{ route('shop.return-policy') }}" class="text-caption fw-medium link-black link-underline">{{ __('Política de Devoluciones y Reembolsos') }}</a></li>
+                                <li><a href="{{ route('shop.payment-policy') }}" class="text-caption fw-medium link-black link-underline">{{ __('Política de Pago') }}</a></li>
+                            </ul>
                         </div>
                     </div>
-                </div>
-            </div>
-            <div class="wd-negative-gap elementor-element elementor-element-44f581e e-flex e-con-boxed e-con e-parent"
-                data-id="44f581e" data-element_type="container" data-e-type="container">
-                <div class="e-con-inner">
-                    <div class="elementor-element elementor-element-91cba70 elementor-widget elementor-widget-wd_text_block"
-                        data-id="91cba70" data-element_type="widget" data-e-type="widget"
-                        data-widget_type="wd_text_block.default">
-                        <div class="elementor-widget-container">
-                            <div class="wd-text-block reset-last-child text-left">
-
-                                <p>{{ __('© 2026 Tec Container Srl Todos los derechos reservados.') }}</p>
-                            </div>
+                    <div class="footer-col-block foot-col-link-2">
+                        <p class="footer-heading footer-heading-mobile">{{ __('Información Legal') }}</p>
+                        <div class="tf-collapse-content">
+                            <ul class="footer-menu-list">
+                                <li><a href="{{ route('shop.legal-notice') }}" class="text-caption fw-medium link-black link-underline">{{ __('Aviso Legal') }}</a></li>
+                                <li><a href="{{ route('shop.terms-of-use') }}" class="text-caption fw-medium link-black link-underline">{{ __('Condiciones Generales de Uso') }}</a></li>
+                                <li><a href="{{ route('shop.terms-of-sale') }}" class="text-caption fw-medium link-black link-underline">{{ __('Condiciones Generales de Venta') }}</a></li>
+                                <li><a href="{{ route('shop.privacy-policy') }}" class="text-caption fw-medium link-black link-underline">{{ __('Política de Privacidad') }}</a></li>
+                                <li><a href="{{ route('shop.cookie-policy') }}" class="text-caption fw-medium link-black link-underline">{{ __('Política de Cookies') }}</a></li>
+                            </ul>
                         </div>
                     </div>
-                    <div class="elementor-element elementor-element-e3192de elementor-widget elementor-widget-wd_image_or_svg"
-                        data-id="e3192de" data-element_type="widget" data-e-type="widget"
-                        data-widget_type="wd_image_or_svg.default">
-                        <div class="elementor-widget-container">
-
-                            <div class="wd-image text-left">
-                                @php
-                                    // Payment logos shown per country/language, matching what
-                                    // each market's checkout actually accepts. These assets are a
-                                    // mix: some already ship their own white card background
-                                    // (Apple Pay, Google Pay, Maestro...), others are bare marks
-                                    // with no background at all, in colors ranging from solid
-                                    // black (Scalapay) to near-black (Multibanco) — all unreadable
-                                    // directly on this dark footer. Wrapping every logo in the
-                                    // same small white card (instead of trying to invert only
-                                    // some of them) makes all of them readable without any asset
-                                    // ever going invisible against its own built-in background.
-                                    $paymentLogosByLocale = [
-                                        'it' => [
-                                            'visa.png', 'mastercard.png', 'paypal.svg',
-                                            'klarna.png', 'satispay.webp', 'scalapay.png',
-                                        ],
-                                        'de' => [
-                                            'klarna.png', 'giropay.png', 'sepa-lastschrift.png', 'paypal.svg',
-                                        ],
-                                        'es' => [
-                                            'visa.svg', 'master.svg', 'maestro.svg', 'american_express.svg',
-                                            'paypal.svg', 'apple_pay.svg', 'google_pay.svg', 'unionpay.svg',
-                                        ],
-                                        'pt' => [
-                                            'visa.svg', 'master.svg', 'multibanco.svg', 'mb-way.png',
-                                            'paypal.svg', 'apple_pay.svg', 'google_pay.svg',
-                                        ],
-                                    ];
-                                    $paymentLogos = $paymentLogosByLocale[$currentLocale] ?? $paymentLogosByLocale['es'];
-                                @endphp
-                                <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-                                    @foreach ($paymentLogos as $logo)
-                                        <span style="display:inline-flex;align-items:center;justify-content:center;height:26px;padding:0 6px;background:#fff;border-radius:4px;">
-                                            <img height="16" src="{{ asset('assets/images/payments/'.$currentLocale.'/'.$logo) }}"
-                                                alt="{{ pathinfo($logo, PATHINFO_FILENAME) }}" decoding="async" loading="lazy"
-                                                style="height:16px;width:auto;display:block;" />
-                                        </span>
-                                    @endforeach
-                                </div>
+                    <div class="footer-col-block foot-col-contact">
+                        <p class="footer-heading footer-heading-mobile">{{ __('Contacto') }}</p>
+                        <div class="tf-collapse-content">
+                            <div class="ft-contact">
+                                <p class="desc text-caption fw-medium">
+                                    {!! __('En <strong>:app</strong> encontrará una amplia selección de materiales de construcción, productos para jardín, pérgolas, piscinas, barbacoas, pellet, mobiliario de exterior y equipamiento profesional. Trabajamos para ofrecer productos de calidad y precios competitivos. <strong>Envío gratuito en Italia para pedidos de menos de 1.500 €</strong>. A partir de 1.500 € en Italia, y para Alemania y España, el envío estándar tiene un coste de <strong>400 €</strong>. Este coste se muestra siempre en el carrito antes de confirmar el pedido. La entrega con grúa y la instalación no están incluidas.', ['app' => config('app.name')]) !!}
+                                </p>
+                                <form action="{{ route('shop.contact') }}" method="get" class="form-subscribe-v2">
+                                    <fieldset class="form-field">
+                                        <label for="iptSubEmail" class="d-none">{{ __('Email') }}</label>
+                                        <input id="iptSubEmail" type="email" name="email" class="text-caption" placeholder="{{ __('Email') }}" aria-label="{{ __('Email') }}" required>
+                                        <button type="submit" class="btn-action_submit tf-btn animate-btn" aria-label="{{ __('Contacto') }}">
+                                            <i class="icon icon-ArrowRight" aria-hidden="true"></i>
+                                        </button>
+                                    </fieldset>
+                                </form>
+                                <p class="text-caption">
+                                    {{ __('Al continuar aceptas las') }}
+                                    <a href="{{ route('shop.terms-of-sale') }}" class="cl-text-main text-decoration-underline d-inline-block">{{ __('Condiciones Generales de Venta') }}</a>
+                                    {{ __('y la') }}
+                                    <a href="{{ route('shop.privacy-policy') }}" class="cl-text-main text-decoration-underline d-inline-block">{{ __('Política de Privacidad') }}</a>.
+                                </p>
                             </div>
-
                         </div>
                     </div>
                 </div>
             </div>
         </div>
-    </div>
-</footer>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom_wrap">
+                    <span class="br-line fake-class top-0"></span>
+                    <div class="tf-list gap-15">
+                        <div class="tf-languages">
+                            <select class="tf-dropdown-select style-default type-languages text-extra-small" aria-label="{{ __('Idioma') }}" onchange="if (this.value) window.location.href = this.value">
+                                @foreach ($availableLocales as $code => $label)
+                                    <option value="{{ $localizedUrls[$code] ?? route('home', ['locale' => $code]) }}" @selected($code === $currentLocale)>{{ $label }}</option>
+                                @endforeach
+                            </select>
+                        </div>
+                        <div class="tf-currencies">
+                            <select class="tf-dropdown-select style-default type-currencies text-extra-small" aria-label="EUR" disabled>
+                                <option selected>Euro (EUR €)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="text-nocopy text-caption cl-text-main">
+                        {{ __('© 2026 Tec Container Srl Todos los derechos reservados.') }}
+                    </div>
+                    <ul class="method-list">
+                        @foreach ([
+                            'assets/images/payments/es/visa.svg' => 'Visa',
+                            'assets/images/payments/es/master.svg' => 'Mastercard',
+                            'assets/images/payments/es/american_express.svg' => 'American Express',
+                            'assets/images/payments/es/maestro.svg' => 'Maestro',
+                            'assets/images/payments/es/paypal.svg' => 'PayPal',
+                            'assets/images/payments/es/apple_pay.svg' => 'Apple Pay',
+                            'assets/images/payments/es/google_pay.svg' => 'Google Pay',
+                            'assets/images/payments/es/unionpay.svg' => 'UnionPay',
+                            'wp-content/plugins/woocommerce-gateway-stripe/assets/images/diners.svg' => 'Diners',
+                        ] as $paymentIcon => $paymentName)
+                            <li class="img-method">
+                                <img loading="lazy" width="38" height="24" src="{{ asset($paymentIcon) }}" alt="{{ $paymentName }}">
+                            </li>
+                        @endforeach
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script>
+        document.querySelectorAll('.omniva-pdp .footer-heading-mobile').forEach(function (heading) {
+            heading.addEventListener('click', function () {
+                heading.parentElement.classList.toggle('open');
+            });
+        });
+    </script>
+</div>
+
 
 
 

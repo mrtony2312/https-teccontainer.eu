@@ -17,10 +17,30 @@ use Illuminate\Support\Str;
  */
 class GoogleShoppingFeed
 {
-    /** Countries this shop actually delivers to, with the flat rate from the shipping policy. */
+    /**
+     * Standard delivery to Italy is free when the merchandise total is under
+     * 1,500 EUR. From that amount, and for Germany and Spain, the flat rate is 400 EUR.
+     */
+    public const FREE_ITALY_THRESHOLD = 1500.0;
+
+    public const STANDARD_SHIPPING = 400.0;
+
+    /** @var list<string> */
     public const SHIPPING_COUNTRIES = ['IT', 'DE', 'ES'];
 
-    public const SHIPPING_PRICE = '400.00 EUR';
+    public static function amountForCountry(string $country, float $merchandise = 0.0): float
+    {
+        if (strtoupper($country) === 'IT' && $merchandise < self::FREE_ITALY_THRESHOLD) {
+            return 0.0;
+        }
+
+        return self::STANDARD_SHIPPING;
+    }
+
+    public static function shippingPriceLabel(string $country, float $merchandise): string
+    {
+        return number_format(self::amountForCountry($country, $merchandise), 2, '.', '').' EUR';
+    }
 
     /**
      * Google product taxonomy ids. Categories with no safe leaf (mobile homes,
@@ -182,6 +202,7 @@ class GoogleShoppingFeed
             'availability' => 'in_stock',
             'condition' => 'new',
             'price' => number_format($showsSale ? $regular : $current, 2, '.', '').' '.$currency,
+            'price_amount' => $current,
             'sale_price' => $showsSale ? number_format($current, 2, '.', '').' '.$currency : null,
             'brand' => $brand,
             'mpn' => $mpn,
