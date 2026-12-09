@@ -1,0 +1,100 @@
+501	Los gastos de transporte, montaje, instalación, seguros u otros servicios adicionales se indicarán claramente antes de finalizar el pedido.
+502	Los gastos directos de devolución correrán a cargo del cliente, salvo que la legislación aplicable disponga lo contrario o el producto presente un defecto de origen.
+503	Los impuestos aplicables se calcularán de acuerdo con la normativa vigente y aparecerán desglosados durante el proceso de compra cuando sea necesario.
+504	Los pedidos se entregarán en la dirección indicada por el cliente.
+505	Los pedidos se preparan una vez confirmado el pago.
+506	Los plazos de entrega son orientativos y pueden variar según:
+507	Los principales navegadores ofrecen esta posibilidad en sus opciones de privacidad y seguridad.
+508	Los productos comercializados a través del sitio web están sujetos a la legislación española sobre consumidores y usuarios, incluyendo el Real Decreto Legislativo 1/2007 y demás normativa aplicable.
+509	Los productos comercializados incluyen, entre otros:
+510	Los usuarios pueden ejercer en cualquier momento los siguientes derechos:
+511	Lunes a viernes:
+512	Manipulación incorrecta.
+513	Maquinaria y Transporte
+514	Materiales de construcción.
+515	Mayo 2026
+516	Mejorar la experiencia de navegación, la calidad del servicio y la seguridad del sitio web.
+517	Mensaje
+518	Mi carrito
+519	Mi cuenta
+520	Minidumpers
+521	Mis pedidos
+522	Moneda.
+523	Mostrar
+524	Muebles de jardín
+525	Más
+526	Más de una decena de categorías para la construcción, el jardín, las piscinas, las pérgolas, la calefacción, el taller y el equipamiento profesional.
+527	Método de pago:
+528	Métodos de pago
+529	Navegación entre páginas.
+530	Navegación móvil
+531	Navegación principal
+532	No haber sido utilizados ni montados.
+533	No introducir virus, malware o cualquier otro elemento que pueda dañar los sistemas del Sitio Web o de terceros.
+534	No obstante, ningún sistema de transmisión o almacenamiento de información puede garantizar una seguridad absoluta.
+535	No obstante, no garantiza la ausencia de interrupciones derivadas de tareas de mantenimiento, incidencias técnicas, problemas de comunicaciones o causas de fuerza mayor.
+536	No obstante, no garantiza que el sitio permanezca disponible de forma permanente ni que esté libre de errores, interrupciones o incidencias técnicas.
+537	No podrá ejercerse el derecho de desistimiento respecto de los productos excluidos por la legislación vigente, entre ellos:
+538	No realizar actuaciones que puedan afectar al funcionamiento, seguridad o disponibilidad del Sitio Web.
+539	No se aplican gastos de envío adicionales durante el proceso de compra, salvo que se indique expresamente para servicios especiales solicitados por el cliente, como entregas urgentes, montajes o servicios personalizados.
+540	No se han encontrado productos.
+541	No se solicitan deliberadamente categorías especiales de datos personales.
+542	No utilizar el Sitio Web con fines fraudulentos o ilícitos.
+543	Nombre
+544	Nombre completo&nbsp;
+545	Nombre de la calle y número de la casa
+546	Nombre de la empresa&nbsp;
+547	Nombre de usuario o correo electrónico
+548	Nombre de usuario o correo electrónico&nbsp;
+549	Nombre y apellidos.
+550	Nombre&nbsp;
+551	Notas del pedido&nbsp;
+552	Notas sobre tu pedido, por ejemplo, notas especiales para la entrega.
+553	Nuestras categorías
+554	Nuestro equipo trabaja para preparar y expedir los pedidos en el menor tiempo posible, respetando los controles de calidad y seguridad.
+555	Nuestro servicio de atención al cliente está disponible en el siguiente horario:
+556	Nuestros productos destacados
+557	Nuestros remolques
+558	Nueva contraseña&nbsp;
+559	Nuevo mensaje de contacto
+560	Nuevo pedido
+561	Nuevo pedido recibido
+562	Número de pedido.
+563	Número de teléfono.
+564	Número de visitas.
+565	Obligatorio
+566	Oferta
+567	Ofrecemos
+568	Opiniones de nuestros clientes
+569	Orden predeterminado
+570	Ordenar por los últimos
+571	Ordenar por popularidad
+572	Ordenar por precio: alto a bajo
+573	Ordenar por precio: bajo a alto
+574	Otros métodos de pago que puedan incorporarse en el futuro.
+575	Otros métodos disponibles durante el proceso de compra.
+576	Otros productos excluidos por el artículo 103 del Real Decreto Legislativo 1/2007.
+577	Otros supuestos previstos en el artículo 103 del Real Decreto Legislativo 1/2007.
+578	Paginación de producto
+579	Pago seguro
+580	Palet de leña
+581	Palets de leña.
+582	Pantalla completa
+583	Para cualquier consulta relacionada con devoluciones, cambios o reembolsos, puede contactar con:
+584	Para cualquier consulta relacionada con estas Condiciones Generales de Uso, puede contactar con:
+585	Para cualquier consulta relacionada con la protección de datos personales puede contactar con:
+586	Para cualquier consulta relacionada con los envíos, puede contactar con nuestro servicio de atención al cliente:
+587	Para cualquier consulta relacionada con los pagos, puede ponerse en contacto con nosotros:
+588	Para cualquier consulta relacionada con pedidos, devoluciones, garantías o reclamaciones, el cliente podrá contactar con:
+589	Para ejercer este derecho deberá comunicarlo por escrito a:
+590	Para ejercer este derecho, deberá comunicar su decisión mediante un correo electrónico a:
+591	Para ejercer estos derechos deberá enviarse una solicitud, indicando claramente el derecho que desea ejercer, a:
+592	Para facilitar las compras, el Sitio Web podrá ofrecer uno o varios de los siguientes métodos de pago:
+593	Para que una devolución sea aceptada, los productos deberán:
+594	Para realizar una compra el cliente deberá:
+595	Payment information
+596	País / Región
+597	País / Región&nbsp;
+598	Pedido
+599	Pedido completado
+600	Pedido de la tienda

@@ -1,0 +1,100 @@
+401	Este sitio web utiliza cookies propias y de terceros para mejorar la experiencia del usuario, analizar la navegación y ofrecer determinados servicios.
+402	Este sitio web utiliza cookies técnicas, analíticas y, en su caso, publicitarias.
+403	Facilitar información veraz cuando sea requerida.
+404	Fecha
+405	Fecha de recepción del pedido.
+406	Filtro de precio
+407	Finalizar compra
+408	Financiación
+409	Formulario de Contacto
+410	Formulario de contacto
+411	Fotografías del producto y del embalaje.
+412	Garantía 3 años
+413	Garantía de calidad
+414	Generador eléctrico
+415	Generadores Eléctricos
+416	Generadores Eléctricos Inverter
+417	Generadores de apoyo solar
+418	Generadores y Energía
+419	Generadores.
+420	Gestionar la relación comercial con clientes y proveedores.
+421	Gestionar los pedidos realizados a través del sitio web.
+422	Gestión del carrito de compra.
+423	Google Pay (cuando esté disponible).
+424	Grupos
+425	Hace 1 mes
+426	Hace 1 semana
+427	Hace 2 meses
+428	Hace 2 semanas
+429	Hace 3 semanas
+430	Hace 6 semanas
+431	Haga clic para ampliar
+432	Hemos recibido tu pedido correctamente. Aquí tienes el resumen:
+433	Herramienta para trabajo de madera
+434	Herramientas para madera
+435	Hola
+436	Horario de atención
+437	Idioma.
+438	Imagen anterior
+439	Imagen siguiente
+440	Incluir todos los accesorios, manuales y documentación suministrados.
+441	Información Legal
+442	Información obtenida mediante cookies, cuando corresponda.
+443	Información sobre pedidos y compras.
+444	Iniciar sesión
+445	Inicio
+446	Instalaciones o modificaciones realizadas por terceros no autorizados.
+447	Intentamos responder a todas las consultas en un plazo de
+448	Intentar acceder sin autorización a áreas restringidas del sitio.
+449	Interrupciones temporales del servicio.
+450	Introducir los datos de facturación y envío.
+451	Introducir virus, malware o cualquier otro elemento susceptible de dañar los sistemas del Titular o de terceros.
+452	Ir a la tienda
+453	Jardín y Exterior
+454	Junio 2026
+455	La comunicación deberá incluir:
+456	La desactivación de determinadas cookies puede afectar al correcto funcionamiento del sitio web o impedir el uso de algunas funcionalidades.
+457	La ejecución de un contrato de compraventa o de prestación de servicios.
+458	La elección realizada podrá modificarse en cualquier momento mediante el enlace «Configuración de Cookies» disponible en el sitio web.
+459	La factura podrá emitirse en formato electrónico, salvo que el cliente solicite expresamente otro formato cuando la normativa lo permita.
+460	La garantía no cubre daños derivados del uso indebido, accidentes, desgaste normal o manipulaciones no autorizadas.
+461	La garantía no cubrirá los daños derivados de:
+462	La información detallada sobre su utilización, configuración y gestión del consentimiento se encuentra disponible en la Política de Cookies.
+463	La presencia de virus o programas maliciosos introducidos por terceros.
+464	La presente Política de Devoluciones y Reembolsos regula las condiciones aplicables a las devoluciones, cambios y reembolsos de los productos adquiridos a través del sitio web
+465	La presente Política de Devoluciones y Reembolsos se rige por la legislación española y, en particular, por el
+466	La presente Política de Envíos regula las condiciones de preparación, expedición y entrega de los productos adquiridos a través del sitio web
+467	La presente Política de Pago regula las condiciones aplicables a los pagos realizados en el sitio web
+468	La propiedad de los productos permanecerá en poder de Arquisset de Construccio S.L. hasta que se haya recibido el pago completo del importe correspondiente.
+469	La realización de un pedido implica la aceptación plena de las presentes condiciones.
+470	La responsabilidad del vendedor quedará limitada al importe efectivamente abonado por el cliente, salvo disposición legal en contrario.
+471	La utilización de cookies técnicas se basa en el interés legítimo y en la necesidad de prestar el servicio solicitado.
+472	Las condiciones de compra, precios, formas de pago, entrega, devoluciones y derecho de desistimiento se regulan en las Condiciones Generales de Venta.
+473	Las cookies analíticas, publicitarias y de personalización únicamente se instalarán cuando el usuario haya otorgado su consentimiento mediante el banner de cookies.
+474	Las cookies de sesión se eliminan automáticamente al cerrar el navegador.
+475	Las cookies permanecerán almacenadas únicamente durante el tiempo necesario para cumplir su finalidad.
+476	Las cookies persistentes permanecerán activas durante el período definido por cada proveedor o hasta que el usuario las elimine manualmente.
+477	Las cookies son pequeños archivos de texto que se almacenan en el dispositivo del usuario (ordenador, teléfono móvil, tableta u otro dispositivo) cuando visita un sitio web.
+478	Las fotografías, descripciones y características tienen carácter informativo. Aunque se procura la máxima exactitud, pueden existir pequeñas variaciones respecto al producto final.
+479	Las modificaciones serán publicadas en esta misma página y entrarán en vigor desde su publicación.
+480	Las modificaciones serán publicadas en esta misma página y producirán efectos desde su publicación.
+481	Las modificaciones serán publicadas en esta página y serán aplicables desde su fecha de publicación.
+482	Las nuevas condiciones serán publicadas en el Sitio Web y entrarán en vigor desde su publicación.
+483	Las presentes Condiciones Generales de Uso regulan el acceso, la navegación y la utilización del sitio web
+484	Las presentes Condiciones Generales de Uso se rigen por la legislación española.
+485	Las presentes Condiciones Generales de Venta regulan la compra de productos realizada a través del sitio web
+486	Las presentes Condiciones Generales de Venta se rigen por la legislación española y, en particular, por:
+487	Las solicitudes podrán dirigirse a:
+488	Ley 34/2002 (LSSI-CE)
+489	Ley 34/2002, de Servicios de la Sociedad de la Información y Comercio Electrónico (LSSI-CE).
+490	Ley Orgánica 3/2018 (LOPDGDD).
+491	Login
+492	Logotipo del sitio
+493	Los cambios estarán sujetos a la disponibilidad del nuevo producto solicitado.
+494	Los datos personales facilitados durante el proceso de compra serán tratados conforme al Reglamento (UE) 2016/679 (RGPD), la Ley Orgánica 3/2018 (LOPDGDD) y la Política de Privacidad del sitio web.
+495	Los datos personales se conservarán durante el tiempo necesario para cumplir con la finalidad para la que fueron recogidos.
+496	Los datos personales serán tratados para las siguientes finalidades:
+497	Los datos podrán ser comunicados únicamente cuando sea necesario a:
+498	Los datos utilizados para comunicaciones comerciales se conservarán mientras el usuario no retire su consentimiento.
+499	Los daños derivados del uso del sitio web.
+500	Los fallos de conexión a Internet.

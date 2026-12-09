@@ -1,0 +1,100 @@
+1	"Buen rendimiento y precio competitivo. Todo el proceso de compra fue sencillo."
+2	"Buena calidad y fácil de montar. El envío fue correcto y el producto cumple con lo prometido."
+3	"Buscábamos una solución resistente para nuestra terraza y este producto ha cumplido todas nuestras expectativas. Muy buena calidad y envío gratuito, un punto muy positivo."
+4	"El cenador es muy resistente y tiene un diseño moderno. Llegó bien protegido y el montaje fue bastante fácil."
+5	"El cenador tiene un diseño muy bonito y parece resistente. La entrega fue puntual y el embalaje estaba en buen estado."
+6	"El producto cumple perfectamente con la descripción. Materiales resistentes y un acabado muy bonito. Muy recomendable."
+7	"Estamos muy contentos con la compra. Los muebles son cómodos y de buena calidad. Sin duda volvería a comprar."
+8	"Funciona perfectamente desde el primer día. La entrega tardó un poco más de lo previsto, pero el producto merece la pena."
+9	"La calidad es muy buena y el resultado final es excelente. Solo habría agradecido recibir las instrucciones un poco más detalladas."
+10	"La caseta tiene muy buenos acabados y ofrece mucho espacio de almacenamiento. El envío fue rápido y todo llegó perfectamente embalado."
+11	"La piscina es exactamente como esperaba. El montaje llevó algo de tiempo, pero el resultado ha sido excelente."
+12	"La piscina superó nuestras expectativas. Perfecta para el verano y muy fácil de instalar. Los niños están encantados."
+13	"La pérgola llegó en perfectas condiciones y la calidad es excelente. La instalación fue más sencilla de lo que esperaba. Muy satisfecho con la compra."
+14	"Las herramientas cumplen con su función y tienen buenos acabados. Todo llegó correctamente embalado y en buen estado."
+15	"Los muebles son cómodos, resistentes y muy elegantes. Han quedado perfectos en la terraza. Excelente compra."
+16	"Material de buena calidad y exactamente como aparecía en la web. Muy buena experiencia de compra."
+17	"Muy buena relación calidad-precio. La barbacoa es robusta y fácil de montar. Sin duda volveré a comprar."
+18	"Pellet de muy buena calidad y con excelente rendimiento. El proceso de compra fue sencillo y la entrega sin incidencias."
+19	"Producto de buena calidad y fácil de instalar. En general, una experiencia de compra positiva."
+20	"Producto de gran calidad y funcionamiento impecable. La descripción de la web era totalmente correcta. Muy recomendable."
+21	&ldquo;Piscina tubular rectangular 404 x 201 x 100 cm Bestway PowerSteel 6 478 litros + bomba, filtro y escala&rdquo; se ha añadido a tu carrito.
+22	(en adelante, el «Sitio Web»), titularidad de
+23	(opcional)
+24	+X clientes satisfechos
+25	, así como las responsabilidades derivadas de la utilización de sus contenidos, incluyendo textos, imágenes, diseños, logotipos, productos, servicios, bases de datos, software y cualquier otro material protegido por la legislación vigente.
+26	, de conformidad con la normativa española y europea en materia de protección de los consumidores.
+27	, el consumidor dispone de un plazo de
+28	, indicando el número de pedido y adjuntando fotografías de la incidencia.
+29	, la
+30	, salvo que la legislación aplicable disponga otra cosa o que Arquisset de Construccio S.L. indique expresamente lo contrario.
+31	, sin perjuicio de los derechos que correspondan a los consumidores conforme a la normativa de la Unión Europea.
+32	, titularidad de
+33	. Nuestro equipo responderá a su consulta en el menor tiempo posible.
+34	08006 Barcelona, España
+35	1. Datos identificativos
+36	1. Objeto
+37	1. Responsable del tratamiento
+38	1. ¿Qué son las cookies?
+39	1. Ámbito de aplicación
+40	10. Contacto
+41	10. Cookies
+42	10. Derecho de desistimiento
+43	10. Garantía legal
+44	10. Impuestos
+45	10. Legislación aplicable
+46	10. Modificaciones de la Política de Cookies
+47	10. Protección de datos
+48	11. Atención al cliente
+49	11. Cookies
+50	11. Excepciones al derecho de desistimiento
+51	11. Menores de edad
+52	11. Modificaciones
+53	11. Reserva de propiedad
+54	12. Garantía legal
+55	12. Legislación aplicable
+56	12. Modificaciones
+57	12. Modificaciones de la Política de Privacidad
+58	13. Contacto
+59	13. Responsabilidad
+60	13. Suspensión del acceso
+61	14 días naturales
+62	14. Legislación aplicable y jurisdicción
+63	14. Protección de datos
+64	15. Atención al cliente
+65	15. Contacto
+66	16. Resolución de litigios
+67	17. Legislación aplicable
+68	2. Derecho de desistimiento
+69	2. Finalidad del tratamiento
+70	2. Identificación del titular
+71	2. Identificación del vendedor
+72	2. Moneda
+73	2. Objeto
+74	2. Responsable
+75	2. Zonas de envío
+76	24 a 48 horas laborables
+77	3. Acceso al sitio web
+78	3. Base jurídica del tratamiento
+79	3. Condiciones de uso
+80	3. Condiciones para aceptar una devolución
+81	3. Formas de pago aceptadas
+82	3. Gastos de envío
+83	3. Productos
+84	3. Tipos de cookies utilizadas
+85	4. Base jurídica
+86	4. Datos tratados
+87	4. Disponibilidad
+88	4. Obligaciones del usuario
+89	4. Preparación del pedido
+90	4. Productos excluidos del derecho de desistimiento
+91	4. Propiedad intelectual e industrial
+92	4. Seguridad de los pagos
+93	5. Confirmación del pago
+94	5. Conservación de los datos
+95	5. Cuenta de usuario
+96	5. Gestión del consentimiento
+97	5. Plazos de entrega
+98	5. Precios
+99	5. Productos dañados o defectuosos
+100	5. Responsabilidad

@@ -1,0 +1,801 @@
+1	"Buen rendimiento y precio competitivo. Todo el proceso de compra fue sencillo."
+2	"Buena calidad y fácil de montar. El envío fue correcto y el producto cumple con lo prometido."
+3	"Buscábamos una solución resistente para nuestra terraza y este producto ha cumplido todas nuestras expectativas. Muy buena calidad y envío gratuito, un punto muy positivo."
+4	"El cenador es muy resistente y tiene un diseño moderno. Llegó bien protegido y el montaje fue bastante fácil."
+5	"El cenador tiene un diseño muy bonito y parece resistente. La entrega fue puntual y el embalaje estaba en buen estado."
+6	"El producto cumple perfectamente con la descripción. Materiales resistentes y un acabado muy bonito. Muy recomendable."
+7	"Estamos muy contentos con la compra. Los muebles son cómodos y de buena calidad. Sin duda volvería a comprar."
+8	"Funciona perfectamente desde el primer día. La entrega tardó un poco más de lo previsto, pero el producto merece la pena."
+9	"La calidad es muy buena y el resultado final es excelente. Solo habría agradecido recibir las instrucciones un poco más detalladas."
+10	"La caseta tiene muy buenos acabados y ofrece mucho espacio de almacenamiento. El envío fue rápido y todo llegó perfectamente embalado."
+11	"La piscina es exactamente como esperaba. El montaje llevó algo de tiempo, pero el resultado ha sido excelente."
+12	"La piscina superó nuestras expectativas. Perfecta para el verano y muy fácil de instalar. Los niños están encantados."
+13	"La pérgola llegó en perfectas condiciones y la calidad es excelente. La instalación fue más sencilla de lo que esperaba. Muy satisfecho con la compra."
+14	"Las herramientas cumplen con su función y tienen buenos acabados. Todo llegó correctamente embalado y en buen estado."
+15	"Los muebles son cómodos, resistentes y muy elegantes. Han quedado perfectos en la terraza. Excelente compra."
+16	"Material de buena calidad y exactamente como aparecía en la web. Muy buena experiencia de compra."
+17	"Muy buena relación calidad-precio. La barbacoa es robusta y fácil de montar. Sin duda volveré a comprar."
+18	"Pellet de muy buena calidad y con excelente rendimiento. El proceso de compra fue sencillo y la entrega sin incidencias."
+19	"Producto de buena calidad y fácil de instalar. En general, una experiencia de compra positiva."
+20	"Producto de gran calidad y funcionamiento impecable. La descripción de la web era totalmente correcta. Muy recomendable."
+21	&ldquo;Piscina tubular rectangular 404 x 201 x 100 cm Bestway PowerSteel 6 478 litros + bomba, filtro y escala&rdquo; se ha añadido a tu carrito.
+22	(en adelante, el «Sitio Web»), titularidad de
+23	(opcional)
+24	+X clientes satisfechos
+25	, así como las responsabilidades derivadas de la utilización de sus contenidos, incluyendo textos, imágenes, diseños, logotipos, productos, servicios, bases de datos, software y cualquier otro material protegido por la legislación vigente.
+26	, de conformidad con la normativa española y europea en materia de protección de los consumidores.
+27	, el consumidor dispone de un plazo de
+28	, indicando el número de pedido y adjuntando fotografías de la incidencia.
+29	, la
+30	, salvo que la legislación aplicable disponga otra cosa o que Arquisset de Construccio S.L. indique expresamente lo contrario.
+31	, sin perjuicio de los derechos que correspondan a los consumidores conforme a la normativa de la Unión Europea.
+32	, titularidad de
+33	. Nuestro equipo responderá a su consulta en el menor tiempo posible.
+34	08006 Barcelona, España
+35	1. Datos identificativos
+36	1. Objeto
+37	1. Responsable del tratamiento
+38	1. ¿Qué son las cookies?
+39	1. Ámbito de aplicación
+40	10. Contacto
+41	10. Cookies
+42	10. Derecho de desistimiento
+43	10. Garantía legal
+44	10. Impuestos
+45	10. Legislación aplicable
+46	10. Modificaciones de la Política de Cookies
+47	10. Protección de datos
+48	11. Atención al cliente
+49	11. Cookies
+50	11. Excepciones al derecho de desistimiento
+51	11. Menores de edad
+52	11. Modificaciones
+53	11. Reserva de propiedad
+54	12. Garantía legal
+55	12. Legislación aplicable
+56	12. Modificaciones
+57	12. Modificaciones de la Política de Privacidad
+58	13. Contacto
+59	13. Responsabilidad
+60	13. Suspensión del acceso
+61	14 días naturales
+62	14. Legislación aplicable y jurisdicción
+63	14. Protección de datos
+64	15. Atención al cliente
+65	15. Contacto
+66	16. Resolución de litigios
+67	17. Legislación aplicable
+68	2. Derecho de desistimiento
+69	2. Finalidad del tratamiento
+70	2. Identificación del titular
+71	2. Identificación del vendedor
+72	2. Moneda
+73	2. Objeto
+74	2. Responsable
+75	2. Zonas de envío
+76	24 a 48 horas laborables
+77	3. Acceso al sitio web
+78	3. Base jurídica del tratamiento
+79	3. Condiciones de uso
+80	3. Condiciones para aceptar una devolución
+81	3. Formas de pago aceptadas
+82	3. Gastos de envío
+83	3. Productos
+84	3. Tipos de cookies utilizadas
+85	4. Base jurídica
+86	4. Datos tratados
+87	4. Disponibilidad
+88	4. Obligaciones del usuario
+89	4. Preparación del pedido
+90	4. Productos excluidos del derecho de desistimiento
+91	4. Propiedad intelectual e industrial
+92	4. Seguridad de los pagos
+93	5. Confirmación del pago
+94	5. Conservación de los datos
+95	5. Cuenta de usuario
+96	5. Gestión del consentimiento
+97	5. Plazos de entrega
+98	5. Precios
+99	5. Productos dañados o defectuosos
+100	5. Responsabilidad
+101	6. Cómo desactivar las cookies desde el navegador
+102	6. Destinatarios de los datos
+103	6. Disponibilidad del servicio
+104	6. Enlaces externos
+105	6. Procedimiento de devolución
+106	6. Proceso de compra
+107	6. Seguimiento del envío
+108	6. Verificación y prevención del fraude
+109	7. Conservación de las cookies
+110	7. Formas de pago
+111	7. Gastos de devolución
+112	7. Pago rechazado
+113	7. Propiedad intelectual e industrial
+114	7. Protección de datos personales
+115	7. Recepción del pedido
+116	7. Transferencias internacionales
+117	8. Cookies
+118	8. Derechos de los usuarios
+119	8. Enlaces a terceros
+120	8. Envíos
+121	8. Facturación
+122	8. Imposibilidad de entrega
+123	8. Reembolsos
+124	8. Transferencias internacionales
+125	9. Cambios de productos
+126	9. Comercio electrónico
+127	9. Derechos de los usuarios
+128	9. Exclusión de responsabilidad
+129	9. Productos dañados o incidencias
+130	9. Recepción del pedido
+131	9. Reembolsos
+132	9. Seguridad de la información
+133	:product cantidad
+134	Abril 2026
+135	Abrir menú móvil
+136	Acceder
+137	Acceso al área de cliente.
+138	Aceptamos varios métodos de pago seguros, entre ellos tarjetas de crédito y débito, PayPal, Stripe y otros sistemas disponibles durante el proceso de compra. Todas las transacciones se realizan mediante plataformas de pago seguras.
+139	Aceptar todas las cookies.
+140	Actualizar
+141	Actualizar país/región
+142	Actualizar totales
+143	Additional information​
+144	Administraciones públicas y autoridades competentes cuando exista obligación legal.
+145	Agencia Española de Protección de Datos (AEPD)
+146	Al acceder por primera vez al sitio web, el usuario visualizará un panel de configuración de cookies que le permitirá:
+147	Al realizar un pedido, el cliente acepta las condiciones establecidas en esta Política de Pago.
+148	Algunos proveedores de servicios pueden tratar datos fuera del Espacio Económico Europeo.
+149	Amplio catálogo de productos
+150	Apartamento, habitación, escalera, etc.&nbsp;
+151	Apartamento, habitación, etc. (opcional)
+152	Apellidos
+153	Apellidos&nbsp;
+154	Apple Pay (cuando esté disponible).
+155	Arquisset de Construccio S.L. aplica medidas técnicas y organizativas apropiadas para proteger los datos personales frente a pérdida, destrucción, alteración, acceso no autorizado o cualquier otro tratamiento ilícito, teniendo en cuenta el estado de la técnica, la naturaleza de los datos y los riesgos existentes.
+156	Arquisset de Construccio S.L. asumirá los gastos de devolución y, en su caso, de un nuevo envío
+157	Arquisset de Construccio S.L. no almacena ni tiene acceso a los datos completos de las tarjetas bancarias utilizadas por los clientes.
+158	Arquisset de Construccio S.L. no controla dichos sitios ni asume responsabilidad alguna sobre sus contenidos, políticas o servicios.
+159	Arquisset de Construccio S.L. no será responsable de los costes o comisiones que pueda aplicar la entidad emisora del medio de pago.
+160	Arquisset de Construccio S.L. no será responsable de los retrasos o incumplimientos debidos a causas de fuerza mayor, caso fortuito o circunstancias ajenas a su control.
+161	Arquisset de Construccio S.L. no será responsable de:
+162	Arquisset de Construccio S.L. podrá actualizar esta Política de Cookies para adaptarla a cambios legislativos, tecnológicos o a la incorporación de nuevos servicios.
+163	Arquisset de Construccio S.L. podrá modificar en cualquier momento las presentes Condiciones Generales de Uso para adaptarlas a cambios legislativos, técnicos o comerciales.
+164	Arquisset de Construccio S.L. podrá modificar la presente Política de Pago para adaptarla a cambios legislativos, tecnológicos o comerciales.
+165	Arquisset de Construccio S.L. podrá modificar los precios en cualquier momento, sin que ello afecte a los pedidos ya confirmados.
+166	Arquisset de Construccio S.L. podrá suspender el procesamiento del pedido hasta la correcta verificación del pago.
+167	Arquisset de Construccio S.L. podrá suspender o bloquear el acceso al Sitio Web, de forma temporal o definitiva, cuando detecte un uso contrario a la legislación vigente, a estas Condiciones Generales de Uso o que pueda perjudicar al propio Sitio Web o a terceros.
+168	Arquisset de Construccio S.L. realiza envíos a los territorios indicados durante el proceso de compra.
+169	Arquisset de Construccio S.L. realizará los esfuerzos razonables para mantener el Sitio Web disponible de forma continua.
+170	Arquisset de Construccio S.L. se reserva el derecho de rechazar devoluciones que no cumplan estas condiciones cuando la pérdida de valor del producto sea consecuencia de una manipulación distinta de la necesaria para comprobar su naturaleza, características o funcionamiento.
+171	Asesorías fiscales, contables y jurídicas.
+172	Asimismo, los consumidores residentes en la Unión Europea pueden utilizar la Plataforma Europea de Resolución de Litigios en Línea (ODR), disponible en:
+173	Asimismo, si considera que sus derechos no han sido respetados, podrá presentar una reclamación ante la Agencia Española de Protección de Datos (AEPD).
+174	Asistencia técnica dedicada
+175	Astilladoras de Leña
+176	Asunto:
+177	Ataques informáticos, virus u otros elementos maliciosos ajenos al control del Titular.
+178	Atención al Cliente
+179	Atender consultas, solicitudes de información y comunicaciones de los usuarios.
+180	Aumentar cantidad
+181	Aviso Legal
+182	Añadir Al Carrito
+183	Añadir a favoritos
+184	Añadir al carrito
+185	Añadir al carrito: :product
+186	Añadirlos al carrito.
+187	Barbacoa de carbón
+188	Barbacoas
+189	Barra de herramientas fija
+190	Barra lateral del carrito de compra
+191	Borrar búsqueda
+192	Botón de desplazamiento hacia arriba
+193	Buscar
+194	Buscar productos
+195	Cada proveedor dispone de su propia política de privacidad y de cookies.
+196	Calefacción
+197	Calefactores.
+198	Calidad y selección de productos
+199	Calidad, innovación
+200	Calle Avenir 8, 08006 Barcelona, España
+201	Cambiar dirección
+202	Cant.
+203	Cantidad
+204	Cantidad de productos
+205	Carrito
+206	Carrito de compra
+207	Casas Móviles y Prefabricadas
+208	Caseta de jardín
+209	Caseta de jardín de madera
+210	Casetas de jardín
+211	Categorías
+212	Categorías de productos
+213	Cenador de jardín
+214	Cenador para jardín
+215	Cenadores
+216	Cerrado
+217	Cerrar
+218	Cerrar formulario de búsqueda
+219	Cerrar sesión
+220	Circunstancias excepcionales.
+221	Ciudad:
+222	Compartir
+223	Comprar Ahora
+224	Con carácter general, no se realizan transferencias internacionales de datos personales.
+225	Con el fin de garantizar la seguridad de las transacciones, Arquisset de Construccio S.L. podrá realizar verificaciones adicionales cuando existan indicios de fraude o uso indebido de los medios de pago.
+226	Con su embalaje original.
+227	Con todos sus accesorios y documentación.
+228	Condiciones Generales de Uso
+229	Condiciones Generales de Uso (CGU)
+230	Condiciones Generales de Venta
+231	Configurar sus preferencias por categorías.
+232	Confirmación de pedido
+233	Confirmar contraseña&nbsp;
+234	Confirmar el pedido.
+235	Conservar su embalaje original.
+236	Consiento que este sitio web almacene mi información enviada para que puedan responder a mi consulta.
+237	Consultar por WhatsApp
+238	Contactar por WhatsApp
+239	Contacto
+240	Contenidos publicados por terceros.
+241	Contraseña
+242	Contraseña perdida
+243	Contraseña&nbsp;
+244	Contáctanos
+245	Cookies analíticas
+246	Cookies de preferencias
+247	Cookies de publicidad
+248	Cookies de terceros
+249	Cookies técnicas
+250	Correo electrónico de contacto:
+251	Correo electrónico&nbsp;
+252	Correo electrónico:
+253	Cortacéspedes Giro Cero
+254	Crear una cuenta
+255	Cuando el Sitio Web permita la creación de una cuenta, el usuario será responsable de mantener la confidencialidad de sus credenciales de acceso.
+256	Cuando el transportista lo permita, el cliente recibirá la información necesaria para realizar el seguimiento de su pedido.
+257	Cuando esto ocurra, dichas transferencias se realizarán únicamente con las garantías exigidas por el Reglamento (UE) 2016/679.
+258	Cuando la devolución se deba al ejercicio del derecho de desistimiento,
+259	Cuando proceda un reembolso conforme a la Política de Devoluciones y Reembolsos o a la legislación aplicable, este se realizará utilizando, siempre que sea posible, el mismo método de pago empleado en la compra.
+260	Cuenta:
+261	Cumplir las obligaciones legales, fiscales y contables.
+262	Código postal / ZIP&nbsp;
+263	Código postal:
+264	Datos de contacto
+265	Datos de facturación.
+266	Daños derivados del uso indebido del Sitio Web.
+267	De acuerdo con el
+268	De conformidad con el Real Decreto Legislativo 1/2007, el consumidor dispone de un plazo de
+269	De conformidad con el Reglamento (UE) 2016/679 (RGPD), la Ley Orgánica 3/2018 (LOPDGDD) y demás normativa aplicable, se informa a los usuarios de que los datos personales facilitados a través del sitio web serán tratados por:
+270	De conformidad con la legislación vigente, no podrán devolverse, entre otros:
+271	De:
+272	Debido a que tu navegador no es compatible con JavaScript o lo tiene desactivado, por favor, asegúrate de hacer clic en el botón
+273	Demás normativa española y europea aplicable.
+274	Derecho a la limitación del tratamiento.
+275	Derecho a la portabilidad de los datos.
+276	Derecho a la portabilidad.
+277	Derecho a no ser objeto de decisiones automatizadas cuando proceda.
+278	Derecho a retirar el consentimiento en cualquier momento.
+279	Derecho a retirar el consentimiento.
+280	Derecho de acceso.
+281	Derecho de oposición.
+282	Derecho de rectificación.
+283	Derecho de supresión.
+284	Descripción
+285	Descripción de la incidencia.
+286	Desde
+287	Desgaste normal por el uso.
+288	Destino del envío.
+289	Detalles de facturación
+290	Detalles del pedido
+291	Dirección IP y datos de navegación.
+292	Dirección de correo electrónico&nbsp;
+293	Dirección de correo electrónico.
+294	Dirección de envío
+295	Dirección de facturación
+296	Dirección de la calle&nbsp;
+297	Dirección postal.
+298	Dirección:
+299	Disminuir cantidad
+300	Disponibilidad del producto.
+301	Dispositivo utilizado.
+302	Domicilio social:
+303	Ejemplos:
+304	El Responsable no recopila deliberadamente datos personales de menores. Si se detectara que un menor ha facilitado información personal sin autorización, dichos datos serán eliminados lo antes posible.
+305	El Responsable podrá actualizar la presente Política de Privacidad para adaptarla a cambios legislativos, tecnológicos o en la actividad del sitio web.
+306	El Responsable podrá solicitar información adicional para verificar la identidad del solicitante cuando resulte necesario.
+307	El Sitio Web puede contener enlaces a páginas web de terceros.
+308	El Sitio Web utiliza cookies propias y de terceros conforme a la Política de Cookies, donde el usuario puede obtener información detallada y gestionar sus preferencias.
+309	El Titular no controla ni asume responsabilidad alguna sobre los contenidos, servicios, políticas o prácticas de privacidad de dichos sitios web.
+310	El Titular no será responsable de:
+311	El Titular podrá suspender o cancelar el acceso a los usuarios que incumplan estas condiciones.
+312	El Titular realiza sus mejores esfuerzos para garantizar la disponibilidad y el correcto funcionamiento del sitio web.
+313	El Titular se reserva el derecho de modificar en cualquier momento el presente Aviso Legal con el fin de adaptarlo a cambios legislativos, jurisprudenciales o de funcionamiento del sitio web.
+314	El acceso al Sitio Web es gratuito, sin perjuicio de que la contratación de determinados productos o servicios esté sujeta al pago del precio correspondiente.
+315	El acceso al sitio web implica la aceptación plena y sin reservas de las presentes condiciones.
+316	El acceso y uso del Sitio Web implica la aceptación plena y sin reservas de las presentes Condiciones Generales de Uso.
+317	El cliente deberá comprobar el estado del pedido en el momento de la entrega.
+318	El cliente recibirá un correo electrónico con la confirmación de su pedido.
+319	El consentimiento otorgado por el usuario.
+320	El cumplimiento de obligaciones legales.
+321	El interés legítimo del Responsable para mejorar sus servicios, prevenir el fraude y garantizar la seguridad del sitio web.
+322	El pago se realizará mediante plataformas seguras que garantizan la protección de los datos financieros del cliente.
+323	El pedido se considerará confirmado una vez que el pago haya sido autorizado y validado correctamente.
+324	El plazo de entrega depende del tipo de producto y del destino del envío. Una vez confirmado el pedido, nuestro equipo lo prepara y expide lo antes posible. Recibirá información de seguimiento cuando esté disponible.
+325	El plazo de entrega dependerá del tipo de producto, la disponibilidad y la dirección de destino.
+326	El presente Aviso Legal regula el acceso, navegación y utilización del sitio web
+327	El presente Aviso Legal se rige por la legislación española.
+328	El producto deberá devolverse:
+329	El reembolso se efectuará dentro de los plazos legalmente establecidos y una vez verificadas las condiciones de la devolución.
+330	El reembolso se efectuará utilizando el mismo medio de pago empleado por el cliente, una vez recibidos y comprobados los productos.
+331	El reembolso se realizará
+332	El riesgo sobre los productos se transmitirá al consumidor en el momento de la entrega.
+333	El sitio web podrá aceptar, entre otros, los siguientes medios de pago:
+334	El sitio web puede contener enlaces a páginas de terceros.
+335	El tratamiento de los datos personales se basa en una o varias de las siguientes bases jurídicas:
+336	El tratamiento de los datos personales se realiza conforme al Reglamento (UE) 2016/679 (RGPD), la Ley Orgánica 3/2018 (LOPDGDD) y demás normativa aplicable.
+337	El tratamiento de los datos personales se realiza conforme al Reglamento (UE) 2016/679 (RGPD), la Ley Orgánica 3/2018 (LOPDGDD) y la Política de Privacidad publicada en el Sitio Web.
+338	El uso indebido que los usuarios hagan del sitio web.
+339	El usuario declara ser mayor de edad y disponer de capacidad legal suficiente para utilizar este Sitio Web y realizar compras.
+340	El usuario podrá ejercer los derechos reconocidos por la normativa de protección de datos:
+341	El usuario podrá retirar dicho consentimiento en cualquier momento.
+342	El usuario puede eliminar o bloquear las cookies desde la configuración de su navegador.
+343	El usuario se compromete a utilizar el sitio web de forma lícita, diligente y conforme a la legislación vigente, la buena fe, el orden público y el presente Aviso Legal.
+344	El usuario se compromete a:
+345	El usuario será responsable de todas las actividades realizadas desde su cuenta.
+346	El usuario utiliza el Sitio Web bajo su propia responsabilidad.
+347	Elegir el método de transporte.
+348	Elige una opción&hellip;
+349	Empiece a escribir para ver los productos que busca.
+350	Empresa transportista.
+351	Empresas de chat en línea.
+352	Empresas de transporte y logística para la entrega de pedidos.
+353	En <strong>:app</strong> encontrará una amplia selección de materiales de construcción, productos para jardín, pérgolas, piscinas, barbacoas, pellet, mobiliario de exterior y equipamiento profesional. Trabajamos para ofrecer productos de calidad, precios competitivos y <strong>envío gratuito</strong> en todos los pedidos.
+354	En adelante, el «Titular».
+355	En caso de conflicto o controversia relacionada con el sitio web, las partes se someterán a los Juzgados y Tribunales que correspondan conforme a la normativa vigente en materia de consumidores y usuarios.
+356	En caso de conflicto o controversia, las partes se someterán a los Juzgados y Tribunales competentes conforme a la normativa española sobre consumidores y usuarios, sin perjuicio de los derechos que correspondan al consumidor según la legislación aplicable.
+357	En caso de conflicto, las partes intentarán resolverlo de forma amistosa.
+358	En caso de devolución del pedido al remitente, Arquisset de Construccio S.L. se pondrá en contacto con el cliente para acordar una nueva entrega.
+359	En caso de diferencia de precio, se realizará el correspondiente abono o cargo.
+360	En caso de error en el envío, producto defectuoso o falta de conformidad,
+361	En caso de falta de conformidad, el consumidor podrá solicitar la reparación, sustitución, reducción del precio o resolución del contrato, en los términos establecidos por la legislación aplicable.
+362	En caso de falta de conformidad, el consumidor tendrá derecho, según corresponda, a la reparación, sustitución, rebaja del precio o resolución del contrato, de acuerdo con la legislación aplicable.
+363	En caso de uso no autorizado, deberá comunicarlo inmediatamente a
+364	En caso de utilizar proveedores ubicados fuera del Espacio Económico Europeo, dichas transferencias se realizarán únicamente cuando existan garantías adecuadas conforme a los artículos 44 y siguientes del Reglamento (UE) 2016/679.
+365	En circunstancias excepcionales, como campañas promocionales, periodos de alta demanda, condiciones meteorológicas adversas o causas de fuerza mayor, los plazos podrán verse ampliados.
+366	En cumplimiento de lo dispuesto en la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y de Comercio Electrónico (LSSI-CE), se informa a los usuarios de los siguientes datos del titular del sitio web:
+367	En estos casos, podrá solicitar documentación adicional o cancelar el pedido si no es posible verificar la legitimidad de la operación.
+368	En los pedidos con destino fuera del territorio donde se aplique el IVA español, el cliente podrá estar sujeto al pago de impuestos, derechos de aduana o tasas locales, que serán de su exclusiva responsabilidad.
+369	En perfecto estado.
+370	En todos nuestros productos
+371	Enlace copiado
+372	Enlace de imagen
+373	Entidades financieras y proveedores de servicios de pago.
+374	Entre estos servicios pueden encontrarse:
+375	Enviar
+376	Enviar a
+377	Enviar comunicaciones comerciales, promociones o newsletters cuando el usuario haya prestado su consentimiento.
+378	Envío
+379	Envío a toda España
+380	Envío gratuito
+381	Envío gratuito y devoluciones sencillas
+382	Envío gratuito · Garantía 3 años · Soporte técnico propio
+383	Equipos industriales.
+384	Equipos para jardinería.
+385	Errores técnicos o de funcionamiento.
+386	Es responsabilidad del cliente facilitar datos de facturación correctos y completos.
+387	Escribe tu mensaje aquí...
+388	Escríbenos por email
+389	España
+390	Esperar la reposición del producto.
+391	Estado
+392	Estamos aquí para ayudarle
+393	Estar correctamente protegidos durante el transporte de devolución.
+394	Estar en perfecto estado.
+395	Estas cookies ayudan a mejorar continuamente el funcionamiento del sitio.
+396	Estas cookies no requieren el consentimiento del usuario.
+397	Estas cookies solo se instalarán si el usuario presta su consentimiento.
+398	Este sitio web no está dirigido a menores de 18 años.
+399	Este sitio web puede utilizar las siguientes categorías de cookies:
+400	Este sitio web puede utilizar servicios proporcionados por terceros que instalan sus propias cookies para ofrecer funcionalidades o realizar análisis estadísticos.
+401	Este sitio web utiliza cookies propias y de terceros para mejorar la experiencia del usuario, analizar la navegación y ofrecer determinados servicios.
+402	Este sitio web utiliza cookies técnicas, analíticas y, en su caso, publicitarias.
+403	Facilitar información veraz cuando sea requerida.
+404	Fecha
+405	Fecha de recepción del pedido.
+406	Filtro de precio
+407	Finalizar compra
+408	Financiación
+409	Formulario de Contacto
+410	Formulario de contacto
+411	Fotografías del producto y del embalaje.
+412	Garantía 3 años
+413	Garantía de calidad
+414	Generador eléctrico
+415	Generadores Eléctricos
+416	Generadores Eléctricos Inverter
+417	Generadores de apoyo solar
+418	Generadores y Energía
+419	Generadores.
+420	Gestionar la relación comercial con clientes y proveedores.
+421	Gestionar los pedidos realizados a través del sitio web.
+422	Gestión del carrito de compra.
+423	Google Pay (cuando esté disponible).
+424	Grupos
+425	Hace 1 mes
+426	Hace 1 semana
+427	Hace 2 meses
+428	Hace 2 semanas
+429	Hace 3 semanas
+430	Hace 6 semanas
+431	Haga clic para ampliar
+432	Hemos recibido tu pedido correctamente. Aquí tienes el resumen:
+433	Herramienta para trabajo de madera
+434	Herramientas para madera
+435	Hola
+436	Horario de atención
+437	Idioma.
+438	Imagen anterior
+439	Imagen siguiente
+440	Incluir todos los accesorios, manuales y documentación suministrados.
+441	Información Legal
+442	Información obtenida mediante cookies, cuando corresponda.
+443	Información sobre pedidos y compras.
+444	Iniciar sesión
+445	Inicio
+446	Instalaciones o modificaciones realizadas por terceros no autorizados.
+447	Intentamos responder a todas las consultas en un plazo de
+448	Intentar acceder sin autorización a áreas restringidas del sitio.
+449	Interrupciones temporales del servicio.
+450	Introducir los datos de facturación y envío.
+451	Introducir virus, malware o cualquier otro elemento susceptible de dañar los sistemas del Titular o de terceros.
+452	Ir a la tienda
+453	Jardín y Exterior
+454	Junio 2026
+455	La comunicación deberá incluir:
+456	La desactivación de determinadas cookies puede afectar al correcto funcionamiento del sitio web o impedir el uso de algunas funcionalidades.
+457	La ejecución de un contrato de compraventa o de prestación de servicios.
+458	La elección realizada podrá modificarse en cualquier momento mediante el enlace «Configuración de Cookies» disponible en el sitio web.
+459	La factura podrá emitirse en formato electrónico, salvo que el cliente solicite expresamente otro formato cuando la normativa lo permita.
+460	La garantía no cubre daños derivados del uso indebido, accidentes, desgaste normal o manipulaciones no autorizadas.
+461	La garantía no cubrirá los daños derivados de:
+462	La información detallada sobre su utilización, configuración y gestión del consentimiento se encuentra disponible en la Política de Cookies.
+463	La presencia de virus o programas maliciosos introducidos por terceros.
+464	La presente Política de Devoluciones y Reembolsos regula las condiciones aplicables a las devoluciones, cambios y reembolsos de los productos adquiridos a través del sitio web
+465	La presente Política de Devoluciones y Reembolsos se rige por la legislación española y, en particular, por el
+466	La presente Política de Envíos regula las condiciones de preparación, expedición y entrega de los productos adquiridos a través del sitio web
+467	La presente Política de Pago regula las condiciones aplicables a los pagos realizados en el sitio web
+468	La propiedad de los productos permanecerá en poder de Arquisset de Construccio S.L. hasta que se haya recibido el pago completo del importe correspondiente.
+469	La realización de un pedido implica la aceptación plena de las presentes condiciones.
+470	La responsabilidad del vendedor quedará limitada al importe efectivamente abonado por el cliente, salvo disposición legal en contrario.
+471	La utilización de cookies técnicas se basa en el interés legítimo y en la necesidad de prestar el servicio solicitado.
+472	Las condiciones de compra, precios, formas de pago, entrega, devoluciones y derecho de desistimiento se regulan en las Condiciones Generales de Venta.
+473	Las cookies analíticas, publicitarias y de personalización únicamente se instalarán cuando el usuario haya otorgado su consentimiento mediante el banner de cookies.
+474	Las cookies de sesión se eliminan automáticamente al cerrar el navegador.
+475	Las cookies permanecerán almacenadas únicamente durante el tiempo necesario para cumplir su finalidad.
+476	Las cookies persistentes permanecerán activas durante el período definido por cada proveedor o hasta que el usuario las elimine manualmente.
+477	Las cookies son pequeños archivos de texto que se almacenan en el dispositivo del usuario (ordenador, teléfono móvil, tableta u otro dispositivo) cuando visita un sitio web.
+478	Las fotografías, descripciones y características tienen carácter informativo. Aunque se procura la máxima exactitud, pueden existir pequeñas variaciones respecto al producto final.
+479	Las modificaciones serán publicadas en esta misma página y entrarán en vigor desde su publicación.
+480	Las modificaciones serán publicadas en esta misma página y producirán efectos desde su publicación.
+481	Las modificaciones serán publicadas en esta página y serán aplicables desde su fecha de publicación.
+482	Las nuevas condiciones serán publicadas en el Sitio Web y entrarán en vigor desde su publicación.
+483	Las presentes Condiciones Generales de Uso regulan el acceso, la navegación y la utilización del sitio web
+484	Las presentes Condiciones Generales de Uso se rigen por la legislación española.
+485	Las presentes Condiciones Generales de Venta regulan la compra de productos realizada a través del sitio web
+486	Las presentes Condiciones Generales de Venta se rigen por la legislación española y, en particular, por:
+487	Las solicitudes podrán dirigirse a:
+488	Ley 34/2002 (LSSI-CE)
+489	Ley 34/2002, de Servicios de la Sociedad de la Información y Comercio Electrónico (LSSI-CE).
+490	Ley Orgánica 3/2018 (LOPDGDD).
+491	Login
+492	Logotipo del sitio
+493	Los cambios estarán sujetos a la disponibilidad del nuevo producto solicitado.
+494	Los datos personales facilitados durante el proceso de compra serán tratados conforme al Reglamento (UE) 2016/679 (RGPD), la Ley Orgánica 3/2018 (LOPDGDD) y la Política de Privacidad del sitio web.
+495	Los datos personales se conservarán durante el tiempo necesario para cumplir con la finalidad para la que fueron recogidos.
+496	Los datos personales serán tratados para las siguientes finalidades:
+497	Los datos podrán ser comunicados únicamente cuando sea necesario a:
+498	Los datos utilizados para comunicaciones comerciales se conservarán mientras el usuario no retire su consentimiento.
+499	Los daños derivados del uso del sitio web.
+500	Los fallos de conexión a Internet.
+501	Los gastos de transporte, montaje, instalación, seguros u otros servicios adicionales se indicarán claramente antes de finalizar el pedido.
+502	Los gastos directos de devolución correrán a cargo del cliente, salvo que la legislación aplicable disponga lo contrario o el producto presente un defecto de origen.
+503	Los impuestos aplicables se calcularán de acuerdo con la normativa vigente y aparecerán desglosados durante el proceso de compra cuando sea necesario.
+504	Los pedidos se entregarán en la dirección indicada por el cliente.
+505	Los pedidos se preparan una vez confirmado el pago.
+506	Los plazos de entrega son orientativos y pueden variar según:
+507	Los principales navegadores ofrecen esta posibilidad en sus opciones de privacidad y seguridad.
+508	Los productos comercializados a través del sitio web están sujetos a la legislación española sobre consumidores y usuarios, incluyendo el Real Decreto Legislativo 1/2007 y demás normativa aplicable.
+509	Los productos comercializados incluyen, entre otros:
+510	Los usuarios pueden ejercer en cualquier momento los siguientes derechos:
+511	Lunes a viernes:
+512	Manipulación incorrecta.
+513	Maquinaria y Transporte
+514	Materiales de construcción.
+515	Mayo 2026
+516	Mejorar la experiencia de navegación, la calidad del servicio y la seguridad del sitio web.
+517	Mensaje
+518	Mi carrito
+519	Mi cuenta
+520	Minidumpers
+521	Mis pedidos
+522	Moneda.
+523	Mostrar
+524	Muebles de jardín
+525	Más
+526	Más de una decena de categorías para la construcción, el jardín, las piscinas, las pérgolas, la calefacción, el taller y el equipamiento profesional.
+527	Método de pago:
+528	Métodos de pago
+529	Navegación entre páginas.
+530	Navegación móvil
+531	Navegación principal
+532	No haber sido utilizados ni montados.
+533	No introducir virus, malware o cualquier otro elemento que pueda dañar los sistemas del Sitio Web o de terceros.
+534	No obstante, ningún sistema de transmisión o almacenamiento de información puede garantizar una seguridad absoluta.
+535	No obstante, no garantiza la ausencia de interrupciones derivadas de tareas de mantenimiento, incidencias técnicas, problemas de comunicaciones o causas de fuerza mayor.
+536	No obstante, no garantiza que el sitio permanezca disponible de forma permanente ni que esté libre de errores, interrupciones o incidencias técnicas.
+537	No podrá ejercerse el derecho de desistimiento respecto de los productos excluidos por la legislación vigente, entre ellos:
+538	No realizar actuaciones que puedan afectar al funcionamiento, seguridad o disponibilidad del Sitio Web.
+539	No se aplican gastos de envío adicionales durante el proceso de compra, salvo que se indique expresamente para servicios especiales solicitados por el cliente, como entregas urgentes, montajes o servicios personalizados.
+540	No se han encontrado productos.
+541	No se solicitan deliberadamente categorías especiales de datos personales.
+542	No utilizar el Sitio Web con fines fraudulentos o ilícitos.
+543	Nombre
+544	Nombre completo&nbsp;
+545	Nombre de la calle y número de la casa
+546	Nombre de la empresa&nbsp;
+547	Nombre de usuario o correo electrónico
+548	Nombre de usuario o correo electrónico&nbsp;
+549	Nombre y apellidos.
+550	Nombre&nbsp;
+551	Notas del pedido&nbsp;
+552	Notas sobre tu pedido, por ejemplo, notas especiales para la entrega.
+553	Nuestras categorías
+554	Nuestro equipo trabaja para preparar y expedir los pedidos en el menor tiempo posible, respetando los controles de calidad y seguridad.
+555	Nuestro servicio de atención al cliente está disponible en el siguiente horario:
+556	Nuestros productos destacados
+557	Nuestros remolques
+558	Nueva contraseña&nbsp;
+559	Nuevo mensaje de contacto
+560	Nuevo pedido
+561	Nuevo pedido recibido
+562	Número de pedido.
+563	Número de teléfono.
+564	Número de visitas.
+565	Obligatorio
+566	Oferta
+567	Ofrecemos
+568	Opiniones de nuestros clientes
+569	Orden predeterminado
+570	Ordenar por los últimos
+571	Ordenar por popularidad
+572	Ordenar por precio: alto a bajo
+573	Ordenar por precio: bajo a alto
+574	Otros métodos de pago que puedan incorporarse en el futuro.
+575	Otros métodos disponibles durante el proceso de compra.
+576	Otros productos excluidos por el artículo 103 del Real Decreto Legislativo 1/2007.
+577	Otros supuestos previstos en el artículo 103 del Real Decreto Legislativo 1/2007.
+578	Paginación de producto
+579	Pago seguro
+580	Palet de leña
+581	Palets de leña.
+582	Pantalla completa
+583	Para cualquier consulta relacionada con devoluciones, cambios o reembolsos, puede contactar con:
+584	Para cualquier consulta relacionada con estas Condiciones Generales de Uso, puede contactar con:
+585	Para cualquier consulta relacionada con la protección de datos personales puede contactar con:
+586	Para cualquier consulta relacionada con los envíos, puede contactar con nuestro servicio de atención al cliente:
+587	Para cualquier consulta relacionada con los pagos, puede ponerse en contacto con nosotros:
+588	Para cualquier consulta relacionada con pedidos, devoluciones, garantías o reclamaciones, el cliente podrá contactar con:
+589	Para ejercer este derecho deberá comunicarlo por escrito a:
+590	Para ejercer este derecho, deberá comunicar su decisión mediante un correo electrónico a:
+591	Para ejercer estos derechos deberá enviarse una solicitud, indicando claramente el derecho que desea ejercer, a:
+592	Para facilitar las compras, el Sitio Web podrá ofrecer uno o varios de los siguientes métodos de pago:
+593	Para que una devolución sea aceptada, los productos deberán:
+594	Para realizar una compra el cliente deberá:
+595	Payment information
+596	País / Región
+597	País / Región&nbsp;
+598	Pedido
+599	Pedido completado
+600	Pedido de la tienda
+601	Pellet para calefacción
+602	Pergolas-carpas-y-cenadores
+603	Permiten conocer cómo interactúan los visitantes con el sitio web mediante la recopilación de información estadística anónima.
+604	Permiten mostrar anuncios relacionados con los intereses del usuario.
+605	Permiten recordar determinadas configuraciones elegidas por el usuario, como:
+606	Piscina desmontable
+607	Piscinas desmontables
+608	Piscinas.
+609	Plataformas elevadoras
+610	Población&nbsp;
+611	Podrán tratarse las siguientes categorías de datos:
+612	Política de Cookies
+613	Política de Devoluciones y Reembolsos
+614	Política de Envíos
+615	Política de Pago
+616	Política de Privacidad
+617	Posteriormente, se conservarán bloqueados durante los plazos exigidos por la legislación fiscal, mercantil y administrativa, y serán eliminados de forma segura una vez transcurridos dichos plazos.
+618	Precio
+619	Preferencias de navegación.
+620	Preguntas Frecuentes (FAQ)
+621	Proceso de compra.
+622	Producto
+623	Producto anterior
+624	Producto o productos que desea devolver.
+625	Productos claramente personalizados.
+626	Productos confeccionados bajo pedido o a medida.
+627	Productos fabricados conforme a especificaciones del cliente.
+628	Productos fabricados conforme a las especificaciones del cliente.
+629	Productos para particulares y profesionales
+630	Productos para taller.
+631	Productos precintados que no sean aptos para ser devueltos por razones de protección de la salud o higiene y cuyo precinto haya sido retirado.
+632	Productos precintados que no sean aptos para su devolución por razones de protección de la salud o higiene y cuyo precinto haya sido retirado.
+633	Proveedores tecnológicos que presten servicios de alojamiento, mantenimiento o soporte del sitio web.
+634	Puede consultar toda la información en la Política de Cookies.
+635	Puede ponerse en contacto con nosotros a través de los siguientes medios:
+636	Puede ponerse en contacto con nosotros en cualquier momento enviando un correo electrónico a
+637	Pueden utilizarse para limitar el número de veces que se muestra un anuncio y medir la eficacia de las campañas publicitarias.
+638	Página :n
+639	Páginas más consultadas.
+640	Pérgola bioclimática
+641	Pérgola de aluminio
+642	Pérgolas para jardines y terrazas
+643	Pérgolas.
+644	Queda prohibida la reproducción, distribución, modificación, comunicación pública o cualquier otra forma de explotación sin autorización previa y por escrito.
+645	Queda prohibida la reproducción, distribución, transformación, comunicación pública o cualquier otra forma de explotación sin autorización previa y por escrito del Titular.
+646	Queda prohibido:
+647	Real Decreto Legislativo 1/2007, por el que se aprueba el texto refundido de la Ley General para la Defensa de los Consumidores y Usuarios.
+648	Realiza tu pago mediante transferencia bancaria. Usa el número de tu pedido como concepto o referencia. Tu pedido se preparará y enviará una vez confirmemos la recepción del importe. Recibirás un email con todos los datos bancarios al finalizar la compra.
+649	Realizar el pedido
+650	Rechazar todas las cookies no esenciales.
+651	Recordarme
+652	Reembolso rápido y seguro
+653	Register
+654	Registering for this site allows you to access your order status and history. Just fill in the fields below, and we\'ll get a new account set up for you in no time. We will only ask you for information necessary to make the purchase process faster and easier.
+655	Registrarse
+656	Región / Provincia
+657	Reglamento (UE) 2016/679 (RGPD)
+658	Respetar los derechos de propiedad intelectual e industrial del Titular.
+659	Responsable del sitio web:
+660	Responsable:
+661	Restablecer contraseña
+662	Resultados para «:term»
+663	Rápido y con seguimiento
+664	Salvo indicación expresa en contrario, los precios incluyen el IVA aplicable conforme a la legislación española.
+665	Salvo indicación expresa en contrario, los precios incluyen el Impuesto sobre el Valor Añadido (IVA) aplicable conforme a la legislación española.
+666	Se recomienda comprobar el estado del paquete en el momento de la entrega.
+667	Se recomienda conservar el justificante del envío hasta la finalización del proceso.
+668	Seguir comprando
+669	Seguridad del sitio web.
+670	Selecciona un país/región&hellip;
+671	Seleccionar la forma de pago.
+672	Seleccionar los productos.
+673	Selección de materiales y equipos diseñados para ofrecer durabilidad, funcionalidad y una excelente relación calidad-precio.
+674	Show sidebar
+675	Si desea realizar un envío a un destino no disponible en la tienda online, puede ponerse en contacto con nuestro servicio de atención al cliente en:
+676	Si detecta daños visibles o incidencias en el embalaje, deberá hacerlo constar en el albarán del transportista y comunicarlo al vendedor en un plazo máximo de 48 horas.
+677	Si el cliente desea cambiar un producto por otro diferente, deberá ponerse en contacto con nuestro servicio de atención al cliente.
+678	Si el cliente recibe un producto dañado durante el transporte, defectuoso o diferente al solicitado, deberá comunicar la incidencia en el menor plazo posible enviando un correo electrónico a
+679	Si el cliente recibe un producto dañado, defectuoso o diferente al solicitado, deberá comunicarlo lo antes posible enviando un correo electrónico a
+680	Si el embalaje presenta daños visibles o el pedido llega incompleto, el cliente deberá indicarlo en el justificante del transportista y comunicar la incidencia a
+681	Si el usuario considera que sus derechos no han sido respetados, podrá presentar una reclamación ante la
+682	Si el usuario no está de acuerdo con estas condiciones, deberá abstenerse de utilizar el Sitio Web.
+683	Si la entrega no pudiera efectuarse por causas imputables al cliente (dirección incorrecta, ausencia reiterada u otros motivos similares), el transportista podrá realizar nuevos intentos o depositar el envío según sus procedimientos.
+684	Si no fuera posible, serán competentes los Juzgados y Tribunales que correspondan conforme a la legislación española en materia de consumidores y usuarios.
+685	Si se produjera un retraso significativo, el cliente será informado a la mayor brevedad posible.
+686	Si tiene alguna pregunta sobre nuestros productos, un pedido, un envío, una devolución o cualquier otro asunto relacionado con nuestros servicios, nuestro equipo de atención al cliente estará encantado de ayudarle.
+687	Si una entidad financiera rechaza el pago, el pedido no será aceptado y el cliente será informado para que pueda utilizar otro método de pago.
+688	Si, una vez realizado el pedido, un artículo no estuviera disponible, el cliente será informado lo antes posible y podrá optar por:
+689	Siguiente producto
+690	Sin categoría
+691	Sin utilizar.
+692	Sitio web:
+693	Solicitar el reembolso íntegro del importe abonado.
+694	Solo se instalarán previo consentimiento del usuario.
+695	Soluciones adaptadas tanto a proyectos de bricolaje y mejora del hogar como a necesidades profesionales.
+696	Son necesarias para el funcionamiento del sitio web y permiten funciones esenciales como:
+697	Soporte técnico propio
+698	Stock propio
+699	Stripe o plataformas de pago.
+700	Su finalidad es permitir el correcto funcionamiento del sitio, recordar determinadas preferencias, mejorar la experiencia de navegación, analizar el uso del sitio web y, en algunos casos, mostrar publicidad personalizada.
+701	Subtotal
+702	Sustituirlo por otro de características similares.
+703	Sábados, domingos y festivos:
+704	Sí, contamos con soporte técnico propio para ayudarle antes y después de su compra. Contáctenos si necesita asistencia con la instalación o el uso de su producto.
+705	Sí. Si es consumidor, dispone de 14 días naturales desde la recepción del pedido para ejercer su derecho de desistimiento, de acuerdo con la legislación vigente. Consulte nuestra Política de Devoluciones y Reembolsos para conocer las condiciones.
+706	Tarjetas de crédito y débito (Visa, Mastercard u otras compatibles).
+707	Tarjetas de crédito y débito.
+708	Te avisaremos en cuanto tu pedido salga hacia tu dirección. Si tienes cualquier duda, responde a este correo.
+709	Techo para terraza
+710	Techos para terrazas
+711	Teléfono&nbsp;
+712	Teléfono:
+713	Tiempo de navegación.
+714	Tienda
+715	Titular:
+716	Toda la información relativa al tratamiento de datos personales se encuentra disponible en la Política de Privacidad del sitio web.
+717	Todavía no has realizado ningún pedido.
+718	Todo
+719	Todos los contenidos del Sitio Web, incluyendo textos, fotografías, imágenes, logotipos, marcas, diseños, vídeos, gráficos, software, bases de datos y código fuente, son propiedad de Arquisset de Construccio S.L. o de sus respectivos titulares y están protegidos por la legislación vigente.
+720	Todos los contenidos del sitio web, incluyendo, entre otros, textos, fotografías, imágenes, logotipos, marcas, nombres comerciales, diseños, vídeos, código fuente y software, son propiedad del Titular o de terceros que han autorizado su utilización y están protegidos por la normativa española, europea e internacional sobre propiedad intelectual e industrial.
+721	Todos los pagos se procesan mediante plataformas de pago seguras que utilizan protocolos de cifrado SSL/TLS y cumplen con los estándares internacionales de seguridad para la protección de la información financiera.
+722	Todos los pedidos están sujetos a la disponibilidad del producto.
+723	Todos los pedidos realizados en
+724	Todos los pedidos realizados en la tienda disfrutan de envío gratuito.
+725	Todos los precios publicados en el Sitio Web se expresan en
+726	Todos los precios se muestran en euros (€).
+727	Todos los productos vendidos a consumidores cuentan con la garantía legal prevista en la normativa española vigente.
+728	Todos los productos vendidos a consumidores cuentan con la garantía legal prevista por la normativa española.
+729	Todos los proveedores que traten datos personales por cuenta del Responsable actúan conforme a contratos de tratamiento de datos y aplican las medidas de seguridad exigidas por la normativa vigente.
+730	Todos nuestros productos están cubiertos por la garantía legal vigente. Si recibe un artículo defectuoso o que no corresponde con su pedido, nuestro equipo le ofrecerá una solución rápida, ya sea mediante reparación, sustitución o reembolso, según corresponda.
+731	Total
+732	Totales del carrito
+733	Tractores Cortacésped
+734	Tramitar pagos, envíos, devoluciones y garantías.
+735	Transferencia bancaria directa
+736	Transferencia bancaria.
+737	Tras la confirmación del pedido, el cliente recibirá un correo electrónico con el resumen de la compra.
+738	Trituradoras Semiprofesionales
+739	Tu carrito está vacío.
+740	Una vez autorizada la devolución, el cliente recibirá las instrucciones necesarias para realizar el envío del producto.
+741	Una vez comprobada la incidencia, Arquisset de Construccio S.L. ofrecerá la reparación, sustitución, devolución del importe o cualquier otra solución prevista por la legislación vigente.
+742	Una vez confirmado el pedido, el cliente recibirá la correspondiente factura conforme a la legislación fiscal española.
+743	Una vez recibida e inspeccionada la devolución, el reembolso se efectuará utilizando el mismo método de pago empleado en la compra. El proceso se realizará dentro de los plazos establecidos por la legislación vigente.
+744	Una vez recibidos los productos y comprobado su estado, el reembolso se efectuará utilizando el mismo medio de pago empleado por el cliente, salvo acuerdo expreso en contrario.
+745	Una vez verificada la reclamación, se ofrecerá la solución que corresponda conforme a la legislación vigente.
+746	Uso indebido.
+747	Utilizar el Sitio Web de forma lícita y conforme a la legislación vigente.
+748	Utilizar el sitio con fines ilícitos o fraudulentos.
+749	Utilizar los contenidos del sitio para actividades comerciales no autorizadas.
+750	Ver catálogo
+751	Ver productos
+752	Vista de cuadrícula 3
+753	Vista de cuadrícula 4
+754	Volver a productos
+755	You May Be Interested In…
+756	Your order
+757	a toda España
+758	antes de realizar tu pedido. De no hacerlo, se te podría cobrar más de la cantidad indicada arriba.
+759	artículos
+760	desde la recepción de la comunicación del desistimiento, pudiendo ser retenido hasta recibir los productos o hasta que el cliente aporte una prueba suficiente de su devolución, conforme a la legislación vigente.
+761	desde la recepción del pedido para desistir del contrato sin necesidad de justificar su decisión.
+762	desde la recepción del pedido para ejercer su derecho de desistimiento sin necesidad de justificar su decisión.
+763	desde su recepción para ejercer su derecho de desistimiento, siempre que el artículo se encuentre en su estado original y cumpla las condiciones de devolución.
+764	disfrutan de envío gratuito.
+765	en todos los pedidos. Si desea devolver un producto, dispone de
+766	en un plazo máximo de 14 días naturales
+767	en un plazo máximo de 48 horas desde la recepción.
+768	envío gratuito
+769	euros (€)
+770	los gastos directos del envío de devolución serán asumidos por el cliente
+771	miércoles 14 de octubre
+772	para tu jardín
+773	viernes 9 de octubre
+774	y confianza
+775	y el
+776	¡Gracias! Tu pedido ha sido recibido correctamente.
+777	¡Hola! Me gustaría recibir más información sobre vuestros productos.
+778	¡Hola! Me interesa el producto: :product. ¿Podéis darme más información?
+779	© 2026 Arquisset de Construccio S.L. Todos los derechos reservados.
+780	«:product» se ha añadido a tu carrito
+781	· Envío en
+782	· basado en 20 opiniones verificadas
+783	¿Cuánto tarda en llegar mi pedido?
+784	¿Cómo puedo contactar con el servicio de atención al cliente?
+785	¿En qué podemos ayudarte?
+786	¿Enviar a una dirección diferente?
+787	¿Ha olvidado su contraseña?
+788	¿Listo para equipar tu jardín y tu taller?
+789	¿Los gastos de envío son gratuitos?
+790	¿Necesitas ayuda?
+791	¿Ofrecen soporte técnico o instalación?
+792	¿Perdiste tu contraseña? Por favor, introduce tu nombre de usuario o correo electrónico. Recibirás un enlace para crear una contraseña nueva por correo electrónico.
+793	¿Por qué elegirnos?
+794	¿Puedo devolver un producto?
+795	¿Qué métodos de pago aceptan?
+796	Únicamente aparecerán durante el proceso de compra los métodos de pago disponibles para el cliente.
+797	⚠️ IMPORTANTE: debes indicar el NÚMERO DE TU PEDIDO como concepto o referencia de la transferencia. Sin esta referencia no podremos identificar tu pago y tu pedido se retrasará
+798	✅ Envío gratuito a toda España
+799	✔ Envío a toda España
+800	✔ Soporte técnico propio
+801	📦 Entrega estimada: entre el

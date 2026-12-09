@@ -1,0 +1,100 @@
+701	Subtotal
+702	Sustituirlo por otro de características similares.
+703	Sábados, domingos y festivos:
+704	Sí, contamos con soporte técnico propio para ayudarle antes y después de su compra. Contáctenos si necesita asistencia con la instalación o el uso de su producto.
+705	Sí. Si es consumidor, dispone de 14 días naturales desde la recepción del pedido para ejercer su derecho de desistimiento, de acuerdo con la legislación vigente. Consulte nuestra Política de Devoluciones y Reembolsos para conocer las condiciones.
+706	Tarjetas de crédito y débito (Visa, Mastercard u otras compatibles).
+707	Tarjetas de crédito y débito.
+708	Te avisaremos en cuanto tu pedido salga hacia tu dirección. Si tienes cualquier duda, responde a este correo.
+709	Techo para terraza
+710	Techos para terrazas
+711	Teléfono&nbsp;
+712	Teléfono:
+713	Tiempo de navegación.
+714	Tienda
+715	Titular:
+716	Toda la información relativa al tratamiento de datos personales se encuentra disponible en la Política de Privacidad del sitio web.
+717	Todavía no has realizado ningún pedido.
+718	Todo
+719	Todos los contenidos del Sitio Web, incluyendo textos, fotografías, imágenes, logotipos, marcas, diseños, vídeos, gráficos, software, bases de datos y código fuente, son propiedad de Arquisset de Construccio S.L. o de sus respectivos titulares y están protegidos por la legislación vigente.
+720	Todos los contenidos del sitio web, incluyendo, entre otros, textos, fotografías, imágenes, logotipos, marcas, nombres comerciales, diseños, vídeos, código fuente y software, son propiedad del Titular o de terceros que han autorizado su utilización y están protegidos por la normativa española, europea e internacional sobre propiedad intelectual e industrial.
+721	Todos los pagos se procesan mediante plataformas de pago seguras que utilizan protocolos de cifrado SSL/TLS y cumplen con los estándares internacionales de seguridad para la protección de la información financiera.
+722	Todos los pedidos están sujetos a la disponibilidad del producto.
+723	Todos los pedidos realizados en
+724	Todos los pedidos realizados en la tienda disfrutan de envío gratuito.
+725	Todos los precios publicados en el Sitio Web se expresan en
+726	Todos los precios se muestran en euros (€).
+727	Todos los productos vendidos a consumidores cuentan con la garantía legal prevista en la normativa española vigente.
+728	Todos los productos vendidos a consumidores cuentan con la garantía legal prevista por la normativa española.
+729	Todos los proveedores que traten datos personales por cuenta del Responsable actúan conforme a contratos de tratamiento de datos y aplican las medidas de seguridad exigidas por la normativa vigente.
+730	Todos nuestros productos están cubiertos por la garantía legal vigente. Si recibe un artículo defectuoso o que no corresponde con su pedido, nuestro equipo le ofrecerá una solución rápida, ya sea mediante reparación, sustitución o reembolso, según corresponda.
+731	Total
+732	Totales del carrito
+733	Tractores Cortacésped
+734	Tramitar pagos, envíos, devoluciones y garantías.
+735	Transferencia bancaria directa
+736	Transferencia bancaria.
+737	Tras la confirmación del pedido, el cliente recibirá un correo electrónico con el resumen de la compra.
+738	Trituradoras Semiprofesionales
+739	Tu carrito está vacío.
+740	Una vez autorizada la devolución, el cliente recibirá las instrucciones necesarias para realizar el envío del producto.
+741	Una vez comprobada la incidencia, Arquisset de Construccio S.L. ofrecerá la reparación, sustitución, devolución del importe o cualquier otra solución prevista por la legislación vigente.
+742	Una vez confirmado el pedido, el cliente recibirá la correspondiente factura conforme a la legislación fiscal española.
+743	Una vez recibida e inspeccionada la devolución, el reembolso se efectuará utilizando el mismo método de pago empleado en la compra. El proceso se realizará dentro de los plazos establecidos por la legislación vigente.
+744	Una vez recibidos los productos y comprobado su estado, el reembolso se efectuará utilizando el mismo medio de pago empleado por el cliente, salvo acuerdo expreso en contrario.
+745	Una vez verificada la reclamación, se ofrecerá la solución que corresponda conforme a la legislación vigente.
+746	Uso indebido.
+747	Utilizar el Sitio Web de forma lícita y conforme a la legislación vigente.
+748	Utilizar el sitio con fines ilícitos o fraudulentos.
+749	Utilizar los contenidos del sitio para actividades comerciales no autorizadas.
+750	Ver catálogo
+751	Ver productos
+752	Vista de cuadrícula 3
+753	Vista de cuadrícula 4
+754	Volver a productos
+755	You May Be Interested In…
+756	Your order
+757	a toda España
+758	antes de realizar tu pedido. De no hacerlo, se te podría cobrar más de la cantidad indicada arriba.
+759	artículos
+760	desde la recepción de la comunicación del desistimiento, pudiendo ser retenido hasta recibir los productos o hasta que el cliente aporte una prueba suficiente de su devolución, conforme a la legislación vigente.
+761	desde la recepción del pedido para desistir del contrato sin necesidad de justificar su decisión.
+762	desde la recepción del pedido para ejercer su derecho de desistimiento sin necesidad de justificar su decisión.
+763	desde su recepción para ejercer su derecho de desistimiento, siempre que el artículo se encuentre en su estado original y cumpla las condiciones de devolución.
+764	disfrutan de envío gratuito.
+765	en todos los pedidos. Si desea devolver un producto, dispone de
+766	en un plazo máximo de 14 días naturales
+767	en un plazo máximo de 48 horas desde la recepción.
+768	envío gratuito
+769	euros (€)
+770	los gastos directos del envío de devolución serán asumidos por el cliente
+771	miércoles 14 de octubre
+772	para tu jardín
+773	viernes 9 de octubre
+774	y confianza
+775	y el
+776	¡Gracias! Tu pedido ha sido recibido correctamente.
+777	¡Hola! Me gustaría recibir más información sobre vuestros productos.
+778	¡Hola! Me interesa el producto: :product. ¿Podéis darme más información?
+779	© 2026 Arquisset de Construccio S.L. Todos los derechos reservados.
+780	«:product» se ha añadido a tu carrito
+781	· Envío en
+782	· basado en 20 opiniones verificadas
+783	¿Cuánto tarda en llegar mi pedido?
+784	¿Cómo puedo contactar con el servicio de atención al cliente?
+785	¿En qué podemos ayudarte?
+786	¿Enviar a una dirección diferente?
+787	¿Ha olvidado su contraseña?
+788	¿Listo para equipar tu jardín y tu taller?
+789	¿Los gastos de envío son gratuitos?
+790	¿Necesitas ayuda?
+791	¿Ofrecen soporte técnico o instalación?
+792	¿Perdiste tu contraseña? Por favor, introduce tu nombre de usuario o correo electrónico. Recibirás un enlace para crear una contraseña nueva por correo electrónico.
+793	¿Por qué elegirnos?
+794	¿Puedo devolver un producto?
+795	¿Qué métodos de pago aceptan?
+796	Únicamente aparecerán durante el proceso de compra los métodos de pago disponibles para el cliente.
+797	⚠️ IMPORTANTE: debes indicar el NÚMERO DE TU PEDIDO como concepto o referencia de la transferencia. Sin esta referencia no podremos identificar tu pago y tu pedido se retrasará
+798	✅ Envío gratuito a toda España
+799	✔ Envío a toda España
+800	✔ Soporte técnico propio

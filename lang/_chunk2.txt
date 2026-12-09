@@ -1,0 +1,100 @@
+201	Cambiar dirección
+202	Cant.
+203	Cantidad
+204	Cantidad de productos
+205	Carrito
+206	Carrito de compra
+207	Casas Móviles y Prefabricadas
+208	Caseta de jardín
+209	Caseta de jardín de madera
+210	Casetas de jardín
+211	Categorías
+212	Categorías de productos
+213	Cenador de jardín
+214	Cenador para jardín
+215	Cenadores
+216	Cerrado
+217	Cerrar
+218	Cerrar formulario de búsqueda
+219	Cerrar sesión
+220	Circunstancias excepcionales.
+221	Ciudad:
+222	Compartir
+223	Comprar Ahora
+224	Con carácter general, no se realizan transferencias internacionales de datos personales.
+225	Con el fin de garantizar la seguridad de las transacciones, Arquisset de Construccio S.L. podrá realizar verificaciones adicionales cuando existan indicios de fraude o uso indebido de los medios de pago.
+226	Con su embalaje original.
+227	Con todos sus accesorios y documentación.
+228	Condiciones Generales de Uso
+229	Condiciones Generales de Uso (CGU)
+230	Condiciones Generales de Venta
+231	Configurar sus preferencias por categorías.
+232	Confirmación de pedido
+233	Confirmar contraseña&nbsp;
+234	Confirmar el pedido.
+235	Conservar su embalaje original.
+236	Consiento que este sitio web almacene mi información enviada para que puedan responder a mi consulta.
+237	Consultar por WhatsApp
+238	Contactar por WhatsApp
+239	Contacto
+240	Contenidos publicados por terceros.
+241	Contraseña
+242	Contraseña perdida
+243	Contraseña&nbsp;
+244	Contáctanos
+245	Cookies analíticas
+246	Cookies de preferencias
+247	Cookies de publicidad
+248	Cookies de terceros
+249	Cookies técnicas
+250	Correo electrónico de contacto:
+251	Correo electrónico&nbsp;
+252	Correo electrónico:
+253	Cortacéspedes Giro Cero
+254	Crear una cuenta
+255	Cuando el Sitio Web permita la creación de una cuenta, el usuario será responsable de mantener la confidencialidad de sus credenciales de acceso.
+256	Cuando el transportista lo permita, el cliente recibirá la información necesaria para realizar el seguimiento de su pedido.
+257	Cuando esto ocurra, dichas transferencias se realizarán únicamente con las garantías exigidas por el Reglamento (UE) 2016/679.
+258	Cuando la devolución se deba al ejercicio del derecho de desistimiento,
+259	Cuando proceda un reembolso conforme a la Política de Devoluciones y Reembolsos o a la legislación aplicable, este se realizará utilizando, siempre que sea posible, el mismo método de pago empleado en la compra.
+260	Cuenta:
+261	Cumplir las obligaciones legales, fiscales y contables.
+262	Código postal / ZIP&nbsp;
+263	Código postal:
+264	Datos de contacto
+265	Datos de facturación.
+266	Daños derivados del uso indebido del Sitio Web.
+267	De acuerdo con el
+268	De conformidad con el Real Decreto Legislativo 1/2007, el consumidor dispone de un plazo de
+269	De conformidad con el Reglamento (UE) 2016/679 (RGPD), la Ley Orgánica 3/2018 (LOPDGDD) y demás normativa aplicable, se informa a los usuarios de que los datos personales facilitados a través del sitio web serán tratados por:
+270	De conformidad con la legislación vigente, no podrán devolverse, entre otros:
+271	De:
+272	Debido a que tu navegador no es compatible con JavaScript o lo tiene desactivado, por favor, asegúrate de hacer clic en el botón
+273	Demás normativa española y europea aplicable.
+274	Derecho a la limitación del tratamiento.
+275	Derecho a la portabilidad de los datos.
+276	Derecho a la portabilidad.
+277	Derecho a no ser objeto de decisiones automatizadas cuando proceda.
+278	Derecho a retirar el consentimiento en cualquier momento.
+279	Derecho a retirar el consentimiento.
+280	Derecho de acceso.
+281	Derecho de oposición.
+282	Derecho de rectificación.
+283	Derecho de supresión.
+284	Descripción
+285	Descripción de la incidencia.
+286	Desde
+287	Desgaste normal por el uso.
+288	Destino del envío.
+289	Detalles de facturación
+290	Detalles del pedido
+291	Dirección IP y datos de navegación.
+292	Dirección de correo electrónico&nbsp;
+293	Dirección de correo electrónico.
+294	Dirección de envío
+295	Dirección de facturación
+296	Dirección de la calle&nbsp;
+297	Dirección postal.
+298	Dirección:
+299	Disminuir cantidad
+300	Disponibilidad del producto.
