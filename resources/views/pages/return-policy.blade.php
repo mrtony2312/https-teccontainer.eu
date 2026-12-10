@@ -62,28 +62,20 @@
 												<p>{{ __('Fecha de recepción del pedido.') }}</p>
 											</li>
 										</ul>
-										<h2>{{ __('3. Condiciones para aceptar una devolución') }}</h2>
-										<p>{{ __('Para que una devolución sea aceptada, los productos deberán:') }}</p>
+										<h2>{{ __('3. Estado del producto devuelto') }}</h2>
+										<p>{{ __('Puede abrir el embalaje y examinar el producto como lo haría en una tienda. Le pedimos que lo devuelva:') }}</p>
 										<ul>
 											<li>
-												<p>{{ __('Estar en perfecto estado.') }}</p>
+												<p>{{ __('Completo, con todos los accesorios, manuales y documentación suministrados.') }}</p>
 											</li>
 											<li>
-												<p>{{ __('No haber sido utilizados ni montados.') }}</p>
+												<p>{{ __('Sin montar ni instalar.') }}</p>
 											</li>
 											<li>
-												<p>{{ __('Conservar su embalaje original.') }}</p>
-											</li>
-											<li>
-												<p>{{ __('Incluir todos los accesorios, manuales y documentación suministrados.') }}
-												</p>
-											</li>
-											<li>
-												<p>{{ __('Estar correctamente protegidos durante el transporte de devolución.') }}
-												</p>
+												<p>{{ __('Correctamente protegido durante el transporte de devolución, a ser posible en su embalaje original.') }}</p>
 											</li>
 										</ul>
-										<p>{{ __('Tec Container Srl se reserva el derecho de rechazar devoluciones que no cumplan estas condiciones cuando la pérdida de valor del producto sea consecuencia de una manipulación distinta de la necesaria para comprobar su naturaleza, características o funcionamiento.') }}</p>
+										<p>{{ __('Si el producto ha perdido valor por una manipulación distinta de la necesaria para comprobar su naturaleza, características o funcionamiento, podremos descontar del reembolso esa pérdida de valor. El derecho de desistimiento no se pierde por haber abierto el embalaje.') }}</p>
 										<h2>{{ __('4. Productos excluidos del derecho de desistimiento') }}</h2>
 										<p>{{ __('De conformidad con la legislación vigente, no podrán devolverse, entre otros:') }}
 										</p>
@@ -122,15 +114,18 @@
 										</ul>
 										<p>{{ __('Una vez comprobada la incidencia, Tec Container Srl ofrecerá la reparación, sustitución, devolución del importe o cualquier otra solución prevista por la legislación vigente.') }}</p>
 										<h2>{{ __('6. Procedimiento de devolución') }}</h2>
-										<p>{{ __('Una vez autorizada la devolución, el cliente recibirá las instrucciones necesarias para realizar el envío del producto.') }}</p>
+										<p>{{ __('Tras comunicarnos su desistimiento, dispone de 14 días naturales para enviarnos el producto a la siguiente dirección de devolución:') }}</p>
+										<p><strong>{{ __('Tec Container Srl') }}</strong><br>{{ __('Via Rocca dei Corvi 7') }}<br>{{ __('16161 Genova (GE), Italia') }}</p>
+										<p>{{ __('Esta dirección es la misma para las devoluciones desde Italia, Alemania y España. Para productos voluminosos o pesados que no puedan enviarse por paquetería, le indicaremos por correo electrónico el coste de la recogida antes de que la confirme.') }}</p>
 										<p>{{ __('Se recomienda conservar el justificante del envío hasta la finalización del proceso.') }}</p>
 										<h2>{{ __('7. Gastos de devolución') }}</h2>
 										<p>{{ __('Cuando la devolución se deba al ejercicio del derecho de desistimiento,') }}
 											<strong>{{ __('los gastos directos del envío de devolución serán asumidos por el cliente') }}</strong>{{ __(', salvo que la legislación aplicable disponga otra cosa o que Tec Container Srl indique expresamente lo contrario.') }}</p>
 										<p>{{ __('En caso de error en el envío, producto defectuoso o falta de conformidad,') }}
 											<strong>{{ __('Tec Container Srl asumirá los gastos de devolución y, en su caso, de un nuevo envío') }}</strong>.</p>
+										<p>{{ __('No se aplican gastos de reposición (restocking) ni otras comisiones por la devolución.') }}</p>
 										<h2>{{ __('8. Reembolsos') }}</h2>
-										<p>{{ __('Una vez recibidos los productos y comprobado su estado, el reembolso se efectuará utilizando el mismo medio de pago empleado por el cliente, salvo acuerdo expreso en contrario.') }}</p>
+										<p>{{ __('El reembolso incluye el precio del producto y los gastos de envío estándar pagados. Se efectúa por transferencia bancaria, el mismo medio de pago utilizado en la compra, a la cuenta que nos indique.') }}</p>
 										<p>{{ __('El reembolso se realizará') }} <strong>{{ __('en un plazo máximo de 14 días naturales') }}</strong> {{ __('desde la recepción de la comunicación del desistimiento, pudiendo ser retenido hasta recibir los productos o hasta que el cliente aporte una prueba suficiente de su devolución, conforme a la legislación vigente.') }}</p>
 										<h2>{{ __('9. Cambios de productos') }}</h2>
 										<p>{{ __('Si el cliente desea cambiar un producto por otro diferente, deberá ponerse en contacto con nuestro servicio de atención al cliente.') }}</p>

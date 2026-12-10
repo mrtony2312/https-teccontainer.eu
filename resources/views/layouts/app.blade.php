@@ -295,13 +295,16 @@
     <script>
         window.mmDeliveryLabels = {
             shipping: @json(__('✅ Envío gratuito en Italia para pedidos de menos de 1.500 € · 400 € a partir de ese importe y hacia Alemania y España')),
-            estimate: @json(__('📦 Entrega estimada: entre el')),
+            estimate: @json(__('📦 Entrega estimada en Italia: entre el')),
             and: @json(__('y el')),
+            quote: @json(__('🚚 Transporte bajo presupuesto: le confirmamos el coste y el plazo por correo electrónico antes del pago.')),
         };
         window.mmShippingLabels = {
             freeWord: @json(__('Gratuito')),
             freeItaly: @json(__('Envío gratuito en Italia para pedidos de menos de 1.500 €')),
             paid: @json(__('Envío estándar')),
+            quoteWord: @json(__('A presupuestar')),
+            quoteLabel: @json(__('Transporte bajo presupuesto (se confirma por correo electrónico antes del pago)')),
         };
         window.mmCartLabels = {
             price: @json(__('Precio')),

@@ -47,6 +47,8 @@ Route::middleware(SetLocale::class)->where(['locale' => $locales])->group(functi
                 Route::post("{locale}/{{$param}}", [ContactController::class, 'send'])
                     ->where($param, $alternatives)->name('shop.contact.send');
             })(),
+            'shop.about' => Route::get("{locale}/{{$param}}", [ShopController::class, 'about'])
+                ->where($param, $alternatives)->name($routeName),
             'shop.shipping-policy' => Route::get("{locale}/{{$param}}", [ShopController::class, 'shippingPolicy'])
                 ->where($param, $alternatives)->name($routeName),
             'shop.return-policy' => Route::get("{locale}/{{$param}}", [ShopController::class, 'returnPolicy'])

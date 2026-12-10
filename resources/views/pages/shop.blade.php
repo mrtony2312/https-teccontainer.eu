@@ -228,8 +228,8 @@
                                                 </svg>
                                             </span>
                                             <div class="mm-trust-badge-text">
-                                                <strong>{{ __('Garantía 3 años') }}</strong>
-                                                <span>{{ __('En todos nuestros productos') }}</span>
+                                                <strong>{{ __('Garantía legal de conformidad') }}</strong>
+                                                <span>{{ __('2 años para consumidores, según la ley') }}</span>
                                             </div>
                                         </div>
                                         <div class="mm-trust-badge">
@@ -254,8 +254,8 @@
                                                 </svg>
                                             </span>
                                             <div class="mm-trust-badge-text">
-                                                <strong>{{ __('Soporte técnico propio') }}</strong>
-                                                <span>{{ __('Asistencia técnica dedicada') }}</span>
+                                                <strong>{{ __('Atención al cliente') }}</strong>
+                                                <span>{{ __('Lunes a viernes, 9:00–18:00, por correo electrónico') }}</span>
                                             </div>
                                         </div>
                                     </div>

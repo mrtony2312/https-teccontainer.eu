@@ -28,6 +28,37 @@ class GoogleShoppingFeed
     /** @var list<string> */
     public const SHIPPING_COUNTRIES = ['IT', 'DE', 'ES'];
 
+    /**
+     * Categories (Spanish slug) whose transport is quoted per order, so the
+     * flat rate never applies. They stay on the site but are kept out of the
+     * Merchant Center feed, which requires a known shipping cost.
+     *
+     * @var list<string>
+     */
+    public const QUOTED_SHIPPING_CATEGORY_SLUGS = ['casas-m-viles-y-prefabricadas'];
+
+    /**
+     * Handling and transit days per destination, as published in the
+     * shipping policy and declared in the feed and structured data.
+     *
+     * @return array{handling: array{0: int, 1: int}, transit: array{0: int, 1: int}}
+     */
+    public static function deliveryDays(string $country): array
+    {
+        if (strtoupper($country) === 'IT') {
+            return ['handling' => [1, 2], 'transit' => [2, 3]];
+        }
+
+        return ['handling' => [1, 3], 'transit' => [3, 7]];
+    }
+
+    public static function requiresShippingQuote(Product $product): bool
+    {
+        $slug = $product->category?->getTranslation('slug', 'es', false);
+
+        return is_string($slug) && in_array($slug, self::QUOTED_SHIPPING_CATEGORY_SLUGS, true);
+    }
+
     public static function amountForCountry(string $country, float $merchandise = 0.0): float
     {
         if (strtoupper($country) === 'IT' && $merchandise < self::FREE_ITALY_THRESHOLD) {
@@ -94,6 +125,15 @@ class GoogleShoppingFeed
     ];
 
     /**
+     * "Available immediately" wording copied from the supplier. Stock is not
+     * guaranteed for every item, so it is never shown as a promise.
+     */
+    private const AVAILABILITY_CLAIM = '(?:disponibile immediatamente|disponible de inmediato|sofort verfügbar|disponível de imediato)';
+
+    /** Regex alternation of the supplier store whose links and logos are removed. */
+    private const SUPPLIER_STORE_HOSTS = '(?:intermaquinas\.es)';
+
+    /**
      * Manufacturer names that appear as a whole word in scraped titles.
      * Used only when the product has no Marca attribute. The store name is
      * never submitted as the brand.
@@ -158,6 +198,10 @@ class GoogleShoppingFeed
             return null;
         }
 
+        if (self::requiresShippingQuote($product)) {
+            return null;
+        }
+
         $images = collect($product->images ?? [])
             ->pluck('path')
             ->filter(fn ($path) => filled($path))
@@ -175,8 +219,6 @@ class GoogleShoppingFeed
         }
 
         $current = $product->price;
-        $regular = $product->regularPrice;
-        $showsSale = $product->on_sale && $regular > $current;
         $currency = $product->prices['currency_code'] ?? 'EUR';
         $gtin = $this->gtin(strip_tags((string) $description.' '.(string) $short));
         $brand = $this->brand($product, $locale);
@@ -201,9 +243,9 @@ class GoogleShoppingFeed
                 ->all(),
             'availability' => 'in_stock',
             'condition' => 'new',
-            'price' => number_format($showsSale ? $regular : $current, 2, '.', '').' '.$currency,
+            'price' => number_format($current, 2, '.', '').' '.$currency,
             'price_amount' => $current,
-            'sale_price' => $showsSale ? number_format($current, 2, '.', '').' '.$currency : null,
+            'sale_price' => null,
             'brand' => $brand,
             'mpn' => $mpn,
             'gtin' => $gtin,
@@ -370,6 +412,8 @@ class GoogleShoppingFeed
     public function title(string $title): string
     {
         $title = $this->plain($title);
+        $title = trim(preg_replace('/'.self::AVAILABILITY_CLAIM.'/iu', ' ', $title) ?? $title);
+        $title = preg_replace('/\s{2,}/u', ' ', $title) ?? $title;
         $letters = preg_replace('/[^\p{L}]+/u', '', $title) ?? '';
 
         if ($letters !== '' && mb_strlen($letters) > 8 && mb_strtoupper($letters, 'UTF-8') === $letters) {
@@ -381,7 +425,7 @@ class GoogleShoppingFeed
 
     public function description(string $html): string
     {
-        $plain = $this->plain($html);
+        $plain = $this->plain($this->cleanStoredDescription($html));
 
         if ($plain === '') {
             return '';
@@ -404,12 +448,36 @@ class GoogleShoppingFeed
     }
 
     /**
-     * Remove the exact paragraphs that promise free shipping to Spain or a
-     * 3–15 day delivery. Those claims contradict the shipping policy and the
-     * price Google reads on the product page.
+     * Remove supplier copy that does not describe this shop: free shipping
+     * or 3–15 day delivery in Spain, "buy in Spanish territory" sections,
+     * limited-time promotions, immediate-availability claims, links and
+     * logos pointing to the supplier's store, and raw catalog data dumps.
      */
     public function cleanStoredDescription(string $html): string
     {
+        $html = preg_replace('#<p>[^<]*»attr»[^<]*</p>#u', '', $html) ?? $html;
+        $html = preg_replace(
+            '#<h[1-6][^>]*>[^<]*(?:territorio spagnolo|territorio español|território espanhol|spanischen Hoheitsgebiet)[^<]*</h[1-6]>.*?</ul>#isu',
+            '',
+            $html
+        ) ?? $html;
+        $html = preg_replace('#<img[^>]+src="https?://(?:www\.)?'.self::SUPPLIER_STORE_HOSTS.'[^"]*"[^>]*>#iu', '', $html) ?? $html;
+        $html = preg_replace('#<a[^>]+href="https?://(?:www\.)?'.self::SUPPLIER_STORE_HOSTS.'[^"]*"[^>]*>(.*?)</a>#isu', '$1', $html) ?? $html;
+        $html = preg_replace('#<p>r\s*</p>#u', '', $html) ?? $html;
+        $html = preg_replace('#<p>r\s*(</ul>)#u', '$1', $html) ?? $html;
+        $html = preg_replace('#(<ul[^>]*>)r\s*</p>#u', '$1', $html) ?? $html;
+        $html = preg_replace(
+            '/\s*(?:Consegna in tutta la Spagna|Entrega en toda España|Lieferung in ganz Spanien|Entrega em toda a Espanha)\.?/u',
+            '',
+            $html
+        ) ?? $html;
+        $html = preg_replace(
+            '/\s*\((?:solo durante questa promozione|solo durante esta promoción|nur während dieser Aktion|apenas durante esta promoção)\)/u',
+            '',
+            $html
+        ) ?? $html;
+        $html = preg_replace('#<p>\s*'.self::AVAILABILITY_CLAIM.'\s*(?:<br\s*/?>)?#iu', '<p>', $html) ?? $html;
+
         $paragraphs = [
             '<p><em>Envío gratis en España (Península). Entrega de 3 a 15 días.</em></p>',
             '<p><em>Spedizione gratuita in Spagna (Penisola). Consegna da 3 a 15 giorni.</em></p>',

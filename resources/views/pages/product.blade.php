@@ -25,9 +25,7 @@
     ])->all();
     $gallery = $product->gallery;
     $cover = $product->cover_image ? asset($product->cover_image) : '';
-    $discount = ($product->on_sale && $product->regular_price > $product->price && $product->regular_price > 0)
-        ? (int) ceil((1 - $product->price / $product->regular_price) * 100)
-        : null;
+    $requiresShippingQuote = \App\Support\GoogleShoppingFeed::requiresShippingQuote($product);
     $formatPrice = fn (float $amount): string => number_format($amount, 2, ',', '.').' €';
     $cartData = [
         'data-product_id' => $product->source_id,
@@ -36,6 +34,7 @@
         'data-product_price' => $product->price,
         'data-product_image' => $cover,
         'data-product_slug' => route('product', $product->translatedValue('slug')),
+        'data-shipping_quote' => $requiresShippingQuote ? '1' : '0',
     ];
 @endphp
 
@@ -137,7 +136,7 @@
                         'addressCountry' => 'IT',
                     ],
                 ],
-                'shippingDetails' => collect(\App\Support\GoogleShoppingFeed::SHIPPING_COUNTRIES)->map(fn (string $country) => [
+                ...($requiresShippingQuote ? [] : ['shippingDetails' => collect(\App\Support\GoogleShoppingFeed::SHIPPING_COUNTRIES)->map(fn (string $country) => [
                     '@type' => 'OfferShippingDetails',
                     'shippingRate' => [
                         '@type' => 'MonetaryAmount',
@@ -152,18 +151,18 @@
                         '@type' => 'ShippingDeliveryTime',
                         'handlingTime' => [
                             '@type' => 'QuantitativeValue',
-                            'minValue' => 1,
-                            'maxValue' => 3,
+                            'minValue' => \App\Support\GoogleShoppingFeed::deliveryDays($country)['handling'][0],
+                            'maxValue' => \App\Support\GoogleShoppingFeed::deliveryDays($country)['handling'][1],
                             'unitCode' => 'DAY',
                         ],
                         'transitTime' => [
                             '@type' => 'QuantitativeValue',
-                            'minValue' => 3,
-                            'maxValue' => 7,
+                            'minValue' => \App\Support\GoogleShoppingFeed::deliveryDays($country)['transit'][0],
+                            'maxValue' => \App\Support\GoogleShoppingFeed::deliveryDays($country)['transit'][1],
                             'unitCode' => 'DAY',
                         ],
                     ],
-                ])->values()->all(),
+                ])->values()->all()]),
             ]] : []),
         ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) !!}
     </script>
@@ -296,17 +295,18 @@
                                     <div class="product-infor-price">
                                         @if ($product->price > 0)
                                             <span class="price-on-sale h4 text-primary">{{ $formatPrice((float) $product->price) }}</span>
-                                            @if ($discount)
-                                                <span class="price-on-old cl-text-main fw-medium text-decoration-line-through">{{ $formatPrice((float) $product->regular_price) }}</span>
-                                                <span class="badge-sale text-extra-small fw-medium style-fill">-{{ $discount }}%</span>
-                                            @endif
                                         @else
                                             <span class="price-on-sale h4 text-primary">{{ __('Precio a consultar') }}</span>
                                         @endif
                                     </div>
                                     <div class="tf-product-shipping cl-text-main">
-                                        <a href="{{ route('shop.shipping-policy') }}" class="text-decoration-underline link">{{ __('Envío') }}</a>
-                                        {{ __('calculado en el pago.') }}
+                                        @if ($requiresShippingQuote)
+                                            <a href="{{ route('shop.shipping-policy') }}" class="text-decoration-underline link">{{ __('Envío') }}</a>
+                                            {{ __('no incluido: se presupuesta según la dirección de entrega y se comunica por correo electrónico antes del pago.') }}
+                                        @else
+                                            <a href="{{ route('shop.shipping-policy') }}" class="text-decoration-underline link">{{ __('Envío') }}</a>
+                                            {{ __('calculado en el pago.') }}
+                                        @endif
                                     </div>
                                     @if ($landingDescription !== '')
                                         <div class="tf-product-description cl-text-7 letter-space--2">
@@ -343,21 +343,31 @@
                                     @endif
                                 </div>
                                 <div class="tf-product-delivery">
-                                    <div class="product-delivery">
-                                        <i class="icon icon-Truck cl-text-main"></i>
-                                        <p class="text-caption">
-                                            {{ __('Tiempo de entrega estimado:') }}
-                                            <span class="cl-text-main fw-medium">{{ __('3 a 5 días en Italia') }}</span>
-                                        </p>
-                                    </div>
-                                    <span class="br-line type-vertical"></span>
-                                    <div class="product-delivery">
-                                        <i class="icon icon-Box2 cl-text-main"></i>
-                                        <p class="text-caption">
-                                            <span class="cl-text-main fw-medium">{{ __('Envío gratuito en Italia para pedidos de menos de 1.500 €') }}.</span>
-                                            {{ __('A partir de 1.500 € en Italia, y para Alemania y España: 400 €.') }}
-                                        </p>
-                                    </div>
+                                    @if ($requiresShippingQuote)
+                                        <div class="product-delivery">
+                                            <i class="icon icon-Truck cl-text-main"></i>
+                                            <p class="text-caption">
+                                                <span class="cl-text-main fw-medium">{{ __('Transporte e instalación bajo presupuesto.') }}</span>
+                                                {{ __('El coste y el plazo de entrega se le confirman por correo electrónico antes del pago. Si no los acepta, puede anular el pedido sin coste.') }}
+                                            </p>
+                                        </div>
+                                    @else
+                                        <div class="product-delivery">
+                                            <i class="icon icon-Truck cl-text-main"></i>
+                                            <p class="text-caption">
+                                                {{ __('Tiempo de entrega estimado:') }}
+                                                <span class="cl-text-main fw-medium">{{ __('3 a 5 días laborables en Italia') }}</span>
+                                            </p>
+                                        </div>
+                                        <span class="br-line type-vertical"></span>
+                                        <div class="product-delivery">
+                                            <i class="icon icon-Box2 cl-text-main"></i>
+                                            <p class="text-caption">
+                                                <span class="cl-text-main fw-medium">{{ __('Envío gratuito en Italia para pedidos de menos de 1.500 €') }}.</span>
+                                                {{ __('A partir de 1.500 € en Italia, y para Alemania y España: 400 €.') }}
+                                            </p>
+                                        </div>
+                                    @endif
                                 </div>
                                 <div class="tf-product-accordion" id="prdDes">
                                     <div class="accordion-item">
@@ -399,9 +409,15 @@
                                         <div id="faq-shipping" class="collapse">
                                             <div class="accordion-content">
                                                 <p class="text-caption">
-                                                    {{ __('Envío gratuito en Italia para pedidos de menos de 1.500 €. A partir de 1.500 € en Italia, y para Alemania y España, el envío estándar cuesta 400 €. La entrega estimada en Italia es de 3 a 5 días (consulte la Política de Envíos para la entrega con grúa o instalación). Si desea devolver un producto, dispone de') }}
+                                                    @if ($requiresShippingQuote)
+                                                        {{ __('El transporte de este producto se presupuesta según la dirección y las condiciones de acceso. Le comunicamos el importe y el plazo por correo electrónico antes del pago; si no los acepta, puede anular el pedido sin coste.') }}
+                                                    @else
+                                                        {{ __('Envío gratuito en Italia para pedidos de menos de 1.500 €. A partir de 1.500 € en Italia, y para Alemania y España, el envío estándar cuesta 400 €. La entrega estimada en Italia es de 3 a 5 días laborables (consulte la Política de Envíos para la entrega con grúa o instalación).') }}
+                                                    @endif
+                                                    {{ __('Si desea devolver un producto, dispone de') }}
                                                     <strong>{{ __('14 días naturales') }}</strong>
-                                                    {{ __('desde su recepción para ejercer su derecho de desistimiento, siempre que el artículo se encuentre en su estado original y cumpla las condiciones de devolución.') }}
+                                                    {{ __('desde la entrega para ejercer su derecho de desistimiento. Los gastos de devolución corren a cargo del cliente y no se aplican gastos de reposición.') }}
+                                                    <a href="{{ route('shop.return-policy') }}" class="text-decoration-underline">{{ __('Política de Devoluciones y Reembolsos') }}</a>
                                                 </p>
                                             </div>
                                         </div>

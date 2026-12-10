@@ -38,6 +38,9 @@
             </table>
 
             <p style="margin-top:16px; text-align:right; font-weight:bold;">Total: {{ number_format((float) $order->total, 2, ',', '.') }} €</p>
+            @if ($order->requiresShippingQuote())
+                <p style="margin-top:8px; padding:12px; background:#fff8e6; border-radius:6px;">{{ __('Pedido con transporte bajo presupuesto: envíe al cliente el coste y el plazo de entrega antes de que pague.') }}</p>
+            @endif
 
             <h3 style="font-size:16px; margin-top:24px;">{{ __('Dirección de envío') }}</h3>
             <p style="margin:0; line-height:1.6;">

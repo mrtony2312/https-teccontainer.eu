@@ -1,5 +1,5 @@
 @php
-    $productName = $product->translatedValue('name') ?? 'Producto';
+    $productName = app(\App\Support\GoogleShoppingFeed::class)->title((string) ($product->translatedValue('name') ?? 'Producto'));
     $productSlug = route('product', $product->translatedValue('slug'));
     $productImage = $product->cover_image ? asset($product->cover_image) : asset('wp-content/uploads/2026/07/banner-side-1024x683.png');
     $hoverImage = $product->gallery->skip(1)->first()?->path;
@@ -14,9 +14,6 @@
             </a>
             @if ($hoverImage)
                 <div class="wd-product-img-hover hover-img"><img loading="lazy" decoding="async" src="{{ asset($hoverImage) }}" class="attachment-large size-large" alt="{{ $productName }}"></div>
-            @endif
-            @if ($product->on_sale)
-                <div class="product-labels"><span class="product-label sale">{{ __('Oferta') }}</span></div>
             @endif
             <div class="wd-buttons wd-pos-r-t">
                 <a href="#" class="wd-action-btn wd-style-icon wd-wishlist-btn js-favorite-btn" data-product_id="{{ $product->source_id }}" aria-label="{{ __('Añadir a favoritos') }}" title="{{ __('Añadir a favoritos') }}">
@@ -36,14 +33,7 @@
             @endif
             @if ($product->price > 0)
                 <span class="price">
-                    @if ($product->on_sale && $product->regular_price > $product->price)
-                        <del><span class="woocommerce-Price-amount amount"><bdi><span class="woocommerce-Price-currencySymbol" translate="no">&euro;</span>{{ number_format($product->regular_price, 2, ',', '.') }}</bdi></span></del>
-                        <ins>
-                    @endif
                     <span class="woocommerce-Price-amount amount"><bdi><span class="woocommerce-Price-currencySymbol" translate="no">&euro;</span>{{ number_format($product->price, 2, ',', '.') }}</bdi></span>
-                    @if ($product->on_sale && $product->regular_price > $product->price)
-                        </ins>
-                    @endif
                 </span>
                 <div class="wd-add-btn wd-add-btn-replace">
                     <a href="#" data-quantity="1"
@@ -54,6 +44,7 @@
                         data-product_price="{{ $product->price }}"
                         data-product_image="{{ $productImage }}"
                         data-product_slug="{{ $productSlug }}"
+                        data-shipping_quote="{{ \App\Support\GoogleShoppingFeed::requiresShippingQuote($product) ? '1' : '0' }}"
                         aria-label="{{ __('Añadir al carrito: :product', ['product' => $productName]) }}"
                         rel="nofollow"
                         data-success_message="{{ __('«:product» se ha añadido a tu carrito', ['product' => $productName]) }}">

@@ -27,6 +27,7 @@ class LocalizedSegments
         'product' => ['param' => 'productSegment', 'es' => 'producto', 'it' => 'prodotto', 'de' => 'produkt', 'pt' => 'produto'],
         'category' => ['param' => 'categorySegment', 'es' => 'categoria-producto', 'it' => 'categoria-prodotto', 'de' => 'produktkategorie', 'pt' => 'categoria-produto'],
         'shop.contact' => ['param' => 'contactSegment', 'es' => 'contactanos', 'it' => 'contattaci', 'de' => 'kontakt', 'pt' => 'contacte-nos'],
+        'shop.about' => ['param' => 'aboutSegment', 'es' => 'quienes-somos', 'it' => 'chi-siamo', 'de' => 'ueber-uns', 'pt' => 'quem-somos'],
         'shop.shipping-policy' => ['param' => 'shippingPolicySegment', 'es' => 'politica-de-envios', 'it' => 'politica-di-spedizione', 'de' => 'versandrichtlinie', 'pt' => 'politica-de-envio'],
         'shop.return-policy' => ['param' => 'returnPolicySegment', 'es' => 'politica-de-devoluciones-y-reembolsos', 'it' => 'politica-di-reso-e-rimborso', 'de' => 'rueckgabe-und-erstattungsrichtlinie', 'pt' => 'politica-de-devolucao-e-reembolso'],
         'shop.payment-policy' => ['param' => 'paymentPolicySegment', 'es' => 'politica-de-pago', 'it' => 'politica-di-pagamento', 'de' => 'zahlungsrichtlinie', 'pt' => 'politica-de-pagamento'],

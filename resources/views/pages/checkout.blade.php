@@ -138,13 +138,14 @@
                                         </label>
                                     </fieldset>
                                     <p class="text-caption cl-text-4">{{ __('A partir de 1.500 € en Italia, y para Alemania y España: 400 €.') }}</p>
-                                    <p class="text-caption cl-text-4">{{ __('La entrega estimada en Italia es de 3 a 5 días.') }}</p>
+                                    <p class="text-caption cl-text-4">{{ __('Entrega estimada: de 3 a 5 días laborables en Italia y de 4 a 10 días laborables en Alemania y España.') }}</p>
+                                    <p class="text-caption cl-text-4">{{ __('Casas prefabricadas y móviles: el transporte se presupuesta aparte y se le confirma por correo electrónico antes del pago.') }}</p>
                                 </div>
 
                                 <div class="box-ip-payment">
                                     <div class="title">
                                         <h6 class="mb-4">{{ __('Pago') }}</h6>
-                                        <p class="text-caption cl-text-4">{{ __('Todas las transacciones son seguras y están cifradas.') }}</p>
+                                        <p class="text-caption cl-text-4">{{ __('El único método de pago es la transferencia bancaria. No se solicitan datos de tarjeta.') }}</p>
                                     </div>
                                     <fieldset class="mb-12">
                                         <label for="payment_method_bacs" class="check-payment">
@@ -260,14 +261,14 @@ document.addEventListener('DOMContentLoaded', function () {
             subtotalEl.textContent = window.Shop.formatPrice(totals.subtotal);
         }
         if (shippingEl) {
-            window.Shop.paintShippingAmount(shippingEl, totals.shipping);
+            window.Shop.paintShippingAmount(shippingEl, totals.shipping, totals.shippingQuote);
         }
         if (shippingSidebar) {
-            window.Shop.paintShippingAmount(shippingSidebar, totals.shipping);
+            window.Shop.paintShippingAmount(shippingSidebar, totals.shipping, totals.shippingQuote);
         }
         var shippingLabel = document.getElementById('js-checkout-shipping-label');
         if (shippingLabel && window.mmShippingLabels) {
-            shippingLabel.textContent = totals.shipping === 0 ? window.mmShippingLabels.freeItaly : window.mmShippingLabels.paid;
+            shippingLabel.textContent = window.Shop.shippingLabelFor(totals);
         }
         if (totalEl) {
             totalEl.textContent = window.Shop.formatPrice(totals.total);

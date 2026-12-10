@@ -76,7 +76,7 @@
 										<h2>{{ __('10. Impuestos') }}</h2>
 										<p>{{ __('Los impuestos aplicables se calcularán de acuerdo con la normativa vigente y aparecerán desglosados durante el proceso de compra cuando sea necesario.') }}
 										</p>
-										<p>{{ __('En los pedidos con destino fuera del territorio donde se aplique el IVA español, el cliente podrá estar sujeto al pago de impuestos, derechos de aduana o tasas locales, que serán de su exclusiva responsabilidad.') }}</p>
+										<p>{{ __('Los precios mostrados incluyen el IVA. Solo enviamos a Italia, Alemania y España, dentro de la Unión Europea, por lo que no se aplican derechos de aduana ni impuestos adicionales en la entrega.') }}</p>
 										<h2>{{ __('11. Reserva de propiedad') }}</h2>
 										<p>{{ __('La propiedad de los productos permanecerá en poder de Tec Container Srl hasta que se haya recibido el pago completo del importe correspondiente.') }}</p>
 										<h2>{{ __('12. Modificaciones') }}</h2>

@@ -42,11 +42,17 @@
 									</ul>
 									<p>{{ __('Ningún otro país está actualmente servido. Para cualquier otro destino, contáctenos antes de la compra: comprobaremos si es posible organizar un envío especial bajo presupuesto.') }}</p>
 
+									<h3>{{ __('Lugar de expedición') }}</h3>
+									<p>{{ __('Una parte de los productos se envía desde nuestro almacén en Génova (Italia). Otros productos se envían directamente desde el almacén de nuestros proveedores.') }}</p>
+									<p>{{ __('Cuando un producto de su pedido se envía directamente desde un proveedor, le indicamos por correo electrónico el lugar de expedición y el plazo de entrega antes de que realice el pago. Si el plazo no le conviene, puede anular el pedido sin ningún coste.') }}</p>
+
 									<h3>{{ __('Plazos de entrega') }}</h3>
 									<ul>
-										<li><strong>{{ __('Italia:') }}</strong> {{ __('entrega estimada de 3 a 5 días.') }}</li>
-										<li><strong>{{ __('Alemania y España:') }}</strong> {{ __('entrega estimada de 4 a 10 días laborables.') }}</li>
+										<li><strong>{{ __('Italia:') }}</strong> {{ __('de 3 a 5 días laborables (preparación de 1 a 2 días y transporte de 2 a 3 días).') }}</li>
+										<li><strong>{{ __('Alemania y España:') }}</strong> {{ __('de 4 a 10 días laborables (preparación de 1 a 3 días y transporte de 3 a 7 días).') }}</li>
+										<li><strong>{{ __('Casas prefabricadas y casas móviles:') }}</strong> {{ __('plazo indicado en el presupuesto de transporte, enviado por correo electrónico antes del pago.') }}</li>
 									</ul>
+									<p>{{ __('El plazo empieza a contar cuando recibimos la transferencia bancaria.') }}</p>
 									<p>{{ __('Estos plazos son estimaciones y no constituyen una garantía absoluta: pueden variar en función de:') }}</p>
 									<ul>
 										<li>{{ __('Disponibilidad del producto') }}</li>
@@ -57,6 +63,7 @@
 
 									<h3>{{ __('Gastos de envío') }}</h3>
 									<p>{{ __('El envío estándar es gratuito en Italia para los pedidos de menos de 1.500 €. A partir de 1.500 € con destino a Italia, y para Alemania y España, el envío estándar tiene un coste de 400 €. El coste aplicable se muestra siempre en el carrito antes de confirmar el pedido.') }}</p>
+									<p><strong>{{ __('Excepción:') }}</strong> {{ __('el transporte de casas prefabricadas y casas móviles no tiene tarifa fija. Se presupuesta según la dirección de entrega y las condiciones de acceso, y le comunicamos el importe por correo electrónico antes del pago. Si no acepta el presupuesto, el pedido se anula sin coste.') }}</p>
 									<p>{{ __('Recibirá el número de seguimiento en cuanto el paquete se entregue al transportista.') }}</p>
 									<p>{{ __('La entrega se realiza en la dirección indicada en el momento del pedido. Es responsabilidad del cliente asegurarse de que alguien esté presente para la recepción, en particular para bultos voluminosos o pesados.') }}</p>
 

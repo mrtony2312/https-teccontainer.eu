@@ -53,7 +53,7 @@
 										<p class="isSelectedEnd"><strong>{{ __('Código SDI:') }}</strong> {{ __('SUBM70N') }}</p>
 										<p class="isSelectedEnd"><strong>{{ __('Capital social:') }}</strong> {{ __('10.400 €') }}</p>
 										<p class="isSelectedEnd"><strong>{{ __('Domicilio social:') }}</strong> {{ __('Via Fieschi 1/7, 16121 Genova (GE), Italia.') }}</p>
-										<p class="isSelectedEnd"><strong>{{ __('Centro de producción:') }}</strong> {{ __('Via Rocca dei Corvi 7, 16161 Genova (GE), Italia.') }}</p>
+										<p class="isSelectedEnd"><strong>{{ __('Sede operativa y devoluciones:') }}</strong> {{ __('Via Rocca dei Corvi 7, 16161 Genova (GE), Italia.') }}</p>
 										<p class="isSelectedEnd"><strong>{{ __('Correo electrónico:') }}</strong> <a
 												href="mailto:contatto@teccontainer.eu">contatto@teccontainer.eu</a>
 										</p>
@@ -122,8 +122,9 @@
 											<li>{{ __('Circunstancias excepcionales.') }}</li>
 										</ul>
 										<p class="isSelectedEnd">{{ __('El riesgo sobre los productos se transmitirá al consumidor en el momento de la entrega.') }}</p>
-										<p class="isSelectedEnd">{{ __('El envío estándar es gratuito en Italia para los pedidos de menos de 1.500 €. A partir de 1.500 € con destino a Italia, y para Alemania y España, el envío estándar tiene un coste de 400 €, salvo que se indique una condición comercial distinta en la ficha del producto. Este coste se muestra siempre en el carrito antes de confirmar el pedido. La entrega con grúa y la instalación no están incluidas en el envío estándar: contáctenos para recibir un presupuesto personalizado según la ciudad, la dirección y las condiciones de acceso.') }}</p>
-										<p class="isSelectedEnd">{{ __('La entrega estimada en Italia es de 3 a 5 días.') }}</p>
+										<p class="isSelectedEnd">{{ __('El envío estándar es gratuito en Italia para los pedidos de menos de 1.500 €. A partir de 1.500 € con destino a Italia, y para Alemania y España, el envío estándar tiene un coste de 400 €. Este coste se muestra siempre en el carrito antes de confirmar el pedido. La entrega con grúa y la instalación no están incluidas en el envío estándar: contáctenos para recibir un presupuesto personalizado según la ciudad, la dirección y las condiciones de acceso.') }}</p>
+										<p class="isSelectedEnd">{{ __('Excepción: el transporte de casas prefabricadas y casas móviles se presupuesta según la dirección de entrega y se comunica por correo electrónico antes del pago. Si el cliente no acepta el presupuesto, el pedido se anula sin coste.') }}</p>
+										<p class="isSelectedEnd">{{ __('Entrega estimada: de 3 a 5 días laborables en Italia y de 4 a 10 días laborables en Alemania y España, desde la recepción de la transferencia. Algunos productos se envían directamente desde el almacén de nuestros proveedores; en ese caso, el lugar de expedición y el plazo se confirman por correo electrónico antes del pago.') }}</p>
 										<h2>{{ __('9. Recepción del pedido') }}</h2>
 										<p class="isSelectedEnd">{{ __('El cliente deberá comprobar el estado del pedido en el momento de la entrega.') }}</p>
 										<p class="isSelectedEnd">{{ __('Si detecta daños visibles o incidencias en el embalaje, deberá hacerlo constar en el albarán del transportista y comunicarlo al vendedor en un plazo máximo de 48 horas.') }}</p>
@@ -134,16 +135,10 @@
 										<p class="isSelectedEnd"><a
 												href="mailto:contatto@teccontainer.eu"><strong>contatto@teccontainer.eu</strong></a>
 										</p>
-										<p class="isSelectedEnd">{{ __('El producto deberá devolverse:') }}</p>
-										<ul data-spread="false">
-											<li>{{ __('Sin utilizar.') }}</li>
-											<li>{{ __('En perfecto estado.') }}</li>
-											<li>{{ __('Con su embalaje original.') }}</li>
-											<li>{{ __('Con todos sus accesorios y documentación.') }}</li>
-										</ul>
-										<p class="isSelectedEnd">{{ __('El reembolso se efectuará utilizando el mismo medio de pago empleado por el cliente, una vez recibidos y comprobados los productos.') }}
+										<p class="isSelectedEnd">{{ __('El producto debe enviarse en un plazo de 14 días naturales desde la comunicación del desistimiento a: Tec Container Srl, Via Rocca dei Corvi 7, 16161 Genova (GE), Italia. Debe devolverse completo, sin montar y bien protegido; el cliente solo responde de la pérdida de valor causada por una manipulación distinta de la necesaria para comprobar el producto.') }}</p>
+										<p class="isSelectedEnd">{{ __('El reembolso del precio y de los gastos de envío estándar se efectuará por transferencia bancaria en un plazo máximo de 14 días naturales desde la comunicación del desistimiento, y podrá retenerse hasta recibir el producto o la prueba de su envío.') }}
 										</p>
-										<p class="isSelectedEnd">{{ __('Los gastos directos de devolución correrán a cargo del cliente, salvo que la legislación aplicable disponga lo contrario o el producto presente un defecto de origen.') }}</p>
+										<p class="isSelectedEnd">{{ __('Los gastos directos de devolución correrán a cargo del cliente, salvo que la legislación aplicable disponga lo contrario o el producto presente un defecto de origen. No se aplican gastos de reposición.') }}</p>
 										<h2>{{ __('11. Excepciones al derecho de desistimiento') }}</h2>
 										<p class="isSelectedEnd">{{ __('No podrá ejercerse el derecho de desistimiento respecto de los productos excluidos por la legislación vigente, entre ellos:') }}</p>
 										<ul data-spread="false">
@@ -170,10 +165,7 @@
 										<h2>{{ __('16. Resolución de litigios') }}</h2>
 										<p class="isSelectedEnd">{{ __('En caso de conflicto, las partes intentarán resolverlo de forma amistosa.') }}</p>
 										<p class="isSelectedEnd">{{ __('Si no fuera posible, serán competentes los Juzgados y Tribunales de Génova (Italia), sin perjuicio de los derechos imperativos del consumidor según la legislación de su país de residencia.') }}</p>
-										<p class="isSelectedEnd">{{ __('Asimismo, los consumidores residentes en la Unión Europea pueden utilizar la Plataforma Europea de Resolución de Litigios en Línea (ODR), disponible en:') }}</p>
-										<p class="isSelectedEnd"><a
-												href="https://ec.europa.eu/consumers/odr">{{ __('https://ec.europa.eu/consumers/odr') }}</a>
-										</p>
+										<p class="isSelectedEnd">{{ __('Asimismo, los consumidores pueden acudir a los organismos de resolución alternativa de litigios (ADR) reconocidos en su país de residencia.') }}</p>
 										<h2>{{ __('17. Legislación aplicable') }}</h2>
 										<p class="isSelectedEnd">{{ __('Las presentes Condiciones Generales de Venta se rigen por la legislación italiana y, en particular, por:') }}</p>
 										<ul data-spread="false">

@@ -8,12 +8,6 @@
             background: #fff;
             color: #1a1a1a;
         }
-        .omniva-pdp .method-list img {
-            display: block;
-            width: 38px;
-            height: 24px;
-            object-fit: contain;
-        }
         @media (max-width: 575px) {
             .omniva-pdp .footer-col-block.open .tf-collapse-content {
                 display: block;
@@ -62,26 +56,16 @@
                             <span class="text-caption fw-medium">{{ __('Cómo llegar') }}</span>
                             <i class="icon icon-ArrowUpRight"></i>
                         </a>
-                        <div class="social-list social-color">
-                            <a href="{{ route('shop.contact') }}" class="social-facebook" aria-label="Facebook">
-                                <span class="icon"><i class="icon-FacebookLogo" aria-hidden="true"></i></span>
-                            </a>
-                            <a href="{{ route('shop.contact') }}" class="social-instagram" aria-label="Instagram">
-                                <span class="icon"><i class="icon-InstagramLogo" aria-hidden="true"></i></span>
-                            </a>
-                            <a href="{{ route('shop.contact') }}" class="social-linkin" aria-label="LinkedIn">
-                                <span class="icon"><i class="icon-LinkinLogo" aria-hidden="true"></i></span>
-                            </a>
-                            <a href="{{ route('shop.contact') }}" class="social-x" aria-label="X">
-                                <span class="icon"><i class="icon-XLogo" aria-hidden="true"></i></span>
-                            </a>
-                        </div>
+                        <p class="text-caption">
+                            {{ __('Atención al cliente: lunes a viernes, 9:00–18:00, por correo electrónico.') }}
+                        </p>
                     </div>
                     <div class="footer-col-block foot-col-link-1 ms-auto">
                         <p class="footer-heading footer-heading-mobile">{{ __('Atención al Cliente') }}</p>
                         <div class="tf-collapse-content">
                             <ul class="footer-menu-list">
                                 <li><a href="{{ route('shop.contact') }}" class="text-caption fw-medium link-black link-underline">{{ __('Contacto') }}</a></li>
+                                <li><a href="{{ route('shop.about') }}" class="text-caption fw-medium link-black link-underline">{{ __('Quiénes somos') }}</a></li>
                                 <li><a href="{{ route('shop.shipping-policy') }}" class="text-caption fw-medium link-black link-underline">{{ __('Política de Envíos') }}</a></li>
                                 <li><a href="{{ route('shop.return-policy') }}" class="text-caption fw-medium link-black link-underline">{{ __('Política de Devoluciones y Reembolsos') }}</a></li>
                                 <li><a href="{{ route('shop.payment-policy') }}" class="text-caption fw-medium link-black link-underline">{{ __('Política de Pago') }}</a></li>
@@ -106,6 +90,7 @@
                             <div class="ft-contact">
                                 <p class="desc text-caption fw-medium">
                                     {!! __('En <strong>:app</strong> encontrará una amplia selección de materiales de construcción, productos para jardín, pérgolas, piscinas, barbacoas, pellet, mobiliario de exterior y equipamiento profesional. Trabajamos para ofrecer productos de calidad y precios competitivos. <strong>Envío gratuito en Italia para pedidos de menos de 1.500 €</strong>. A partir de 1.500 € en Italia, y para Alemania y España, el envío estándar tiene un coste de <strong>400 €</strong>. Este coste se muestra siempre en el carrito antes de confirmar el pedido. La entrega con grúa y la instalación no están incluidas.', ['app' => config('app.name')]) !!}
+                                    {{ __('El transporte de casas prefabricadas y móviles se presupuesta aparte.') }}
                                 </p>
                                 <form action="{{ route('shop.contact') }}" method="get" class="form-subscribe-v2">
                                     <fieldset class="form-field">
@@ -149,23 +134,9 @@
                     <div class="text-nocopy text-caption cl-text-main">
                         {{ __('© 2026 Tec Container Srl Todos los derechos reservados.') }}
                     </div>
-                    <ul class="method-list">
-                        @foreach ([
-                            'assets/images/payments/es/visa.svg' => 'Visa',
-                            'assets/images/payments/es/master.svg' => 'Mastercard',
-                            'assets/images/payments/es/american_express.svg' => 'American Express',
-                            'assets/images/payments/es/maestro.svg' => 'Maestro',
-                            'assets/images/payments/es/paypal.svg' => 'PayPal',
-                            'assets/images/payments/es/apple_pay.svg' => 'Apple Pay',
-                            'assets/images/payments/es/google_pay.svg' => 'Google Pay',
-                            'assets/images/payments/es/unionpay.svg' => 'UnionPay',
-                            'wp-content/plugins/woocommerce-gateway-stripe/assets/images/diners.svg' => 'Diners',
-                        ] as $paymentIcon => $paymentName)
-                            <li class="img-method">
-                                <img loading="lazy" width="38" height="24" src="{{ asset($paymentIcon) }}" alt="{{ $paymentName }}">
-                            </li>
-                        @endforeach
-                    </ul>
+                    <p class="text-caption cl-text-main mb-0">
+                        <a href="{{ route('shop.payment-policy') }}" class="link-underline">{{ __('Pago: solo transferencia bancaria') }}</a>
+                    </p>
                 </div>
             </div>
         </div>

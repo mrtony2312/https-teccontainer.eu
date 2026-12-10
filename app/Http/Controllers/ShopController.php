@@ -441,6 +441,11 @@ class ShopController extends Controller
         return view('pages.contact');
     }
 
+    public function about(string $locale, string $aboutSegment): View
+    {
+        return view('pages.about');
+    }
+
     public function shippingPolicy(string $locale, string $shippingPolicySegment): View
     {
         return view('pages.shipping-policy');

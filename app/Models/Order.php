@@ -2,6 +2,7 @@
 
 namespace App\Models;
 
+use App\Support\GoogleShoppingFeed;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
@@ -65,6 +66,17 @@ class Order extends Model
     public function items(): HasMany
     {
         return $this->hasMany(OrderItem::class);
+    }
+
+    /**
+     * Transport of prefabricated and mobile homes is quoted per order, so
+     * shipping_total stays at zero until the quote is accepted by email.
+     */
+    public function requiresShippingQuote(): bool
+    {
+        return $this->items->contains(
+            fn (OrderItem $item): bool => $item->product !== null && GoogleShoppingFeed::requiresShippingQuote($item->product)
+        );
     }
 
     public function billingName(): string

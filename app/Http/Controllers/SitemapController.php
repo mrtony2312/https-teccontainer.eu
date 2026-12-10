@@ -29,6 +29,7 @@ class SitemapController extends Controller
             'home',
             'shop.index',
             'shop.contact',
+            'shop.about',
             'shop.shipping-policy',
             'shop.return-policy',
             'shop.payment-policy',

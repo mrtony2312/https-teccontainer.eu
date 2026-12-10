@@ -52,6 +52,7 @@
 
         if (existing) {
             existing.qty += qty;
+            existing.shippingQuote = !!product.shippingQuote;
         } else {
             items.push({
                 id: product.id,
@@ -60,6 +61,7 @@
                 image: product.image || '',
                 price: parseFloat(product.price) || 0,
                 sku: product.sku || '',
+                shippingQuote: !!product.shippingQuote,
                 qty: qty,
             });
         }
@@ -116,30 +118,55 @@
         items = items || readCart();
         var count = 0;
         var subtotal = 0;
+        var shippingQuote = false;
 
         items.forEach(function (item) {
             count += item.qty;
             subtotal += item.price * item.qty;
+            if (item.shippingQuote) {
+                shippingQuote = true;
+            }
         });
 
         subtotal = Math.round(subtotal * 100) / 100;
-        var shipping = count > 0 ? shippingFor(country, subtotal) : 0;
+        var shipping = count > 0 && !shippingQuote ? shippingFor(country, subtotal) : 0;
 
         return {
             count: count,
             subtotal: subtotal,
             shipping: shipping,
+            shippingQuote: shippingQuote,
             total: Math.round((subtotal + shipping) * 100) / 100,
         };
     }
 
-    function paintShippingAmount(amountEl, shipping) {
+    /* Label for the shipping line: free in Italy, flat rate, or quoted per order. */
+    function shippingLabelFor(totals) {
+        var labels = window.mmShippingLabels || {};
+
+        if (totals.shippingQuote) {
+            return labels.quoteLabel || 'Transporte bajo presupuesto';
+        }
+
+        return totals.shipping === 0 ? labels.freeItaly : labels.paid;
+    }
+
+    function paintShippingAmount(amountEl, shipping, shippingQuote) {
         if (!amountEl) {
             return;
         }
 
         var symbol = amountEl.parentElement ? amountEl.parentElement.querySelector('.woocommerce-Price-currencySymbol') : null;
         var freeWord = (window.mmShippingLabels && window.mmShippingLabels.freeWord) || 'Gratuito';
+        var quoteWord = (window.mmShippingLabels && window.mmShippingLabels.quoteWord) || 'A presupuestar';
+
+        if (shippingQuote) {
+            amountEl.textContent = quoteWord;
+            if (symbol) {
+                symbol.style.display = 'none';
+            }
+            return;
+        }
 
         if (shipping === 0) {
             amountEl.textContent = freeWord;
@@ -318,6 +345,7 @@
             image: btn.getAttribute('data-product_image') || '',
             price: btn.getAttribute('data-product_price') || 0,
             sku: btn.getAttribute('data-product_sku') || '',
+            shippingQuote: btn.getAttribute('data-shipping_quote') === '1',
         };
     }
 
@@ -388,12 +416,19 @@
         }
     }
 
-    function deliveryEstimateHtml(modifierClass) {
+    function deliveryEstimateHtml(modifierClass, shippingQuote) {
         var labels = window.mmDeliveryLabels || {
             shipping: '✅ Envío gratuito en Italia para pedidos de menos de 1.500 € · 400 € a partir de ese importe y hacia Alemania y España',
-            estimate: '📦 Entrega estimada: entre el',
+            estimate: '📦 Entrega estimada en Italia: entre el',
             and: 'y el',
+            quote: '🚚 Transporte bajo presupuesto: le confirmamos el coste y el plazo por correo electrónico antes del pago.',
         };
+
+        if (shippingQuote) {
+            return '<div class="pellets-delivery-badge' + (modifierClass ? ' ' + modifierClass : '') + '">' +
+                '<div class="pellets-del-shipping">' + escapeHtml(labels.quote) + '</div>' +
+                '</div>';
+        }
 
         function addBusinessDays(start, days) {
             var date = new Date(start.getTime());
@@ -410,8 +445,8 @@
             return date;
         }
 
-        var minDate = addBusinessDays(new Date(), 4);
-        var maxDate = addBusinessDays(new Date(), 10);
+        var minDate = addBusinessDays(new Date(), 3);
+        var maxDate = addBusinessDays(new Date(), 5);
 
         return (
             '<div class="pellets-delivery-badge' + (modifierClass ? ' ' + modifierClass : '') + '">' +
@@ -433,6 +468,7 @@
         clearCart: clearCart,
         totals: totals,
         shippingFor: shippingFor,
+        shippingLabelFor: shippingLabelFor,
         paintShippingAmount: paintShippingAmount,
         readFavorites: readFavorites,
         isFavorite: isFavorite,

@@ -39,14 +39,15 @@
         <g:google_product_category>{{ $item['google_product_category'] }}</g:google_product_category>
         @endif
         @foreach (\App\Support\GoogleShoppingFeed::SHIPPING_COUNTRIES as $country)
+        @php($days = \App\Support\GoogleShoppingFeed::deliveryDays($country))
         <g:shipping>
             <g:country>{{ $country }}</g:country>
             <g:service>Standard</g:service>
             <g:price>{{ \App\Support\GoogleShoppingFeed::shippingPriceLabel($country, (float) $item['price_amount']) }}</g:price>
-            <g:min_handling_time>1</g:min_handling_time>
-            <g:max_handling_time>{{ $country === 'IT' ? 2 : 3 }}</g:max_handling_time>
-            <g:min_transit_time>{{ $country === 'IT' ? 2 : 3 }}</g:min_transit_time>
-            <g:max_transit_time>{{ $country === 'IT' ? 3 : 7 }}</g:max_transit_time>
+            <g:min_handling_time>{{ $days['handling'][0] }}</g:min_handling_time>
+            <g:max_handling_time>{{ $days['handling'][1] }}</g:max_handling_time>
+            <g:min_transit_time>{{ $days['transit'][0] }}</g:min_transit_time>
+            <g:max_transit_time>{{ $days['transit'][1] }}</g:max_transit_time>
         </g:shipping>
         @endforeach
     </item>

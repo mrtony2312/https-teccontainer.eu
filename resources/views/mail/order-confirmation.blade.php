@@ -42,7 +42,11 @@
                     <tr>
                         <td colspan="2" style="padding:8px 4px; text-align:right;">{{ __('Envío') }}</td>
                         <td style="padding:8px 4px; text-align:right;">
-                            {{ number_format((float) $order->shipping_total, 2, ',', '.') }} €
+                            @if ($order->requiresShippingQuote())
+                                {{ __('A presupuestar') }}
+                            @else
+                                {{ number_format((float) $order->shipping_total, 2, ',', '.') }} €
+                            @endif
                         </td>
                     </tr>
                     <tr>
@@ -51,6 +55,10 @@
                     </tr>
                 </tfoot>
             </table>
+
+            @if ($order->requiresShippingQuote())
+                <p style="margin-top:16px; padding:12px; background:#fff8e6; border-radius:6px;">{{ __('Su pedido incluye un producto cuyo transporte se presupuesta aparte. Le enviaremos por correo electrónico el coste y el plazo de entrega. No realice la transferencia hasta haber recibido y aceptado este presupuesto; si no lo acepta, el pedido se anula sin coste.') }}</p>
+            @endif
 
             <h3 style="font-size:16px; margin-top:24px;">{{ __('Dirección de facturación') }}</h3>
             <p style="margin:0; line-height:1.6;">

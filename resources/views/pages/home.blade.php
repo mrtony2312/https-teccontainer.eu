@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', config('app.name').' | Materiales de Construcción, Jardín, Pérgolas, Piscinas y Equipamiento')
+@section('title', config('app.name').' | '.__('Materiales de Construcción, Jardín, Pérgolas, Piscinas y Equipamiento'))
 @section('body_class', 'home page page-id-120 elementor-page elementor-page-120')
 
 
@@ -25,28 +25,18 @@
                                 data-widget_type="html.default">
                                 <div class="mm-hero-left">
 
-                                    <div class="mm-avatars-row">
-                                        <div class="mm-avatars">
-                                            <span class="mm-avatar">{{ __('A') }}</span>
-                                            <span class="mm-avatar">{{ __('L') }}</span>
-                                            <span class="mm-avatar">{{ __('J') }}</span>
-                                        </div>
-                                        <p class="mm-avatars-text">{{ __('+X clientes satisfechos') }}</p>
-                                    </div>
-
                                     <h1 class="mm-hero-title">
                                         {{ __('Calidad, innovación') }} <span class="mm-accent">{{ __('y confianza') }}</span> {{ __('para tu jardín') }}
                                     </h1>
 
                                     <p class="mm-hero-stat">
-                                        {{ __('Desde') }} <strong>149 €</strong> {{ __('· Entrega en') }} <strong>{{ __('3 a 5 días') }}</strong> {{ __('en Italia') }}
+                                        {{ __('Entrega en') }} <strong>{{ __('3 a 5 días laborables') }}</strong> {{ __('en Italia') }}
                                     </p>
 
                                     <div class="mm-badges-row">
-                                        <div class="mm-badge"><span class="mm-dot"></span>{{ __('Stock propio') }}</div>
-                                        <div class="mm-badge"><span class="mm-dot"></span>{{ __('Garantía 3 años') }}</div>
-                                        <div class="mm-badge"><span class="mm-dot"></span>{{ __('Pago seguro') }}</div>
-                                        <div class="mm-badge"><span class="mm-dot"></span>{{ __('Financiación') }}</div>
+                                        <div class="mm-badge"><span class="mm-dot"></span>{{ __('Pago por transferencia bancaria') }}</div>
+                                        <div class="mm-badge"><span class="mm-dot"></span>{{ __('Devolución en 14 días') }}</div>
+                                        <div class="mm-badge"><span class="mm-dot"></span>{{ __('Garantía legal de conformidad') }}</div>
                                     </div>
 
                                     <div class="mm-cta-row">
@@ -56,7 +46,7 @@
 
                                     <div class="mm-trust-row">
                                         <span>{{ __('✔ Envío a Italia, Alemania y España') }}</span>
-                                        <span>{{ __('✔ Soporte técnico propio') }}</span>
+                                        <span>{{ __('✔ Respuesta por correo electrónico en 24-48 horas laborables') }}</span>
                                     </div>
 
                                 </div>
@@ -89,8 +79,8 @@
                                                 </svg>
                                             </span>
                                             <div class="mm-trust-badge-text">
-                                                <strong>{{ __('Garantía 3 años') }}</strong>
-                                                <span>{{ __('En todos nuestros productos') }}</span>
+                                                <strong>{{ __('Garantía legal de conformidad') }}</strong>
+                                                <span>{{ __('2 años para consumidores, según la ley') }}</span>
                                             </div>
                                         </div>
                                         <div class="mm-trust-badge">
@@ -115,8 +105,8 @@
                                                 </svg>
                                             </span>
                                             <div class="mm-trust-badge-text">
-                                                <strong>{{ __('Soporte técnico propio') }}</strong>
-                                                <span>{{ __('Asistencia técnica dedicada') }}</span>
+                                                <strong>{{ __('Atención al cliente') }}</strong>
+                                                <span>{{ __('Lunes a viernes, 9:00–18:00, por correo electrónico') }}</span>
                                             </div>
                                         </div>
                                     </div>
@@ -277,7 +267,8 @@
                                                 </svg>
                                             </div>
                                             <h3>{{ __('Envío a Italia, Alemania y España') }}</h3>
-                                            <p>{{ __('Envío gratuito en Italia para pedidos de menos de 1.500 €. A partir de 1.500 € en Italia, y para Alemania y España, el envío estándar cuesta 400 €. Entrega con grúa e instalación disponibles mediante presupuesto personalizado.') }}</p>
+                                            <p>{{ __('Envío gratuito en Italia para pedidos de menos de 1.500 €. A partir de 1.500 € en Italia, y para Alemania y España, el envío estándar cuesta 400 €. Entrega con grúa e instalación disponibles mediante presupuesto personalizado.') }}
+                                                {{ __('El transporte de casas prefabricadas y móviles se presupuesta aparte.') }}</p>
                                         </div>
 
                                         <div class="mm-why-card">
@@ -310,263 +301,6 @@
                             </div>
                         </div>
                     </div>
-                    <div class="wd-negative-gap elementor-element elementor-element-fde0a4d e-flex e-con-boxed e-con e-parent"
-                        data-id="fde0a4d" data-element_type="container" data-e-type="container">
-                        <div class="e-con-inner">
-                            <div class="elementor-element elementor-element-80d96f6 elementor-widget elementor-widget-html"
-                                data-id="80d96f6" data-element_type="widget" data-e-type="widget"
-                                data-widget_type="html.default">
-                                <div class="mm-reviews-section">
-                                    <h2 class="mm-section-title">{{ __('Opiniones de nuestros clientes') }}</h2>
-                                    <p class="mm-reviews-summary">⭐ <strong>4,6/5</strong> {{ __('· basado en 20 opiniones verificadas') }}</p>
-
-                                    <div class="mm-reviews-scroll">
-
-                                        <div class="mm-review-card">
-                                            <div class="mm-stars" style="--rating:100%"><span
-                                                    class="mm-stars-bg">★★★★★</span><span
-                                                    class="mm-stars-fg">★★★★★</span></div>
-                                            <p class="mm-review-text">{{ __('"La pérgola llegó en perfectas condiciones y la calidad es excelente. La instalación fue más sencilla de lo que esperaba. Muy satisfecho con la compra."') }}</p>
-                                            <div class="mm-review-meta">
-                                                <strong>{{ __('Antonio M.') }}</strong> {{ __('– Valencia') }}
-                                                <span class="mm-review-product">{{ __('Pérgola de aluminio') }}</span>
-                                                <span class="mm-review-date">{{ __('Hace 2 semanas') }}</span>
-                                            </div>
-                                        </div>
-
-                                        <div class="mm-review-card">
-                                            <div class="mm-stars" style="--rating:100%"><span
-                                                    class="mm-stars-bg">★★★★★</span><span
-                                                    class="mm-stars-fg">★★★★★</span></div>
-                                            <p class="mm-review-text">{{ __('"La caseta tiene muy buenos acabados y ofrece mucho espacio de almacenamiento. El envío fue rápido y todo llegó perfectamente embalado."') }}</p>
-                                            <div class="mm-review-meta">
-                                                <strong>{{ __('Laura G.') }}</strong> {{ __('– Madrid') }}
-                                                <span class="mm-review-product">{{ __('Caseta de jardín de madera') }}</span>
-                                                <span class="mm-review-date">{{ __('Hace 4 meses') }}</span>
-                                            </div>
-                                        </div>
-
-                                        <div class="mm-review-card">
-                                            <div class="mm-stars" style="--rating:100%"><span
-                                                    class="mm-stars-bg">★★★★★</span><span
-                                                    class="mm-stars-fg">★★★★★</span></div>
-                                            <p class="mm-review-text">{{ __('"Muy buena relación calidad-precio. La barbacoa es robusta y fácil de montar. Sin duda volveré a comprar."') }}</p>
-                                            <div class="mm-review-meta">
-                                                <strong>{{ __('José R.') }}</strong> {{ __('– Sevilla') }}
-                                                <span class="mm-review-product">{{ __('Barbacoa de carbón') }}</span>
-                                                <span class="mm-review-date">{{ __('Hace 1 mes') }}</span>
-                                            </div>
-                                        </div>
-
-                                        <div class="mm-review-card">
-                                            <div class="mm-stars" style="--rating:100%"><span
-                                                    class="mm-stars-bg">★★★★★</span><span
-                                                    class="mm-stars-fg">★★★★★</span></div>
-                                            <p class="mm-review-text">{{ __('"La piscina superó nuestras expectativas. Perfecta para el verano y muy fácil de instalar. Los niños están encantados."') }}</p>
-                                            <div class="mm-review-meta">
-                                                <strong>{{ __('Marta P.') }}</strong> {{ __('– Zaragoza') }}
-                                                <span class="mm-review-product">{{ __('Piscina desmontable') }}</span>
-                                                <span class="mm-review-date">{{ __('Hace 5 meses') }}</span>
-                                            </div>
-                                        </div>
-
-                                        <div class="mm-review-card">
-                                            <div class="mm-stars" style="--rating:100%"><span
-                                                    class="mm-stars-bg">★★★★★</span><span
-                                                    class="mm-stars-fg">★★★★★</span></div>
-                                            <p class="mm-review-text">{{ __('"Producto de gran calidad y funcionamiento impecable. La descripción de la web era totalmente correcta. Muy recomendable."') }}</p>
-                                            <div class="mm-review-meta">
-                                                <strong>{{ __('Carlos F.') }}</strong> {{ __('– Bilbao') }}
-                                                <span class="mm-review-product">{{ __('Generador eléctrico') }}</span>
-                                                <span class="mm-review-date">{{ __('Hace 3 semanas') }}</span>
-                                            </div>
-                                        </div>
-
-                                        <div class="mm-review-card">
-                                            <div class="mm-stars" style="--rating:100%"><span
-                                                    class="mm-stars-bg">★★★★★</span><span
-                                                    class="mm-stars-fg">★★★★★</span></div>
-                                            <p class="mm-review-text">{{ __('"Los muebles son cómodos, resistentes y muy elegantes. Han quedado perfectos en la terraza. Excelente compra."') }}</p>
-                                            <div class="mm-review-meta">
-                                                <strong>{{ __('Elena S.') }}</strong> {{ __('– Málaga') }}
-                                                <span class="mm-review-product">{{ __('Muebles de jardín') }}</span>
-                                                <span class="mm-review-date">{{ __('Hace 4 meses') }}</span>
-                                            </div>
-                                        </div>
-
-                                        <div class="mm-review-card">
-                                            <div class="mm-stars" style="--rating:100%"><span
-                                                    class="mm-stars-bg">★★★★★</span><span
-                                                    class="mm-stars-fg">★★★★★</span></div>
-                                            <p class="mm-review-text">{{ __('"Pellet de muy buena calidad y con excelente rendimiento. El proceso de compra fue sencillo y la entrega sin incidencias."') }}</p>
-                                            <div class="mm-review-meta">
-                                                <strong>{{ __('David C.') }}</strong> {{ __('– Alicante') }}
-                                                <span class="mm-review-product">{{ __('Pellet para calefacción') }}</span>
-                                                <span class="mm-review-date">{{ __('Hace 1 semana') }}</span>
-                                            </div>
-                                        </div>
-
-                                        <div class="mm-review-card">
-                                            <div class="mm-stars" style="--rating:100%"><span
-                                                    class="mm-stars-bg">★★★★★</span><span
-                                                    class="mm-stars-fg">★★★★★</span></div>
-                                            <p class="mm-review-text">{{ __('"El cenador es muy resistente y tiene un diseño moderno. Llegó bien protegido y el montaje fue bastante fácil."') }}</p>
-                                            <div class="mm-review-meta">
-                                                <strong>{{ __('Sonia L.') }}</strong> {{ __('– Murcia') }}
-                                                <span class="mm-review-product">{{ __('Cenador para jardín') }}</span>
-                                                <span class="mm-review-date">{{ __('Hace 6 meses') }}</span>
-                                            </div>
-                                        </div>
-
-                                        <div class="mm-review-card">
-                                            <div class="mm-stars" style="--rating:100%"><span
-                                                    class="mm-stars-bg">★★★★★</span><span
-                                                    class="mm-stars-fg">★★★★★</span></div>
-                                            <p class="mm-review-text">{{ __('"Material de buena calidad y exactamente como aparecía en la web. Muy buena experiencia de compra."') }}</p>
-                                            <div class="mm-review-meta">
-                                                <strong>{{ __('Miguel A.') }}</strong> {{ __('– Valladolid') }}
-                                                <span class="mm-review-product">{{ __('Herramienta para trabajo de madera') }}</span>
-                                                <span class="mm-review-date">{{ __('Hace 5 meses') }}</span>
-                                            </div>
-                                        </div>
-
-                                        <div class="mm-review-card">
-                                            <div class="mm-stars" style="--rating:100%"><span
-                                                    class="mm-stars-bg">★★★★★</span><span
-                                                    class="mm-stars-fg">★★★★★</span></div>
-                                            <p class="mm-review-text">{{ __('"Buscábamos una solución resistente para nuestra terraza y este producto ha cumplido todas nuestras expectativas. Muy buena calidad y entrega cuidada."') }}</p>
-                                            <div class="mm-review-meta">
-                                                <strong>{{ __('Cristina T.') }}</strong> {{ __('– Barcelona') }}
-                                                <span class="mm-review-product">{{ __('Techo para terraza') }}</span>
-                                                <span class="mm-review-date">{{ __('Hace 2 meses') }}</span>
-                                            </div>
-                                        </div>
-
-                                        <div class="mm-review-card">
-                                            <div class="mm-stars" style="--rating:90%"><span
-                                                    class="mm-stars-bg">★★★★★</span><span
-                                                    class="mm-stars-fg">★★★★★</span></div>
-                                            <p class="mm-review-text">{{ __('"La calidad es muy buena y el resultado final es excelente. Solo habría agradecido recibir las instrucciones un poco más detalladas."') }}</p>
-                                            <div class="mm-review-meta">
-                                                <strong>{{ __('Javier D.') }}</strong> {{ __('– Granada') }}
-                                                <span class="mm-review-product">{{ __('Pérgola bioclimática') }}</span>
-                                                <span class="mm-review-date">{{ __('Hace 3 semanas') }}</span>
-                                            </div>
-                                        </div>
-
-                                        <div class="mm-review-card">
-                                            <div class="mm-stars" style="--rating:90%"><span
-                                                    class="mm-stars-bg">★★★★★</span><span
-                                                    class="mm-stars-fg">★★★★★</span></div>
-                                            <p class="mm-review-text">{{ __('"El producto cumple perfectamente con la descripción. Materiales resistentes y un acabado muy bonito. Muy recomendable."') }}</p>
-                                            <div class="mm-review-meta">
-                                                <strong>{{ __('Patricia V.') }}</strong> {{ __('– Santander') }}
-                                                <span class="mm-review-product">{{ __('Caseta de jardín') }}</span>
-                                                <span class="mm-review-date">{{ __('Hace 4 meses') }}</span>
-                                            </div>
-                                        </div>
-
-                                        <div class="mm-review-card">
-                                            <div class="mm-stars" style="--rating:90%"><span
-                                                    class="mm-stars-bg">★★★★★</span><span
-                                                    class="mm-stars-fg">★★★★★</span></div>
-                                            <p class="mm-review-text">{{ __('"Funciona perfectamente desde el primer día. La entrega tardó un poco más de lo previsto, pero el producto merece la pena."') }}</p>
-                                            <div class="mm-review-meta">
-                                                <strong>{{ __('Raúl N.') }}</strong> {{ __('– Córdoba') }}
-                                                <span class="mm-review-product">{{ __('Generador eléctrico') }}</span>
-                                                <span class="mm-review-date">{{ __('Hace 1 mes') }}</span>
-                                            </div>
-                                        </div>
-
-                                        <div class="mm-review-card">
-                                            <div class="mm-stars" style="--rating:90%"><span
-                                                    class="mm-stars-bg">★★★★★</span><span
-                                                    class="mm-stars-fg">★★★★★</span></div>
-                                            <p class="mm-review-text">{{ __('"Estamos muy contentos con la compra. Los muebles son cómodos y de buena calidad. Sin duda volvería a comprar."') }}</p>
-                                            <div class="mm-review-meta">
-                                                <strong>{{ __('Isabel C.') }}</strong> {{ __('– Vigo') }}
-                                                <span class="mm-review-product">{{ __('Muebles de jardín') }}</span>
-                                                <span class="mm-review-date">{{ __('Hace 5 meses') }}</span>
-                                            </div>
-                                        </div>
-
-                                        <div class="mm-review-card">
-                                            <div class="mm-stars" style="--rating:90%"><span
-                                                    class="mm-stars-bg">★★★★★</span><span
-                                                    class="mm-stars-fg">★★★★★</span></div>
-                                            <p class="mm-review-text">{{ __('"La piscina es exactamente como esperaba. El montaje llevó algo de tiempo, pero el resultado ha sido excelente."') }}</p>
-                                            <div class="mm-review-meta">
-                                                <strong>{{ __('Daniel H.') }}</strong> {{ __('– Salamanca') }}
-                                                <span class="mm-review-product">{{ __('Piscina desmontable') }}</span>
-                                                <span class="mm-review-date">{{ __('Hace 6 meses') }}</span>
-                                            </div>
-                                        </div>
-
-                                        <div class="mm-review-card">
-                                            <div class="mm-stars" style="--rating:80%"><span
-                                                    class="mm-stars-bg">★★★★★</span><span
-                                                    class="mm-stars-fg">★★★★★</span></div>
-                                            <p class="mm-review-text">{{ __('"Buena calidad y fácil de montar. El envío fue correcto y el producto cumple con lo prometido."') }}</p>
-                                            <div class="mm-review-meta">
-                                                <strong>{{ __('Ana B.') }}</strong> {{ __('– Oviedo') }}
-                                                <span class="mm-review-product">{{ __('Barbacoa de carbón') }}</span>
-                                                <span class="mm-review-date">{{ __('Hace 2 meses') }}</span>
-                                            </div>
-                                        </div>
-
-                                        <div class="mm-review-card">
-                                            <div class="mm-stars" style="--rating:80%"><span
-                                                    class="mm-stars-bg">★★★★★</span><span
-                                                    class="mm-stars-fg">★★★★★</span></div>
-                                            <p class="mm-review-text">{{ __('"Buen rendimiento y precio competitivo. Todo el proceso de compra fue sencillo."') }}</p>
-                                            <div class="mm-review-meta">
-                                                <strong>{{ __('Sergio P.') }}</strong> {{ __('– Tarragona') }}
-                                                <span class="mm-review-product">{{ __('Pellet') }}</span>
-                                                <span class="mm-review-date">{{ __('Hace 4 meses') }}</span>
-                                            </div>
-                                        </div>
-
-                                        <div class="mm-review-card">
-                                            <div class="mm-stars" style="--rating:80%"><span
-                                                    class="mm-stars-bg">★★★★★</span><span
-                                                    class="mm-stars-fg">★★★★★</span></div>
-                                            <p class="mm-review-text">{{ __('"El cenador tiene un diseño muy bonito y parece resistente. La entrega fue puntual y el embalaje estaba en buen estado."') }}</p>
-                                            <div class="mm-review-meta">
-                                                <strong>{{ __('Rosa M.') }}</strong> {{ __('– León') }}
-                                                <span class="mm-review-product">{{ __('Cenador de jardín') }}</span>
-                                                <span class="mm-review-date">{{ __('Hace 5 meses') }}</span>
-                                            </div>
-                                        </div>
-
-                                        <div class="mm-review-card">
-                                            <div class="mm-stars" style="--rating:80%"><span
-                                                    class="mm-stars-bg">★★★★★</span><span
-                                                    class="mm-stars-fg">★★★★★</span></div>
-                                            <p class="mm-review-text">{{ __('"Producto de buena calidad y fácil de instalar. En general, una experiencia de compra positiva."') }}</p>
-                                            <div class="mm-review-meta">
-                                                <strong>{{ __('Fernando G.') }}</strong> {{ __('– Pamplona') }}
-                                                <span class="mm-review-product">{{ __('Techo para terraza') }}</span>
-                                                <span class="mm-review-date">{{ __('Hace 6 semanas') }}</span>
-                                            </div>
-                                        </div>
-
-                                        <div class="mm-review-card">
-                                            <div class="mm-stars" style="--rating:80%"><span
-                                                    class="mm-stars-bg">★★★★★</span><span
-                                                    class="mm-stars-fg">★★★★★</span></div>
-                                            <p class="mm-review-text">{{ __('"Las herramientas cumplen con su función y tienen buenos acabados. Todo llegó correctamente embalado y en buen estado."') }}</p>
-                                            <div class="mm-review-meta">
-                                                <strong>{{ __('Lucía T.') }}</strong> {{ __('– A Coruña') }}
-                                                <span class="mm-review-product">{{ __('Herramientas para madera') }}</span>
-                                                <span class="mm-review-date">{{ __('Hace 6 meses') }}</span>
-                                            </div>
-                                        </div>
-
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
                     <div class="wd-negative-gap elementor-element elementor-element-e93d885 e-flex e-con-boxed e-con e-parent"
                         data-id="e93d885" data-element_type="container" data-e-type="container">
                         <div class="e-con-inner">
@@ -580,17 +314,18 @@
 
                                         <details class="mm-faq-item">
                                             <summary>{{ __('¿Cuánto tarda en llegar mi pedido?') }}</summary>
-                                            <p>{{ __('La entrega estimada en Italia es de 3 a 5 días. Estos plazos son estimaciones y pueden variar según la disponibilidad del producto, la zona de destino, el volumen y el peso del pedido, y circunstancias excepcionales. Recibirá el número de seguimiento en cuanto el paquete se entregue al transportista.') }}</p>
+                                            <p>{{ __('La entrega estimada es de 3 a 5 días laborables en Italia y de 4 a 10 días laborables en Alemania y España, desde la recepción de la transferencia. Algunos productos se envían directamente desde el almacén de nuestros proveedores: en ese caso le confirmamos el plazo por correo electrónico antes del pago. Recibirá el número de seguimiento en cuanto el paquete se entregue al transportista.') }}</p>
                                         </details>
 
                                         <details class="mm-faq-item">
                                             <summary>{{ __('¿Cuánto cuesta el envío?') }}</summary>
-                                            <p>{{ __('El envío estándar es gratuito en Italia para los pedidos de menos de 1.500 €. A partir de 1.500 € con destino a Italia, y para Alemania y España, el envío estándar tiene un coste de 400 €, salvo que se indique una condición comercial distinta en la ficha del producto. Este coste se muestra siempre en el carrito antes de confirmar el pedido. La entrega con grúa y la instalación no están incluidas en el envío estándar: contáctenos para recibir un presupuesto personalizado según la ciudad, la dirección y las condiciones de acceso.') }}</p>
+                                            <p>{{ __('El envío estándar es gratuito en Italia para los pedidos de menos de 1.500 €. A partir de 1.500 € con destino a Italia, y para Alemania y España, el envío estándar tiene un coste de 400 €. Este coste se muestra siempre en el carrito antes de confirmar el pedido. La entrega con grúa y la instalación no están incluidas en el envío estándar: contáctenos para recibir un presupuesto personalizado según la ciudad, la dirección y las condiciones de acceso.') }}</p>
+                                            <p>{{ __('Excepción: el transporte de casas prefabricadas y casas móviles se presupuesta según la dirección de entrega y se comunica por correo electrónico antes del pago. Si no acepta el presupuesto, el pedido se anula sin coste.') }}</p>
                                         </details>
 
                                         <details class="mm-faq-item">
                                             <summary>{{ __('¿Puedo devolver un producto?') }}</summary>
-                                            <p>{{ __('Sí. Si es consumidor, dispone de 14 días naturales desde la recepción del pedido para ejercer su derecho de desistimiento, de acuerdo con la legislación vigente. Consulte nuestra Política de Devoluciones y Reembolsos para conocer las condiciones.') }}</p>
+                                            <p>{{ __('Sí. Si es consumidor, dispone de 14 días naturales desde la recepción del pedido para ejercer su derecho de desistimiento. Los gastos de devolución corren a su cargo y no se aplican gastos de reposición. El producto se devuelve a Via Rocca dei Corvi 7, 16161 Genova (Italia). Consulte nuestra Política de Devoluciones y Reembolsos para conocer las condiciones.') }}</p>
                                         </details>
 
                                         <details class="mm-faq-item">
@@ -599,8 +334,8 @@
                                         </details>
 
                                         <details class="mm-faq-item">
-                                            <summary>{{ __('¿Ofrecen soporte técnico o instalación?') }}</summary>
-                                            <p>{{ __('Sí, contamos con soporte técnico propio para ayudarle antes y después de su compra. Contáctenos si necesita asistencia con la instalación o el uso de su producto.') }}</p>
+                                            <summary>{{ __('¿Ofrecen instalación?') }}</summary>
+                                            <p>{{ __('La instalación y la entrega con grúa no están incluidas en el precio. Pueden solicitarse bajo presupuesto personalizado antes de confirmar el pedido. Para cualquier duda sobre un producto, escríbanos por correo electrónico.') }}</p>
                                         </details>
 
                                         <details class="mm-faq-item">
@@ -622,7 +357,7 @@
                                 data-widget_type="html.default">
                                 <div class="mm-final-cta">
                                     <h2>{{ __('¿Listo para equipar tu jardín y tu taller?') }}</h2>
-                                    <p>{{ __('Envío a Italia, Alemania y España · Garantía 3 años · Soporte técnico propio') }}</p>
+                                    <p>{{ __('Envío a Italia, Alemania y España · Pago por transferencia bancaria · Devolución en 14 días') }}</p>
                                     <div class="mm-final-cta-buttons">
                                         <a href="mailto:contatto@teccontainer.eu" class="mm-btn mm-btn-primary">{{ __('Escríbenos por email') }}</a>
                                         <a href="{{ route('shop.index') }}" class="mm-btn mm-btn-secondary">{{ __('Ver catálogo') }}</a>

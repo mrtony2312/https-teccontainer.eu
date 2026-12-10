@@ -1,6 +1,15 @@
 RewriteEngine On
 RewriteCond %{HTTPS} off
 RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Never expose the internal /public folder in a URL.
+RewriteCond %{THE_REQUEST} \s/public(/|\s|\?) [NC]
+RewriteRule ^public/?(.*)$ /$1 [L,R=301]
+
+# Remove trailing slashes here, before the internal rewrite adds /public.
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_URI} ^(.+)/$
+RewriteRule ^ %1 [L,R=301]
+
 RewriteRule ^$ public/ [L]
 RewriteRule (.*) public/$1 [L]
-
