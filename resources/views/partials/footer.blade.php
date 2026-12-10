@@ -8,6 +8,12 @@
             background: #fff;
             color: #1a1a1a;
         }
+        .omniva-pdp .method-list img {
+            display: block;
+            width: 38px;
+            height: 24px;
+            object-fit: contain;
+        }
         @media (max-width: 575px) {
             .omniva-pdp .footer-col-block.open .tf-collapse-content {
                 display: block;
@@ -137,6 +143,11 @@
                     <p class="text-caption cl-text-main mb-0">
                         <a href="{{ route('shop.payment-policy') }}" class="link-underline">{{ __('Pago: solo transferencia bancaria') }}</a>
                     </p>
+                    <ul class="method-list">
+                        <li class="img-method">
+                            <img loading="lazy" width="38" height="24" src="{{ asset('assets/images/payments/bank-transfer.svg') }}" alt="{{ __('Transferencia bancaria directa') }}">
+                        </li>
+                    </ul>
                 </div>
             </div>
         </div>

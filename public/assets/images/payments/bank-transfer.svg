@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="38" height="24" viewBox="0 0 38 24" role="img" aria-label="Bank transfer">
+  <rect x="0.5" y="0.5" width="37" height="23" rx="3.5" fill="#fff" stroke="#d9d9d9"/>
+  <g fill="#1a1a1a">
+    <path d="M19 4.5 11 8.6v1.4h16V8.6z"/>
+    <rect x="12.5" y="11" width="2" height="6"/>
+    <rect x="16.5" y="11" width="2" height="6"/>
+    <rect x="19.5" y="11" width="2" height="6"/>
+    <rect x="23.5" y="11" width="2" height="6"/>
+    <rect x="11" y="17.8" width="16" height="1.7"/>
+  </g>
+</svg>
