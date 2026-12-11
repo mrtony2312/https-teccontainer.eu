@@ -8,6 +8,8 @@
     var CART_KEY = 'shop_cart_v1';
     var FAV_KEY = 'shop_favorites_v1';
     var ROUTES = window.mmRoutes || { cart: '/carrito', checkout: '/finalizar-compra' };
+    // Matches the max:99 rule in StoreOrderRequest.
+    var MAX_QTY = 99;
 
     function readJSON(key, fallback) {
         try {
@@ -50,8 +52,10 @@
         var items = readCart();
         var existing = findItem(items, product.id);
 
+        qty = Math.min(Math.max(qty, 1), MAX_QTY);
+
         if (existing) {
-            existing.qty += qty;
+            existing.qty = Math.min(existing.qty + qty, MAX_QTY);
             existing.shippingQuote = !!product.shippingQuote;
         } else {
             items.push({
@@ -82,7 +86,7 @@
         } else {
             var item = findItem(items, id);
             if (item) {
-                item.qty = qty;
+                item.qty = Math.min(qty, MAX_QTY);
             }
         }
 
@@ -227,12 +231,16 @@
      * Off-canvas mini-cart rendering (sidebar + header/footer badges)
      * ------------------------------------------------------------------- */
 
+    function cartLabel(key, fallback) {
+        return escapeHtml((window.mmCartLabels && window.mmCartLabels[key]) || fallback);
+    }
+
     function miniCartItemHtml(item) {
         var lineTotal = formatPrice(item.price * item.qty);
 
         return (
             '<li class="woocommerce-mini-cart-item mini_cart_item">' +
-            '<a href="#" class="remove remove_from_cart_button js-mini-cart-remove" data-product_id="' + item.id + '" aria-label="Eliminar">&times;</a>' +
+            '<a href="#" class="remove remove_from_cart_button js-mini-cart-remove" data-product_id="' + item.id + '" aria-label="' + cartLabel('remove', 'Eliminar') + '">&times;</a>' +
             '<a href="' + escapeHtml(item.slug) + '">' +
             (item.image ? '<img src="' + escapeHtml(item.image) + '" class="attachment-woocommerce_thumbnail size-woocommerce_thumbnail" alt="' + escapeHtml(item.name) + '">' : '') +
             escapeHtml(item.name) +
@@ -254,7 +262,7 @@
         var t = totals(items);
 
         if (!items.length) {
-            container.innerHTML = '<p class="wd-empty-mini-cart">Tu carrito está vacío.</p>';
+            container.innerHTML = '<p class="wd-empty-mini-cart">' + cartLabel('empty', 'Tu carrito está vacío.') + '</p>';
         } else {
             var html = '<div class="shopping-cart-widget-body"><div class="wd-scroll-content">';
             html += '<ul class="woocommerce-mini-cart cart_list product_list_widget">';
@@ -263,8 +271,8 @@
             });
             html += '</ul></div></div>';
             html += '<div class="shopping-cart-widget-footer">';
-            html += '<p class="woocommerce-mini-cart__total total"><strong>Subtotal:</strong> <span class="woocommerce-Price-amount amount"><span class="woocommerce-Price-currencySymbol">&euro;</span>' + formatPrice(t.subtotal) + '</span></p>';
-            html += '<p class="woocommerce-mini-cart__buttons buttons"><a href="' + ROUTES.cart + '" class="button wc-forward">Ver carrito</a> <a href="' + ROUTES.checkout + '" class="button checkout wc-forward">Finalizar compra</a></p>';
+            html += '<p class="woocommerce-mini-cart__total total"><strong>' + cartLabel('subtotal', 'Subtotal') + ':</strong> <span class="woocommerce-Price-amount amount"><span class="woocommerce-Price-currencySymbol">&euro;</span>' + formatPrice(t.subtotal) + '</span></p>';
+            html += '<p class="woocommerce-mini-cart__buttons buttons"><a href="' + ROUTES.cart + '" class="button wc-forward">' + cartLabel('viewCart', 'Ver carrito') + '</a> <a href="' + ROUTES.checkout + '" class="button checkout wc-forward">' + cartLabel('checkout', 'Finalizar compra') + '</a></p>';
             html += '</div>';
             container.innerHTML = html;
         }

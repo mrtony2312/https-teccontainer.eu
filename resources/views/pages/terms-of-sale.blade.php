@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Condiciones generales de venta | '.config('app.name'))
+@section('title', __('Condiciones Generales de Venta').' | '.config('app.name'))
 
 
 @section('content')
@@ -192,5 +192,5 @@
 				
 			</main>
 
-		</div>>
+		</div>
 @endsection

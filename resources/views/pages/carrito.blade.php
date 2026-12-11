@@ -1,9 +1,11 @@
 @extends('layouts.app')
 
-@section('title', 'Carrito de compra | '.config('app.name'))
+@section('title', __('Carrito de compra').' | '.config('app.name'))
+@section('robots', 'noindex, follow')
 
 @section('body_class', 'woocommerce-cart page')
 
+@push('styles')
 <style>
     div.quantity {
         --wd-form-height: 42px;
@@ -854,6 +856,7 @@
         }
     }
 </style>
+@endpush
 @section('content')
 
     <main id="main-content" class="wd-content-layout content-layout-wrapper container wd-builder-on" role="main">
@@ -876,9 +879,7 @@
                                             <img width="1920" height="410"
                                                 src="/wp-content/uploads/2026/04/edc-hero-section-bg.jpg"
                                                 class="attachment-full size-full" alt="" decoding="async"
-                                                fetchpriority="high"
-                                                srcset="https://teccontainer.eu/wp-content/uploads/2026/04/edc-hero-section-bg.jpg 1920w, https://teccontainer.eu/wp-content/uploads/2026/04/edc-hero-section-bg-150x32.jpg 150w, https://teccontainer.eu/wp-content/uploads/2026/04/edc-hero-section-bg-1200x256.jpg 1200w"
-                                                sizes="(max-width: 1920px) 100vw, 1920px" />
+                                                fetchpriority="high" />
                                         </div>
                                         <div class="container">
                                             <ul class="wd-checkout-steps">
@@ -888,7 +889,7 @@
                                                     </a>
                                                 </li>
                                                 <li class="step-checkout step-inactive">
-                                                    <a href="../finalizar-compra/index.html">
+                                                    <a href="{{ route('shop.checkout') }}">
                                                         <span>{{ __('Finalizar compra') }}</span>
                                                     </a>
                                                 </li>
@@ -963,7 +964,7 @@
                                                     <td data-title="{{ __('Subtotal') }}"><span
                                                             class="woocommerce-Price-amount amount"><bdi><span
                                                                     class="woocommerce-Price-currencySymbol"
-                                                                    translate="no">&euro;</span><span id="js-cart-subtotal-amount">636.420,44</span></bdi></span>
+                                                                    translate="no">&euro;</span><span id="js-cart-subtotal-amount">0,00</span></bdi></span>
                                                     </td>
                                                 </tr>
 
@@ -1001,7 +1002,7 @@
                                                     <td data-title="{{ __('Total') }}"><strong><span
                                                                 class="woocommerce-Price-amount amount"><bdi><span
                                                                         class="woocommerce-Price-currencySymbol"
-                                                                        translate="no">&euro;</span><span id="js-cart-total-amount">636.420,44</span></bdi></span></strong>
+                                                                        translate="no">&euro;</span><span id="js-cart-total-amount">0,00</span></bdi></span></strong>
                                                     </td>
                                                 </tr>
 

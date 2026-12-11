@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Política de pago | '.config('app.name'))
+@section('title', __('Política de Pago').' | '.config('app.name'))
 
 
 @section('content')
@@ -56,7 +56,7 @@
 										<p>{{ __('El sitio web utiliza una conexión cifrada SSL/TLS. El pago se realiza por transferencia bancaria, fuera de las plataformas de tarjeta.') }}</p>
 										<p>{{ __('El pago se realiza por transferencia bancaria. Tec Container Srl no solicita ni almacena datos de tarjetas bancarias.') }}</p>
 										<h2>{{ __('5. Confirmación del pago') }}</h2>
-										<p>{{ __('El pedido se considerará confirmado una vez que el pago haya sido autorizado y validado correctamente.') }}</p>
+										<p>{{ __('El pedido se considerará confirmado una vez recibida la transferencia en nuestra cuenta.') }}</p>
 										<p>{{ __('El cliente recibirá un correo electrónico con la confirmación de su pedido.') }}
 										</p>
 										<p>{{ __('Tec Container Srl podrá suspender el procesamiento del pedido hasta la correcta verificación del pago.') }}</p>
@@ -65,14 +65,14 @@
 										<p>{{ __('En estos casos, podrá solicitar documentación adicional o cancelar el pedido si no es posible verificar la legitimidad de la operación.') }}</p>
 										<h2>{{ __('7. Pago rechazado') }}</h2>
 										<p>{{ __('Si no recibimos la transferencia, el pedido no se preparará y el cliente será informado.') }}</p>
-										<p>{{ __('Tec Container Srl no será responsable de los costes o comisiones que pueda aplicar la entidad emisora del medio de pago.') }}</p>
+										<p>{{ __('Las comisiones que el banco del cliente pueda cobrar por emitir la transferencia corren a cargo del cliente.') }}</p>
 										<h2>{{ __('8. Facturación') }}</h2>
 										<p>{{ __('Una vez confirmado el pedido, el cliente recibirá la correspondiente factura conforme a la legislación fiscal italiana.') }}</p>
 										<p>{{ __('La factura podrá emitirse en formato electrónico, salvo que el cliente solicite expresamente otro formato cuando la normativa lo permita.') }}</p>
 										<p>{{ __('Es responsabilidad del cliente facilitar datos de facturación correctos y completos.') }}</p>
 										<h2>{{ __('9. Reembolsos') }}</h2>
 										<p>{{ __('Cuando proceda un reembolso conforme a la Política de Devoluciones y Reembolsos o a la legislación aplicable, este se realizará utilizando, siempre que sea posible, el mismo método de pago empleado en la compra.') }}</p>
-										<p>{{ __('El reembolso se efectuará dentro de los plazos legalmente establecidos y una vez verificadas las condiciones de la devolución.') }}</p>
+										<p>{{ __('El reembolso del precio y de los gastos de envío estándar se efectuará por transferencia bancaria en un plazo máximo de 14 días naturales desde la comunicación del desistimiento, y podrá retenerse hasta recibir el producto o la prueba de su envío.') }}</p>
 										<h2>{{ __('10. Impuestos') }}</h2>
 										<p>{{ __('Los impuestos aplicables se calcularán de acuerdo con la normativa vigente y aparecerán desglosados durante el proceso de compra cuando sea necesario.') }}
 										</p>

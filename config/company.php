@@ -4,36 +4,36 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Company identity — Container Rubiera Service Srl (CRS Srl)
+    | Company identity — Tec Container Srl
     |--------------------------------------------------------------------------
     */
 
-    'name' => env('COMPANY_NAME', 'Container Rubiera Service Srl'),
+    'name' => env('COMPANY_NAME', 'Tec Container Srl'),
 
-    'short_name' => env('COMPANY_SHORT_NAME', 'CRS Srl'),
+    'short_name' => env('COMPANY_SHORT_NAME', 'Tec Container'),
 
     'legal_form' => env('COMPANY_LEGAL_FORM', 'Società a Responsabilità Limitata (Srl)'),
 
-    'display_name' => env('COMPANY_DISPLAY_NAME', 'Container Rubiera Service Srl (CRS Srl)'),
+    'display_name' => env('COMPANY_DISPLAY_NAME', 'Tec Container Srl'),
 
-    'vat' => env('COMPANY_VAT', '02232141206'),
+    'vat' => env('COMPANY_VAT', '02877170106'),
 
     'vat_label' => env('COMPANY_VAT_LABEL', 'Partita IVA'),
 
     'address' => [
-        'street' => env('COMPANY_STREET', 'Via Andrea Costa 16'),
-        'city' => env('COMPANY_CITY', 'Castel Maggiore (BO)'),
-        'postal_code' => env('COMPANY_POSTAL_CODE', '40013'),
-        'region' => env('COMPANY_REGION', 'Emilia-Romagna'),
+        'street' => env('COMPANY_STREET', 'Via Fieschi 1/7'),
+        'city' => env('COMPANY_CITY', 'Genova (GE)'),
+        'postal_code' => env('COMPANY_POSTAL_CODE', '16121'),
+        'region' => env('COMPANY_REGION', 'Liguria'),
         'country' => env('COMPANY_COUNTRY', 'Italia'),
         'country_code' => env('COMPANY_COUNTRY_CODE', 'IT'),
         'full' => env(
             'COMPANY_ADDRESS_FULL',
-            'Via Andrea Costa 16, 40013 Castel Maggiore (BO) — Italia'
+            'Via Fieschi 1/7, 16121 Genova (GE) — Italia'
         ),
     ],
 
-    'email' => env('COMPANY_EMAIL', env('MAIL_FROM_ADDRESS', 'info@containerrubieraservice.it')),
+    'email' => env('COMPANY_EMAIL', 'contatto@teccontainer.eu'),
 
     'phone' => env('COMPANY_PHONE', ''),
 
@@ -43,11 +43,11 @@ return [
 
     'whatsapp' => env('COMPANY_WHATSAPP', ''),
 
-    'website' => env('COMPANY_WEBSITE', 'https://www.containerrubieraservice.it'),
+    'website' => env('COMPANY_WEBSITE', 'https://teccontainer.eu'),
 
     'activity' => env(
         'COMPANY_ACTIVITY',
-        'Vendita e noleggio di containers marittimi, ufficio, magazzino, edili, monoblocchi, moduli igienici, agricoli, box auto e containers personalizzati.'
+        'Vendita di materiali da costruzione, prodotti da giardino, pergole, piscine, generatori, rimorchi e attrezzature professionali.'
     ),
 
 ];

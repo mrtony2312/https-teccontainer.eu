@@ -45,7 +45,7 @@ Route::middleware(SetLocale::class)->where(['locale' => $locales])->group(functi
                 Route::get("{locale}/{{$param}}", [ShopController::class, 'contact'])
                     ->where($param, $alternatives)->name('shop.contact');
                 Route::post("{locale}/{{$param}}", [ContactController::class, 'send'])
-                    ->where($param, $alternatives)->name('shop.contact.send');
+                    ->where($param, $alternatives)->middleware('throttle:5,1')->name('shop.contact.send');
             })(),
             'shop.about' => Route::get("{locale}/{{$param}}", [ShopController::class, 'about'])
                 ->where($param, $alternatives)->name($routeName),
@@ -74,7 +74,7 @@ Route::middleware(SetLocale::class)->where(['locale' => $locales])->group(functi
                 Route::get("{locale}/{{$myAccount}}/{{$param}}", [ShopController::class, 'lostPassword'])
                     ->where([$myAccount => $myAccountAlts, $param => $alternatives])->name('shop.lost-password');
                 Route::post("{locale}/{{$myAccount}}/{{$param}}", [ShopController::class, 'sendLostPassword'])
-                    ->where([$myAccount => $myAccountAlts, $param => $alternatives])->name('shop.lost-password.send');
+                    ->where([$myAccount => $myAccountAlts, $param => $alternatives])->middleware('throttle:5,1')->name('shop.lost-password.send');
             })(),
             'password.reset' => (function () use ($param, $alternatives): void {
                 $myAccount = LocalizedSegments::paramName('shop.my-account');
@@ -83,7 +83,7 @@ Route::middleware(SetLocale::class)->where(['locale' => $locales])->group(functi
                 Route::get("{locale}/{{$myAccount}}/{{$param}}/{token}", [AuthController::class, 'showResetForm'])
                     ->where([$myAccount => $myAccountAlts, $param => $alternatives])->name('password.reset');
                 Route::post("{locale}/{{$myAccount}}/{{$param}}", [AuthController::class, 'resetPassword'])
-                    ->where([$myAccount => $myAccountAlts, $param => $alternatives])->name('password.reset.update');
+                    ->where([$myAccount => $myAccountAlts, $param => $alternatives])->middleware('throttle:5,1')->name('password.reset.update');
             })(),
             'shop.carrito' => Route::get("{locale}/{{$param}}", [ShopController::class, 'carrito'])
                 ->where($param, $alternatives)->name($routeName),
@@ -91,7 +91,7 @@ Route::middleware(SetLocale::class)->where(['locale' => $locales])->group(functi
                 Route::get("{locale}/{{$param}}", [ShopController::class, 'checkout'])
                     ->where($param, $alternatives)->name('shop.checkout');
                 Route::post("{locale}/{{$param}}", [OrderController::class, 'store'])
-                    ->where($param, $alternatives)->name('shop.checkout.store');
+                    ->where($param, $alternatives)->middleware('throttle:5,1')->name('shop.checkout.store');
             })(),
             'shop.order-confirmation' => (function () use ($param, $alternatives): void {
                 $checkout = LocalizedSegments::paramName('shop.checkout');
@@ -106,8 +106,8 @@ Route::middleware(SetLocale::class)->where(['locale' => $locales])->group(functi
 
     // Not content pages (no shareable/SEO value), so their path word stays
     // literal in every language — only the "{locale}" prefix is translated.
-    Route::post('{locale}/login', [AuthController::class, 'login'])->name('login');
-    Route::post('{locale}/register', [AuthController::class, 'register'])->name('register');
+    Route::post('{locale}/login', [AuthController::class, 'login'])->middleware('throttle:10,1')->name('login');
+    Route::post('{locale}/register', [AuthController::class, 'register'])->middleware('throttle:5,1')->name('register');
     Route::post('{locale}/logout', [AuthController::class, 'logout'])->name('logout');
 });
 

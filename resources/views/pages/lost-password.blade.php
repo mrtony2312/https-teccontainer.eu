@@ -1,7 +1,9 @@
 @extends('layouts.app')
 
-@section('title', 'Contraseña perdida | '.config('app.name'))
+@section('title', __('Contraseña perdida').' | '.config('app.name'))
+@section('robots', 'noindex, follow')
 
+@push('styles')
 <style>
     .lost_reset_password .button {
   width:100%;
@@ -37,6 +39,7 @@
 /*# sourceURL=/wp-content/themes/woodmart/css/parts/woo-page-lost-password.css */
 
 </style>
+@endpush
 @section('content')
 
 		<div class="wd-page-content main-page-wrapper">

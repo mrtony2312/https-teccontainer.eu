@@ -153,7 +153,7 @@ class Product extends Model
     protected function gallery(): Attribute
     {
         return Attribute::get(fn (): Collection => collect($this->images ?? [])
-            ->filter(fn ($image) => filled($image['path'] ?? null))
+            ->filter(fn ($image) => filled($image['path'] ?? null) && is_file(public_path(ltrim($image['path'], '/'))))
             ->map(fn ($image) => (object) ['path' => $image['path']])
             ->values());
     }

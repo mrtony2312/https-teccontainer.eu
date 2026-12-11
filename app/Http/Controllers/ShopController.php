@@ -156,7 +156,7 @@ class ShopController extends Controller
 
     public function search(string $locale, string $searchSegment, Request $request): View
     {
-        $term = trim((string) $request->query('q', ''));
+        $term = is_string($request->query('q')) ? trim($request->query('q')) : '';
 
         $query = Product::query()
             ->with('category')
@@ -365,7 +365,7 @@ class ShopController extends Controller
             'allPricesUrl' => $priceFilters['allUrl'],
             'allPricesActive' => $priceFilters['allActive'],
             'preservedFilterQuery' => $this->preservedFilterQuery($request),
-            'pageTitle' => $category?->translatedValue('name') ?? 'Tienda',
+            'pageTitle' => $category?->translatedValue('name') ?? __('Tienda'),
         ]);
     }
 

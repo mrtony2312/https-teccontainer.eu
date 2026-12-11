@@ -35,6 +35,7 @@ class StoreOrderRequest extends FormRequest
             'billing_state' => ['nullable', 'string', 'max:120'],
             'customer_note' => ['nullable', 'string', 'max:2000'],
             'payment_method' => ['nullable', 'string', 'in:bacs'],
+            'terms' => ['accepted'],
 
             'items' => ['required', 'array', 'min:1'],
             'items.*.id' => ['required', 'integer', 'exists:products,id'],
@@ -48,6 +49,7 @@ class StoreOrderRequest extends FormRequest
     public function messages(): array
     {
         return [
+            'terms.accepted' => __('Debe aceptar las Condiciones Generales de Venta para realizar el pedido.'),
             'billing_country.in' => 'Actualmente solo realizamos envíos a Italia, Alemania y España. Para otros destinos, contacte con nuestro servicio de atención al cliente para solicitar un presupuesto personalizado.',
         ];
     }

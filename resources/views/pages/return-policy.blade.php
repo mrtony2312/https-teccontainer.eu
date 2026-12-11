@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Política de devoluciones y reembolsos | '.config('app.name'))
+@section('title', __('Política de Devoluciones y Reembolsos').' | '.config('app.name'))
 
 
 @section('content')

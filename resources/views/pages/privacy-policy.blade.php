@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Política de privacidad | '.config('app.name'))
+@section('title', __('Política de Privacidad').' | '.config('app.name'))
 
 
 @section('content')
@@ -192,8 +192,10 @@
 										<h2>{{ __('9. Seguridad de la información') }}</h2>
 										<p>{{ __('Tec Container Srl aplica medidas técnicas y organizativas apropiadas para proteger los datos personales frente a pérdida, destrucción, alteración, acceso no autorizado o cualquier otro tratamiento ilícito, teniendo en cuenta el estado de la técnica, la naturaleza de los datos y los riesgos existentes.') }}</p>
 										<p>{{ __('No obstante, ningún sistema de transmisión o almacenamiento de información puede garantizar una seguridad absoluta.') }}</p>
+										<p><strong>{{ __('Pagos por transferencia bancaria:') }}</strong> {{ __('el titular de la cuenta bancaria indicada en el correo electrónico de confirmación del pedido es el único beneficiario legalmente autorizado para recibir las transferencias correspondientes a los pedidos realizados en este sitio web de Tec Container Srl.') }}</p>
+										<p>{{ __('Si recibe otros datos bancarios o una solicitud de cambio de cuenta, no realice el pago y contacte antes con contatto@teccontainer.eu.') }}</p>
 										<h2>{{ __('10. Cookies') }}</h2>
-										<p>{{ __('Este sitio web utiliza cookies técnicas, analíticas y, en su caso, publicitarias.') }}</p>
+										<p>{{ __('Este sitio web utiliza únicamente cookies técnicas propias.') }}</p>
 										<p>{{ __('La información detallada sobre su utilización, configuración y gestión del consentimiento se encuentra disponible en la Política de Cookies.') }}</p>
 										<h2>{{ __('11. Menores de edad') }}</h2>
 										<p>{{ __('Este sitio web no está dirigido a menores de 18 años.') }}</p>

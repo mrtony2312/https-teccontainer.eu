@@ -1,7 +1,9 @@
 @extends('layouts.app')
 
-@section('title', 'Mi cuenta | '.config('app.name'))
+@section('title', __('Mi cuenta').' | '.config('app.name'))
+@section('robots', 'noindex, follow')
 
+@push('styles')
 <style>
     .wd-registration-page {
         margin-inline: auto;
@@ -75,6 +77,7 @@
 
     /*# sourceURL=/wp-content/themes/woodmart/css/parts/woo-page-login-register-predefined.css */
 </style>
+@endpush
 
 @section('content')
 

@@ -1,6 +1,7 @@
 @extends('layouts.app')
 
-@section('title', 'Restablecer contraseña | '.config('app.name'))
+@section('title', __('Restablecer contraseña').' | '.config('app.name'))
+@section('robots', 'noindex, follow')
 @section('body_class', 'woocommerce-account page')
 
 @section('content')

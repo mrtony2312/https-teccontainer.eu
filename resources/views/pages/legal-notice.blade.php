@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Aviso legal | '.config('app.name'))
+@section('title', __('Aviso Legal').' | '.config('app.name'))
 
 
 @section('content')
@@ -107,7 +107,7 @@
 										<p>{{ __('El tratamiento de los datos personales se realiza conforme al Reglamento (UE) 2016/679 (RGPD), al Decreto Legislativo 196/2003 (Codice Privacy) y demás normativa aplicable.') }}</p>
 										<p>{{ __('Toda la información relativa al tratamiento de datos personales se encuentra disponible en la Política de Privacidad del sitio web.') }}</p>
 										<h2>{{ __('8. Cookies') }}</h2>
-										<p>{{ __('Este sitio web utiliza cookies propias y de terceros para mejorar la experiencia del usuario, analizar la navegación y ofrecer determinados servicios.') }}</p>
+										<p>{{ __('Este sitio web utiliza únicamente cookies técnicas propias, necesarias para su funcionamiento.') }}</p>
 										<p>{{ __('Puede consultar toda la información en la Política de Cookies.') }}</p>
 										<h2>{{ __('9. Comercio electrónico') }}</h2>
 										<p>{{ __('Los productos comercializados a través del sitio web están sujetos a la legislación italiana sobre consumidores y usuarios, incluyendo el Decreto Legislativo 206/2005 (Codice del Consumo) y demás normativa aplicable.') }}</p>

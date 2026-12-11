@@ -1,6 +1,9 @@
 @extends('layouts.app')
 
-@section('title', ($pageTitle ?? 'Tienda').' | '.config('app.name'))
+@section('title', ($pageTitle ?? __('Tienda')).' | '.config('app.name'))
+@if ($searchTerm !== null)
+    @section('robots', 'noindex, follow')
+@endif
 @section('body_class', 'home page page-id-120 elementor-page elementor-page-120')
 
 @section('content')
@@ -18,7 +21,7 @@
                             data-id="6d97786" data-element_type="widget" data-e-type="widget"
                             data-widget_type="wd_page_heading.default">
                             <div class="elementor-widget-container">
-                                <h2 class="entry-title title">{{ $pageTitle }}</h2>
+                                <h1 class="entry-title title">{{ $pageTitle }}</h1>
                             </div>
                         </div>
                         <div class="elementor-element elementor-element-17b463b wd-nowrap-md wd-el-breadcrumbs text-left elementor-widget elementor-widget-wd_wc_breadcrumb"
@@ -99,7 +102,7 @@
                                         data-widget_type="wd_shop_archive_result_count.default">
                                         <div class="elementor-widget-container">
                                             <p class="woocommerce-result-count" role="status" aria-relevant="all">
-                                                Mostrando {{ $products->firstItem() ?? 0 }}&ndash;{{ $products->lastItem() ?? 0 }} de {{ $products->total() }} resultados</p>
+                                                {{ __('Mostrando :first–:last de :total resultados', ['first' => $products->firstItem() ?? 0, 'last' => $products->lastItem() ?? 0, 'total' => $products->total()]) }}</p>
                                         </div>
                                     </div>
                                     <div class="elementor-element elementor-element-17b6737 elementor-hidden-desktop elementor-widget elementor-widget-wd_builder_off_canvas_column_btn"

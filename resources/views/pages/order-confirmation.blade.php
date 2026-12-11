@@ -1,6 +1,7 @@
 @extends('layouts.app')
 
-@section('title', "Pedido recibido #{$order->order_number} | ".config('app.name'))
+@section('title', __('Pedido recibido')." #{$order->order_number} | ".config('app.name'))
+@section('robots', 'noindex, follow')
 @section('body_class', 'woocommerce-order-received page')
 
 @section('content')

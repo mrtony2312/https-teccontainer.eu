@@ -308,7 +308,7 @@
     <div class="wd-header-cart wd-tools-element wd-design-5 cart-widget-opener" title="{{ __('Mi carrito') }}">
         <a href="{{ route('shop.carrito') }}">
             <span class="wd-tools-icon">
-                <span class="wd-cart-number wd-tools-count">380 <span>{{ __('artículos') }}</span></span>
+                <span class="wd-cart-number wd-tools-count">0 <span>{{ __('artículos') }}</span></span>
             </span>
             <span class="wd-toolbar-label">
                 {{ __('Carrito') }} </span>
@@ -358,9 +358,6 @@
     src={{ asset('/wp-content/plugins/fluentform/assets/js/fluent-forms-elementor-widgetd7df.js') }}></script>
 <script id="wp-hooks-js" src="wp-includes/js/dist/hooks.min4ce2.js"></script>
 <script id="wp-i18n-js" src="wp-includes/js/dist/i18n.min99af.js"></script>
-
-<script id="sourcebuster-js-js"
-    src={{ asset('/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min345d.js') }}></script>
 
 
 <script id="disco-plugin-script-js" src={{ asset('/wp-content/plugins/disco/assets/build/plugin-publicf896.js') }}

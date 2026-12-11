@@ -165,7 +165,7 @@
                     ],
                 ])->values()->all()]),
             ]] : []),
-        ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) !!}
+        ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_AMP) !!}
     </script>
     <script src="{{ asset('omniva/swiper-bundle.min.js') }}"></script>
     <script>

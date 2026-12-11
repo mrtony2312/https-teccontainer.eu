@@ -1,15 +1,13 @@
 <!DOCTYPE html>
 <html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
 
-<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
-
 <head>
-    
     <meta charset="UTF-8">
     <base href="{{ url('/') }}/">
 <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <title>@yield('title', config('app.name'))</title>
+    <meta name="robots" content="@yield('robots', 'index, follow')">
     <script type="application/ld+json">
         {!! json_encode([
             '@@context' => 'https://schema.org',
@@ -310,6 +308,10 @@
             price: @json(__('Precio')),
             quantity: @json(__('Cantidad')),
             subtotal: @json(__('Subtotal')),
+            remove: @json(__('Eliminar')),
+            viewCart: @json(__('Ver carrito')),
+            checkout: @json(__('Finalizar compra')),
+            empty: @json(__('Tu carrito está vacío.')),
         };
         window.mmRoutes = {
             cart: @json(route('shop.carrito')),

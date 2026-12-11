@@ -1,6 +1,7 @@
 @extends('layouts.app')
 
 @section('title', __('Finalizar compra').' | '.config('app.name'))
+@section('robots', 'noindex, follow')
 @section('body_class', 'woocommerce-checkout page')
 
 @push('styles')
@@ -164,6 +165,15 @@
                                         {{ __('Tus datos personales se usarán para procesar tu pedido, tal como se describe en nuestra') }}
                                         <a href="{{ route('shop.privacy-policy') }}" class="link-underline">{{ __('Política de Privacidad') }}</a>.
                                     </p>
+                                    <div class="checkbox-wrap d-flex gap-8 align-items-start text-caption cl-text-main">
+                                        <input type="checkbox" class="tf-check" id="terms" name="terms" value="1" required>
+                                        <label for="terms">
+                                            {{ __('He leído y acepto las') }}
+                                            <a href="{{ route('shop.terms-of-sale') }}" class="link-underline" target="_blank">{{ __('Condiciones Generales de Venta') }}</a>
+                                            {{ __('y la información sobre el derecho de desistimiento de la') }}
+                                            <a href="{{ route('shop.return-policy') }}" class="link-underline" target="_blank">{{ __('Política de Devoluciones y Reembolsos') }}</a>.
+                                        </label>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -188,7 +198,7 @@
                                         <span class="total-price-order">€<span id="js-checkout-total-amount">0,00</span></span>
                                     </div>
                                     <div class="btn-order">
-                                        <button type="submit" id="place_order" class="tf-btn animate-btn size3 rounded-6 w-100">{{ __('Realizar el pedido') }}</button>
+                                        <button type="submit" id="place_order" class="tf-btn animate-btn size3 rounded-6 w-100">{{ __('Pedido con obligación de pago') }}</button>
                                     </div>
                                 </div>
                             </div>
@@ -328,6 +338,7 @@ document.addEventListener('DOMContentLoaded', function () {
             customer_note: noteField ? noteField.value : '',
             payment_method: paymentField ? paymentField.value : 'bacs',
             destination_country: destinationCountry(),
+            terms: form.elements['terms'].checked,
             items: window.Shop.readCart().map(function (item) {
                 return { id: item.id, quantity: item.qty };
             }),

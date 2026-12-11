@@ -22,6 +22,8 @@ class OrderController extends Controller
 
         $products = Product::query()
             ->with('category')
+            ->listedInLocale($locale)
+            ->whereHas('category', fn ($query) => $query->where('is_visible', true))
             ->whereIn('id', collect($data['items'])->pluck('id'))
             ->get()
             ->keyBy('id');
@@ -29,7 +31,7 @@ class OrderController extends Controller
         $lines = collect($data['items'])->map(function (array $item) use ($products) {
             $product = $products->get($item['id']);
 
-            abort_if(! $product, 422, "Producto #{$item['id']} ya no está disponible.");
+            abort_if(! $product || $product->price <= 0, 422, "Producto #{$item['id']} ya no está disponible.");
 
             $quantity = (int) $item['quantity'];
 
@@ -82,11 +84,17 @@ class OrderController extends Controller
 
         $order->load('items');
 
-        try {
-            Mail::to($order->billing_email)->send(new OrderConfirmationMail($order));
-            Mail::to(config('mail.admin_address'))->send(new OrderAdminNotificationMail($order));
-        } catch (\Throwable $e) {
-            Log::error('No se pudieron enviar los correos del pedido '.$order->order_number.': '.$e->getMessage());
+        $emails = [
+            'admin' => fn () => Mail::to(config('mail.admin_address'))->send(new OrderAdminNotificationMail($order)),
+            'cliente' => fn () => Mail::to($order->billing_email)->send(new OrderConfirmationMail($order)),
+        ];
+
+        foreach ($emails as $recipient => $send) {
+            try {
+                $send();
+            } catch (\Throwable $e) {
+                Log::error("No se pudo enviar el correo ({$recipient}) del pedido {$order->order_number}: {$e->getMessage()}");
+            }
         }
 
         return response()->json([

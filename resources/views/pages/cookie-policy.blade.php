@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Política de cookies | '.config('app.name'))
+@section('title', __('Política de Cookies').' | '.config('app.name'))
 
 
 @section('content')
@@ -60,7 +60,7 @@
 										<p><strong>{{ __('Sitio web:') }}</strong> <a
 												href="../">{{ __('https://teccontainer.eu') }}</a></p>
 										<h2>{{ __('3. Tipos de cookies utilizadas') }}</h2>
-										<p>{{ __('Este sitio web puede utilizar las siguientes categorías de cookies:') }}</p>
+										<p>{{ __('Este sitio web utiliza únicamente cookies técnicas propias.') }}</p>
 										<h3>{{ __('Cookies técnicas') }}</h3>
 										<p>{{ __('Son necesarias para el funcionamiento del sitio web y permiten funciones esenciales como:') }}</p>
 										<ul>
@@ -71,9 +71,6 @@
 												<p>{{ __('Acceso al área de cliente.') }}</p>
 											</li>
 											<li>
-												<p>{{ __('Gestión del carrito de compra.') }}</p>
-											</li>
-											<li>
 												<p>{{ __('Proceso de compra.') }}</p>
 											</li>
 											<li>
@@ -81,85 +78,13 @@
 											</li>
 										</ul>
 										<p>{{ __('Estas cookies no requieren el consentimiento del usuario.') }}</p>
-										<h3>{{ __('Cookies de preferencias') }}</h3>
-										<p>{{ __('Permiten recordar determinadas configuraciones elegidas por el usuario, como:') }}
-										</p>
-										<ul>
-											<li>
-												<p>{{ __('Idioma.') }}</p>
-											</li>
-											<li>
-												<p>{{ __('Moneda.') }}</p>
-											</li>
-											<li>
-												<p>{{ __('Preferencias de navegación.') }}</p>
-											</li>
-										</ul>
-										<h3>{{ __('Cookies analíticas') }}</h3>
-										<p>{{ __('Permiten conocer cómo interactúan los visitantes con el sitio web mediante la recopilación de información estadística anónima.') }}</p>
-										<p>{{ __('Estas cookies ayudan a mejorar continuamente el funcionamiento del sitio.') }}</p>
-										<p>{{ __('Ejemplos:') }}</p>
-										<ul>
-											<li>
-												<p>{{ __('Número de visitas.') }}</p>
-											</li>
-											<li>
-												<p>{{ __('Páginas más consultadas.') }}</p>
-											</li>
-											<li>
-												<p>{{ __('Tiempo de navegación.') }}</p>
-											</li>
-											<li>
-												<p>{{ __('Dispositivo utilizado.') }}</p>
-											</li>
-										</ul>
-										<p>{{ __('Estas cookies solo se instalarán si el usuario presta su consentimiento.') }}</p>
-										<h3>{{ __('Cookies de publicidad') }}</h3>
-										<p>{{ __('Permiten mostrar anuncios relacionados con los intereses del usuario.') }}</p>
-										<p>{{ __('Pueden utilizarse para limitar el número de veces que se muestra un anuncio y medir la eficacia de las campañas publicitarias.') }}</p>
-										<p>{{ __('Solo se instalarán previo consentimiento del usuario.') }}</p>
-										<h3>{{ __('Cookies de terceros') }}</h3>
-										<p>{{ __('Este sitio web puede utilizar servicios proporcionados por terceros que instalan sus propias cookies para ofrecer funcionalidades o realizar análisis estadísticos.') }}</p>
-										<p>{{ __('Entre estos servicios pueden encontrarse:') }}</p>
-										<ul>
-											<li>
-												<p>{{ __('Google Analytics.') }}</p>
-											</li>
-											<li>
-												<p>{{ __('Google Ads.') }}</p>
-											</li>
-											<li>
-												<p>{{ __('Google Tag Manager.') }}</p>
-											</li>
-											<li>
-												<p>{{ __('Meta (Facebook).') }}</p>
-											</li>
-											<li>
-												<p>{{ __('YouTube.') }}</p>
-											</li>
-											<li>
-												<p>{{ __('Empresas de chat en línea.') }}</p>
-											</li>
-										</ul>
-										<p>{{ __('Cada proveedor dispone de su propia política de privacidad y de cookies.') }}</p>
+										<p>{{ __('El contenido del carrito se guarda en el almacenamiento local del navegador (localStorage) y no se comparte con terceros.') }}</p>
+										<p>{{ __('Este sitio web no utiliza cookies analíticas, publicitarias ni de terceros.') }}</p>
 										<h2>{{ __('4. Base jurídica') }}</h2>
 										<p>{{ __('La utilización de cookies técnicas se basa en el interés legítimo y en la necesidad de prestar el servicio solicitado.') }}</p>
-										<p>{{ __('Las cookies analíticas, publicitarias y de personalización únicamente se instalarán cuando el usuario haya otorgado su consentimiento mediante el banner de cookies.') }}</p>
-										<p>{{ __('El usuario podrá retirar dicho consentimiento en cualquier momento.') }}</p>
 										<h2>{{ __('5. Gestión del consentimiento') }}</h2>
-										<p>{{ __('Al acceder por primera vez al sitio web, el usuario visualizará un panel de configuración de cookies que le permitirá:') }}</p>
-										<ul>
-											<li>
-												<p>{{ __('Aceptar todas las cookies.') }}</p>
-											</li>
-											<li>
-												<p>{{ __('Rechazar todas las cookies no esenciales.') }}</p>
-											</li>
-											<li>
-												<p>{{ __('Configurar sus preferencias por categorías.') }}</p>
-											</li>
-										</ul>
-										<p>{{ __('La elección realizada podrá modificarse en cualquier momento mediante el enlace «Configuración de Cookies» disponible en el sitio web.') }}</p>
+										<p>{{ __('Como solo se utilizan cookies técnicas, no se muestra ningún banner de consentimiento.') }}</p>
+										<p>{{ __('Si en el futuro se incorporan cookies analíticas, publicitarias o de terceros, esta política se actualizará y se solicitará previamente el consentimiento del usuario.') }}</p>
 										<h2>{{ __('6. Cómo desactivar las cookies desde el navegador') }}</h2>
 										<p>{{ __('El usuario puede eliminar o bloquear las cookies desde la configuración de su navegador.') }}</p>
 										<p>{{ __('Los principales navegadores ofrecen esta posibilidad en sus opciones de privacidad y seguridad.') }}</p>
@@ -168,10 +93,9 @@
 										<h2>{{ __('7. Conservación de las cookies') }}</h2>
 										<p>{{ __('Las cookies permanecerán almacenadas únicamente durante el tiempo necesario para cumplir su finalidad.') }}</p>
 										<p>{{ __('Las cookies de sesión se eliminan automáticamente al cerrar el navegador.') }}</p>
-										<p>{{ __('Las cookies persistentes permanecerán activas durante el período definido por cada proveedor o hasta que el usuario las elimine manualmente.') }}</p>
+										<p>{{ __('Las cookies persistentes, como la de inicio de sesión recordado, permanecen activas durante el período configurado o hasta que el usuario las elimine manualmente.') }}</p>
 										<h2>{{ __('8. Transferencias internacionales') }}</h2>
-										<p>{{ __('Algunos proveedores de servicios pueden tratar datos fuera del Espacio Económico Europeo.') }}</p>
-										<p>{{ __('Cuando esto ocurra, dichas transferencias se realizarán únicamente con las garantías exigidas por el Reglamento (UE) 2016/679.') }}</p>
+										<p>{{ __('Las cookies técnicas de este sitio web son propias y no implican transferencias internacionales de datos.') }}</p>
 										<h2>{{ __('9. Derechos de los usuarios') }}</h2>
 										<p>{{ __('El usuario podrá ejercer los derechos reconocidos por la normativa de protección de datos:') }}</p>
 										<ul>

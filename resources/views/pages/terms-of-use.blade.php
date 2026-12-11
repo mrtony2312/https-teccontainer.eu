@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Condiciones generales de uso (CGU) | '.config('app.name'))
+@section('title', __('Condiciones Generales de Uso (CGU)').' | '.config('app.name'))
 
 
 @section('content')
@@ -125,7 +125,7 @@
 										<h2>{{ __('10. Protección de datos') }}</h2>
 										<p>{{ __('El tratamiento de los datos personales se realiza conforme al Reglamento (UE) 2016/679 (RGPD), al Decreto Legislativo 196/2003 (Codice Privacy) y la Política de Privacidad publicada en el Sitio Web.') }}</p>
 										<h2>{{ __('11. Cookies') }}</h2>
-										<p>{{ __('El Sitio Web utiliza cookies propias y de terceros conforme a la Política de Cookies, donde el usuario puede obtener información detallada y gestionar sus preferencias.') }}</p>
+										<p>{{ __('El Sitio Web utiliza únicamente cookies técnicas propias, descritas en la Política de Cookies.') }}</p>
 										<h2>{{ __('12. Modificaciones') }}</h2>
 										<p>{{ __('Tec Container Srl podrá modificar en cualquier momento las presentes Condiciones Generales de Uso para adaptarlas a cambios legislativos, técnicos o comerciales.') }}</p>
 										<p>{{ __('Las nuevas condiciones serán publicadas en el Sitio Web y entrarán en vigor desde su publicación.') }}</p>

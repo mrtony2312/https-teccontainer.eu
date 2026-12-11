@@ -3,11 +3,6 @@
 @section('title', config('app.name').' | '.__('Materiales de Construcción, Jardín, Pérgolas, Piscinas y Equipamiento'))
 @section('body_class', 'home page page-id-120 elementor-page elementor-page-120')
 
-
-<style>
-
-</style>
-
 @section('content')
     <main id="main-content" class="wd-content-layout content-layout-wrapper container" role="main">
 
@@ -138,9 +133,6 @@
                                     <link rel="stylesheet" id="wd-swiper-css"
                                         href={{ asset('/wp-content/themes/woodmart/css/parts/lib-swiper8833.css') }}
                                         type="text/css" media="all" />
-                                        <style>
-                                            
-                                        </style>
                                     <div class="wd-cats products columns-6 wd-products-with-bg wd-cats-element wd-carousel-container"
                                         id="carousel-6ac47ee6db0b1">
                                         <div class="wd-carousel-inner">
