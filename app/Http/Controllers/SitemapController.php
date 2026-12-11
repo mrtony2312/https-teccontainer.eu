@@ -75,7 +75,7 @@ class SitemapController extends Controller
                 ->map(fn (Product $product) => $this->urlsPerLocale(
                     'product',
                     fn (string $locale) => $product->hasLocaleCopy($locale)
-                        ? ($product->getTranslation('slug', $locale, false) ?: $product->getTranslation('slug', 'es', false))
+                        ? $product->urlSlug($locale)
                         : null
                 ))
                 ->filter(fn (array $urls) => $urls !== [])

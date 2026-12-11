@@ -54,6 +54,70 @@ class Product extends Model
     }
 
     /**
+     * The product a URL slug points to. When several products share a slug
+     * the lowest id owns it; the others are reached through "{slug}-{id}".
+     */
+    public static function findBySlug(string $slug): ?self
+    {
+        $ownerId = self::slugOwners()[$slug] ?? null;
+
+        if ($ownerId !== null) {
+            return self::query()->find($ownerId);
+        }
+
+        if (preg_match('/^(.+)-(\d+)$/', $slug, $matches) !== 1) {
+            return null;
+        }
+
+        $product = self::query()->find((int) $matches[2]);
+
+        $isShadowed = $product !== null
+            && in_array($matches[1], $product->slugValues(), true)
+            && (self::slugOwners()[$matches[1]] ?? null) !== $product->id;
+
+        return $isShadowed ? $product : null;
+    }
+
+    /**
+     * Slug used in this product's URL, unique across the catalog.
+     */
+    public function urlSlug(?string $locale = null): string
+    {
+        $slug = (string) $this->translatedValue('slug', $locale);
+        $ownerId = self::slugOwners()[$slug] ?? $this->id;
+
+        return $ownerId === $this->id ? $slug : $slug.'-'.$this->id;
+    }
+
+    /**
+     * @return list<string>
+     */
+    private function slugValues(): array
+    {
+        return array_values(array_filter(array_map('strval', $this->getTranslations('slug')), 'filled'));
+    }
+
+    /**
+     * Lowest product id for every slug, in any locale.
+     *
+     * @return array<string, int>
+     */
+    private static function slugOwners(): array
+    {
+        return once(function (): array {
+            $owners = [];
+
+            foreach (self::query()->orderBy('id')->get(['id', 'slug']) as $product) {
+                foreach ($product->slugValues() as $slug) {
+                    $owners[$slug] ??= $product->id;
+                }
+            }
+
+            return $owners;
+        });
+    }
+
+    /**
      * Products whose name and description were actually written in $locale.
      * Missing JSON keys and empty strings are both excluded.
      *

@@ -132,8 +132,7 @@ class LocalizedSegments
             }
 
             if ($product instanceof Product) {
-                $slug = $product->getTranslation('slug', $locale, false) ?: $product->getTranslation('slug', 'es', false);
-                $targetParams['slug'] = $slug;
+                $targetParams['slug'] = $product->urlSlug($locale);
             }
 
             if ($category instanceof Category) {
@@ -157,13 +156,7 @@ class LocalizedSegments
             return null;
         }
 
-        return Product::query()
-            ->where(function ($query) use ($slug): void {
-                foreach (SetLocale::SUPPORTED_LOCALES as $locale) {
-                    $query->orWhere("slug->{$locale}", $slug);
-                }
-            })
-            ->first();
+        return Product::findBySlug($slug);
     }
 
     private static function categoryFromSlug(mixed $slug): ?Category

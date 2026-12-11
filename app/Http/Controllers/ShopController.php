@@ -101,13 +101,7 @@ class ShopController extends Controller
 
     public function shop(string $locale, string $productSegment, string $slug): View
     {
-        $product = Product::query()
-            ->where(function (Builder $query) use ($slug) {
-                foreach (SetLocale::SUPPORTED_LOCALES as $locale) {
-                    $query->orWhere("slug->{$locale}", $slug);
-                }
-            })
-            ->firstOrFail();
+        $product = Product::findBySlug($slug) ?? abort(404);
         $product->load('category');
 
         abort_unless($product->hasLocaleCopy($locale), 404);

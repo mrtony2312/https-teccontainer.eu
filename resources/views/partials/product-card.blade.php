@@ -1,6 +1,6 @@
 @php
     $productName = app(\App\Support\GoogleShoppingFeed::class)->title((string) ($product->translatedValue('name') ?? 'Producto'));
-    $productSlug = route('product', $product->translatedValue('slug'));
+    $productSlug = route('product', $product->urlSlug());
     $productImage = $product->cover_image ? asset($product->cover_image) : asset('wp-content/uploads/2026/07/banner-side-1024x683.png');
     $hoverImage = $product->gallery->skip(1)->first()?->path;
     $productCategory = $product->categories->first();

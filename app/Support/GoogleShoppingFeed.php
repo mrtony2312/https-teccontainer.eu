@@ -28,6 +28,13 @@ class GoogleShoppingFeed
     /** @var list<string> */
     public const SHIPPING_COUNTRIES = ['IT', 'DE', 'ES'];
 
+    /** Merchant Center rejects images under 500 x 500 from 31 January 2027. */
+    public const MIN_IMAGE_SIDE = 500;
+
+    public const PRODUCT_IMAGE_DIR = 'assets/images/products';
+
+    public const PADDED_IMAGE_DIR = 'assets/images/feed';
+
     /**
      * Categories (Spanish slug) whose transport is quoted per order, so the
      * flat rate never applies. They stay on the site but are kept out of the
@@ -57,6 +64,45 @@ class GoogleShoppingFeed
         $slug = $product->category?->getTranslation('slug', 'es', false);
 
         return is_string($slug) && in_array($slug, self::QUOTED_SHIPPING_CATEGORY_SLUGS, true);
+    }
+
+    /**
+     * Second-hand items are described as such in the Spanish source copy
+     * ("de segunda mano", "de ocasión", "estado usado", "plataforma usada, del año…").
+     */
+    public static function isUsed(Product $product): bool
+    {
+        $text = mb_strtolower(strip_tags(
+            $product->getTranslation('name', 'es', false).' '.$product->getTranslation('description', 'es', false)
+        ));
+
+        return preg_match('/\b(?:de segunda mano|de ocasi[oó]n|estado usado|solo usad[oa]|usad[oa] solo)\b|\busad[oa],|\busad[oa] del año/u', $text) === 1;
+    }
+
+    /**
+     * Public path of the 500 x 500 padded copy of a product image, relative
+     * to the product image directory (see catalog:pad-feed-images).
+     */
+    public static function paddedImagePath(string $relative): string
+    {
+        return self::PADDED_IMAGE_DIR.'/'.ltrim($relative, '/').'.jpg';
+    }
+
+    /**
+     * The padded copy when one was generated, otherwise the original image.
+     */
+    public static function feedImagePath(string $path): string
+    {
+        $path = ltrim($path, '/');
+        $prefix = self::PRODUCT_IMAGE_DIR.'/';
+
+        if (! str_starts_with($path, $prefix)) {
+            return $path;
+        }
+
+        $padded = self::paddedImagePath(substr($path, strlen($prefix)));
+
+        return is_file(public_path($padded)) ? $padded : $path;
     }
 
     public static function amountForCountry(string $country, float $merchandise = 0.0): float
@@ -223,7 +269,7 @@ class GoogleShoppingFeed
         $gtin = $this->gtin(strip_tags((string) $description.' '.(string) $short));
         $brand = $this->brand($product, $locale);
         $mpn = $this->mpn($product);
-        $slug = $product->getTranslation('slug', $locale, false) ?: $product->getTranslation('slug', 'es', false);
+        $slug = $product->urlSlug($locale);
         $categoryName = $product->category?->getTranslation('name', $locale, false);
         $hasBrandAndMpn = $brand !== null && $mpn !== null;
 
@@ -237,12 +283,12 @@ class GoogleShoppingFeed
                 LocalizedSegments::paramName('product') => LocalizedSegments::segment('product', $locale),
                 'slug' => $slug,
             ]),
-            'image_link' => asset(ltrim((string) $images->first(), '/')),
+            'image_link' => asset(self::feedImagePath((string) $images->first())),
             'additional_image_links' => $images->slice(1, 10)
-                ->map(fn ($path) => asset(ltrim((string) $path, '/')))
+                ->map(fn ($path) => asset(self::feedImagePath((string) $path)))
                 ->all(),
             'availability' => 'in_stock',
-            'condition' => 'new',
+            'condition' => self::isUsed($product) ? 'used' : 'new',
             'price' => number_format($current, 2, '.', '').' '.$currency,
             'price_amount' => $current,
             'sale_price' => null,

@@ -26,6 +26,7 @@
     $gallery = $product->gallery;
     $cover = $product->cover_image ? asset($product->cover_image) : '';
     $requiresShippingQuote = \App\Support\GoogleShoppingFeed::requiresShippingQuote($product);
+    $isUsed = \App\Support\GoogleShoppingFeed::isUsed($product);
     $formatPrice = fn (float $amount): string => number_format($amount, 2, ',', '.').' €';
     $cartData = [
         'data-product_id' => $product->source_id,
@@ -33,7 +34,7 @@
         'data-product_name' => $landingTitle,
         'data-product_price' => $product->price,
         'data-product_image' => $cover,
-        'data-product_slug' => route('product', $product->translatedValue('slug')),
+        'data-product_slug' => route('product', $product->urlSlug()),
         'data-shipping_quote' => $requiresShippingQuote ? '1' : '0',
     ];
 @endphp
@@ -85,7 +86,7 @@
 @push('scripts')
     @php
         $jsonLdImages = $gallery->map(fn ($image) => asset($image->path))->values();
-        $offerSlug = $product->getTranslation('slug', $landingLocale, false) ?: $product->getTranslation('slug', 'es', false);
+        $offerSlug = $product->urlSlug($landingLocale);
     @endphp
     <script type="application/ld+json">
         {!! json_encode([
@@ -122,7 +123,7 @@
                 'availability' => $product->is_in_stock
                     ? 'https://schema.org/InStock'
                     : 'https://schema.org/OutOfStock',
-                'itemCondition' => 'https://schema.org/NewCondition',
+                'itemCondition' => $isUsed ? 'https://schema.org/UsedCondition' : 'https://schema.org/NewCondition',
                 'hasMerchantReturnPolicy' => $returnPolicies,
                 'seller' => [
                     '@type' => 'Organization',
@@ -292,6 +293,7 @@
                                         <p class="product-infor-badge text-caption cl-text-main fw-medium">{{ $landingBrand }}</p>
                                     @endif
                                     <h1 class="product-infor-name h3">{{ $landingTitle }}</h1>
+                                    <p class="text-caption cl-text-main fw-medium mb-0">{{ __('Estado:') }} {{ $isUsed ? __('Usado') : __('Nuevo') }}</p>
                                     <div class="product-infor-price">
                                         @if ($product->price > 0)
                                             <span class="price-on-sale h4 text-primary">{{ $formatPrice((float) $product->price) }}</span>
@@ -317,7 +319,7 @@
                                 <div class="tf-product-variant">
                                     @if ($product->price > 0)
                                         <div class="tf-product-total-quantity">
-                                            <form action="{{ route('product', $product->translatedValue('slug')) }}" method="post">
+                                            <form action="{{ route('product', $product->urlSlug()) }}" method="post">
                                                 <div class="group-action">
                                                     <div class="wg-quantity quantity">
                                                         <button class="btn-quantity btn-decrease minus" type="button" aria-label="{{ __('Disminuir cantidad') }}">
@@ -485,12 +487,12 @@
                                 <div class="swiper-slide">
                                     <div class="card-product">
                                         <div class="card-product_wrapper">
-                                            <a href="{{ route('product', $related->translatedValue('slug')) }}" class="product-img">
+                                            <a href="{{ route('product', $related->urlSlug()) }}" class="product-img">
                                                 <img class="img-product" loading="lazy" width="331" height="389" src="{{ $relatedImage }}" alt="{{ $relatedName }}">
                                             </a>
                                         </div>
                                         <div class="card-product_info">
-                                            <a href="{{ route('product', $related->translatedValue('slug')) }}" class="name-product">{{ $relatedName }}</a>
+                                            <a href="{{ route('product', $related->urlSlug()) }}" class="name-product">{{ $relatedName }}</a>
                                             @if ($related->price > 0)
                                                 <div class="price-wrap">
                                                     <span class="price-new">{{ $formatPrice((float) $related->price) }}</span>
