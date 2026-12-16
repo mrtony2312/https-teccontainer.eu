@@ -35,14 +35,14 @@ return [
 
     'email' => env('COMPANY_EMAIL', 'contatto@teccontainer.eu'),
 
-    'phone' => env('COMPANY_PHONE') ?: '+49 15255641834',
+    'phone' => env('COMPANY_PHONE') ?: '+39 377 373 5711',
 
-    'phone_href' => env('COMPANY_PHONE_HREF') ?: '+4915255641834',
+    'phone_href' => env('COMPANY_PHONE_HREF') ?: '+393773735711',
 
-    'phone_e164' => env('COMPANY_PHONE_E164') ?: '+4915255641834',
+    'phone_e164' => env('COMPANY_PHONE_E164') ?: '+393773735711',
 
     /** Digits only, no +, for https://wa.me/… */
-    'whatsapp' => env('COMPANY_WHATSAPP') ?: '4915255641834',
+    'whatsapp' => env('COMPANY_WHATSAPP') ?: '393773735711',
 
     'website' => env('COMPANY_WEBSITE', 'https://teccontainer.eu'),
 
