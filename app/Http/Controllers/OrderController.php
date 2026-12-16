@@ -104,7 +104,7 @@ class OrderController extends Controller
         return response()->json([
             'success' => true,
             'order_number' => $order->order_number,
-            'redirect' => route('shop.order-confirmation', $order->order_number),
+            'redirect' => route('shop.order-confirmation', ['orderNumber' => $order->order_number]),
         ]);
     }
 
@@ -127,7 +127,7 @@ class OrderController extends Controller
         }
 
         return redirect()
-            ->route('shop.order-confirmation', $order->order_number)
+            ->route('shop.order-confirmation', ['orderNumber' => $order->order_number])
             ->with('receipt_uploaded', true);
     }
 }

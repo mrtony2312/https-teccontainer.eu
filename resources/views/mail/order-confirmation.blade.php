@@ -84,7 +84,7 @@
             @endif
 
             <p style="margin-top:16px;">
-                <a href="{{ route('shop.order-confirmation', $order->order_number) }}#payment-receipt" style="display:inline-block; background:#b5542e; color:#fff; padding:10px 18px; border-radius:4px; text-decoration:none;">{{ __('Enviar justificante de transferencia') }}</a>
+                <a href="{{ route('shop.order-confirmation', ['orderNumber' => $order->order_number]) }}#payment-receipt" style="display:inline-block; background:#b5542e; color:#fff; padding:10px 18px; border-radius:4px; text-decoration:none;">{{ __('Enviar justificante de transferencia') }}</a>
             </p>
 
             <h3 style="font-size:16px; margin-top:24px;">{{ __('Dirección de facturación') }}</h3>
