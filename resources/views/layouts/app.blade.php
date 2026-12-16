@@ -15,6 +15,9 @@
             'name' => 'Tec Container Srl',
             'url' => url('/'),
             'email' => 'contatto@teccontainer.eu',
+            ...((filled(config('company.phone_e164')) || filled(config('company.phone'))) ? [
+                'telephone' => config('company.phone_e164') ?: config('company.phone'),
+            ] : []),
             'address' => [
                 '@type' => 'PostalAddress',
                 'streetAddress' => 'Via Fieschi 1/7',
@@ -286,7 +289,7 @@
 
         <!-- //footer -->
         @include('partials.footer')
-
+        @include('partials.whatsapp-bubble')
 
     </div>
 

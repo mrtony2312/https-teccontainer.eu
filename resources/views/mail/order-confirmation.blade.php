@@ -60,6 +60,33 @@
                 <p style="margin-top:16px; padding:12px; background:#fff8e6; border-radius:6px;">{{ __('Su pedido incluye un producto cuyo transporte se presupuesta aparte. Le enviaremos por correo electrónico el coste y el plazo de entrega. No realice la transferencia hasta haber recibido y aceptado este presupuesto; si no lo acepta, el pedido se anula sin coste.') }}</p>
             @endif
 
+            @php($bank = \App\Models\BankAccount::details())
+            @if (filled($bank['iban']))
+                <div style="margin-top:16px; padding:16px; border:2px solid #b5542e; border-radius:6px; background:#fffaf6;">
+                    <h3 style="font-size:16px; margin:0 0 8px;">{{ __('Datos para la transferencia bancaria') }}</h3>
+                    @if (filled($bank['holder']))
+                        <p style="margin:4px 0;"><strong>{{ __('Titular de la cuenta') }}:</strong> {{ $bank['holder'] }}</p>
+                    @endif
+                    <p style="margin:4px 0;"><strong>{{ __('IBAN') }}:</strong> {{ $bank['iban'] }}</p>
+                    @if (filled($bank['bic']))
+                        <p style="margin:4px 0;"><strong>{{ __('BIC / SWIFT') }}:</strong> {{ $bank['bic'] }}</p>
+                    @endif
+                    @if (filled($bank['name']))
+                        <p style="margin:4px 0;"><strong>{{ __('Banco') }}:</strong> {{ $bank['name'] }}</p>
+                    @endif
+                    <p style="margin:4px 0;"><strong>{{ __('Tipo de transferencia') }}:</strong> {{ __('Transferencia instantánea') }}</p>
+                    @unless ($order->requiresShippingQuote())
+                        <p style="margin:4px 0;"><strong>{{ __('Importe') }}:</strong> {{ number_format((float) $order->total, 2, ',', '.') }} €</p>
+                    @endunless
+                    <p style="margin:4px 0;"><strong>{{ __('Concepto') }}:</strong> {{ $order->order_number }}</p>
+                    <p style="margin:8px 0 0; font-size:13px; color:#555;">{{ __('Utilice una transferencia instantánea cuando su banco lo permita, e indique el número de pedido como concepto.') }}</p>
+                </div>
+            @endif
+
+            <p style="margin-top:16px;">
+                <a href="{{ route('shop.order-confirmation', $order->order_number) }}#payment-receipt" style="display:inline-block; background:#b5542e; color:#fff; padding:10px 18px; border-radius:4px; text-decoration:none;">{{ __('Enviar justificante de transferencia') }}</a>
+            </p>
+
             <h3 style="font-size:16px; margin-top:24px;">{{ __('Dirección de facturación') }}</h3>
             <p style="margin:0; line-height:1.6;">
                 {{ $order->billingName() }}<br>

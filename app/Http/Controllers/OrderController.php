@@ -3,16 +3,20 @@
 namespace App\Http\Controllers;
 
 use App\Http\Requests\StoreOrderRequest;
+use App\Http\Requests\StorePaymentReceiptRequest;
 use App\Mail\OrderAdminNotificationMail;
 use App\Mail\OrderConfirmationMail;
+use App\Mail\PaymentReceiptUploadedMail;
 use App\Models\Order;
 use App\Models\Product;
 use App\Support\GoogleShoppingFeed;
 use Illuminate\Http\JsonResponse;
+use Illuminate\Http\RedirectResponse;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Facades\Mail;
+use Illuminate\Support\Str;
 
 class OrderController extends Controller
 {
@@ -102,5 +106,28 @@ class OrderController extends Controller
             'order_number' => $order->order_number,
             'redirect' => route('shop.order-confirmation', $order->order_number),
         ]);
+    }
+
+    public function uploadReceipt(string $locale, string $checkoutSegment, string $orderConfirmationSegment, string $orderNumber, StorePaymentReceiptRequest $request): RedirectResponse
+    {
+        $order = Order::query()->where('order_number', $orderNumber)->with('items')->firstOrFail();
+        $file = $request->file('receipt');
+        $extension = strtolower($file->extension() ?: $file->getClientOriginalExtension());
+
+        $path = $file->storeAs(
+            $order->paymentReceiptDirectory(),
+            now()->format('Ymd-His').'-'.Str::random(6).'.'.$extension,
+            'local'
+        );
+
+        try {
+            Mail::to(config('mail.admin_address'))->send(new PaymentReceiptUploadedMail($order, $path));
+        } catch (\Throwable $e) {
+            Log::error("No se pudo enviar el justificante del pedido {$order->order_number}: {$e->getMessage()}");
+        }
+
+        return redirect()
+            ->route('shop.order-confirmation', $order->order_number)
+            ->with('receipt_uploaded', true);
     }
 }

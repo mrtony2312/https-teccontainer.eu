@@ -45,6 +45,15 @@ class GoogleShoppingFeed
     public const QUOTED_SHIPPING_CATEGORY_SLUGS = ['casas-m-viles-y-prefabricadas'];
 
     /**
+     * Categories (Spanish slug) whose titles state a floor area ("– 7,68 m²").
+     * Merchant Center reads that area as the sold quantity and requires a
+     * unit price, so the area is declared as the unit pricing measure.
+     *
+     * @var list<string>
+     */
+    public const AREA_PRICED_CATEGORY_SLUGS = ['casetas-de-jard-n'];
+
+    /**
      * Handling and transit days per destination, as published in the
      * shipping policy and declared in the feed and structured data.
      *
@@ -298,7 +307,31 @@ class GoogleShoppingFeed
             'identifier_exists' => ($gtin === null && ! $hasBrandAndMpn) ? 'no' : null,
             'product_type' => filled($categoryName) ? $categoryName : null,
             'google_product_category' => $this->googleProductCategory($product),
+            'unit_pricing_measure' => $this->unitPricingMeasure($product),
         ];
+    }
+
+    /**
+     * Floor area stated in the Spanish title ("– 7,68 m²", "y 9.48 m2"),
+     * formatted for unit_pricing_measure, for area-priced categories only.
+     */
+    public function unitPricingMeasure(Product $product): ?string
+    {
+        $slug = $product->category?->getTranslation('slug', 'es', false);
+
+        if (! is_string($slug) || ! in_array($slug, self::AREA_PRICED_CATEGORY_SLUGS, true)) {
+            return null;
+        }
+
+        $title = (string) $product->getTranslation('name', 'es', false);
+
+        if (! preg_match('/(\d+(?:[.,]\d+)?)\s*m(?:²|2)(?!\p{L})/u', $title, $match)) {
+            return null;
+        }
+
+        $area = (float) str_replace(',', '.', $match[1]);
+
+        return $area > 0 ? rtrim(rtrim(number_format($area, 2, '.', ''), '0'), '.').'sqm' : null;
     }
 
     /**

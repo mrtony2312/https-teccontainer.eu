@@ -46,14 +46,26 @@
                                     contatto@teccontainer.eu
                                 </a>
                             </li>
-                            <li class="infor-contact_item">
-                                <span class="ic-w">
-                                    <i class="icon icon-Phone"></i>
-                                </span>
-                                <a href="{{ route('shop.contact') }}" class="text-caption fw-medium link-underline link-black">
-                                    {{ __('Contacto') }}
-                                </a>
-                            </li>
+                            @if (filled(config('company.phone')))
+                                <li class="infor-contact_item">
+                                    <span class="ic-w">
+                                        <i class="icon icon-Phone"></i>
+                                    </span>
+                                    <a href="tel:{{ config('company.phone_href') }}" class="text-caption fw-medium link-underline link-black">
+                                        {{ config('company.phone') }}
+                                    </a>
+                                </li>
+                            @endif
+                            @if (filled(config('company.whatsapp')))
+                                <li class="infor-contact_item">
+                                    <span class="ic-w">
+                                        <i class="icon icon-Phone"></i>
+                                    </span>
+                                    <a href="https://wa.me/{{ preg_replace('/\D+/', '', (string) config('company.whatsapp')) }}" class="text-caption fw-medium link-underline link-black" target="_blank" rel="noopener noreferrer">
+                                        {{ __('WhatsApp') }}: {{ config('company.phone') }}
+                                    </a>
+                                </li>
+                            @endif
                         </ul>
                         <p class="text-caption fw-medium">
                             {{ __('Tec Container Srl') }} · {{ __('Partita IVA / Codice Fiscale') }}: 02877170106
@@ -63,7 +75,7 @@
                             <i class="icon icon-ArrowUpRight"></i>
                         </a>
                         <p class="text-caption">
-                            {{ __('Atención al cliente: lunes a viernes, 9:00–18:00, por correo electrónico.') }}
+                            {{ __('Atención al cliente: lunes a viernes, 9:00–18:00, por correo electrónico, teléfono y WhatsApp.') }}
                         </p>
                     </div>
                     <div class="footer-col-block foot-col-link-1 ms-auto">

@@ -38,6 +38,10 @@
         @if ($item['google_product_category'])
         <g:google_product_category>{{ $item['google_product_category'] }}</g:google_product_category>
         @endif
+        @if ($item['unit_pricing_measure'])
+        <g:unit_pricing_measure>{{ $item['unit_pricing_measure'] }}</g:unit_pricing_measure>
+        <g:unit_pricing_base_measure>1sqm</g:unit_pricing_base_measure>
+        @endif
         @foreach (\App\Support\GoogleShoppingFeed::SHIPPING_COUNTRIES as $country)
         @php($days = \App\Support\GoogleShoppingFeed::deliveryDays($country))
         <g:shipping>

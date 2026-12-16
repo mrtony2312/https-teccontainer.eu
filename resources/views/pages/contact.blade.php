@@ -105,6 +105,51 @@
                                                 </div>
                                             </div>
                                         </div>
+                                        @if (filled(config('company.phone')))
+                                            <div class="elementor-element e-con-full e-flex e-con e-child" data-element_type="container" data-e-type="container">
+                                                <div class="elementor-element elementor-widget__width-initial elementor-widget elementor-widget-wd_text_block" data-element_type="widget" data-e-type="widget" data-widget_type="wd_text_block.default">
+                                                    <div class="elementor-widget-container">
+                                                        <div class="wd-text-block reset-last-child text-left">
+                                                            <p>{{ __('Teléfono:') }}</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="elementor-element e-con-full e-flex e-con e-child" data-element_type="container" data-e-type="container">
+                                                    <div class="elementor-element elementor-widget elementor-widget-wd_text_block" data-element_type="widget" data-e-type="widget" data-widget_type="wd_text_block.default">
+                                                        <div class="elementor-widget-container">
+                                                            <div class="wd-text-block reset-last-child text-left">
+                                                                <p><a href="tel:{{ config('company.phone_href') }}">{{ config('company.phone') }}</a></p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        @endif
+                                        @if (filled(config('company.whatsapp')))
+                                            <div class="elementor-element e-con-full e-flex e-con e-child" data-element_type="container" data-e-type="container">
+                                                <div class="elementor-element elementor-widget__width-initial elementor-widget elementor-widget-wd_text_block" data-element_type="widget" data-e-type="widget" data-widget_type="wd_text_block.default">
+                                                    <div class="elementor-widget-container">
+                                                        <div class="wd-text-block reset-last-child text-left">
+                                                            <p>{{ __('WhatsApp:') }}</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="elementor-element e-con-full e-flex e-con e-child" data-element_type="container" data-e-type="container">
+                                                    <div class="elementor-element elementor-widget elementor-widget-wd_text_block" data-element_type="widget" data-e-type="widget" data-widget_type="wd_text_block.default">
+                                                        <div class="elementor-widget-container">
+                                                            <div class="wd-text-block reset-last-child text-left">
+                                                                <p>
+                                                                    <a href="https://wa.me/{{ preg_replace('/\D+/', '', (string) config('company.whatsapp')) }}" target="_blank" rel="noopener noreferrer">
+                                                                        {{ config('company.phone') ?: '+'.preg_replace('/\D+/', '', (string) config('company.whatsapp')) }}
+                                                                    </a>
+                                                                    — {{ __('Contactar por WhatsApp') }}
+                                                                </p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        @endif
                                         <div class="elementor-element elementor-element-1f385a8 e-con-full e-flex e-con e-child"
                                             data-id="1f385a8" data-element_type="container" data-e-type="container">
                                             <div class="elementor-element elementor-element-35eabb6 elementor-widget__width-initial elementor-widget elementor-widget-wd_text_block"

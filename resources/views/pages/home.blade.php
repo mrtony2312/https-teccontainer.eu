@@ -101,7 +101,7 @@
                                             </span>
                                             <div class="mm-trust-badge-text">
                                                 <strong>{{ __('Atención al cliente') }}</strong>
-                                                <span>{{ __('Lunes a viernes, 9:00–18:00, por correo electrónico') }}</span>
+                                                <span>{{ __('Lunes a viernes, 9:00–18:00, por correo electrónico, teléfono y WhatsApp') }}</span>
                                             </div>
                                         </div>
                                     </div>

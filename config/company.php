@@ -35,15 +35,27 @@ return [
 
     'email' => env('COMPANY_EMAIL', 'contatto@teccontainer.eu'),
 
-    'phone' => env('COMPANY_PHONE', ''),
+    'phone' => env('COMPANY_PHONE') ?: '+49 15255641834',
 
-    'phone_href' => env('COMPANY_PHONE_HREF', env('COMPANY_PHONE', '')),
+    'phone_href' => env('COMPANY_PHONE_HREF') ?: '+4915255641834',
 
-    'phone_e164' => env('COMPANY_PHONE_E164', env('COMPANY_PHONE_HREF', env('COMPANY_PHONE', ''))),
+    'phone_e164' => env('COMPANY_PHONE_E164') ?: '+4915255641834',
 
-    'whatsapp' => env('COMPANY_WHATSAPP', ''),
+    /** Digits only, no +, for https://wa.me/… */
+    'whatsapp' => env('COMPANY_WHATSAPP') ?: '4915255641834',
 
     'website' => env('COMPANY_WEBSITE', 'https://teccontainer.eu'),
+
+    /*
+    | Account shown to customers for bank transfer payments. Prefer the
+    | database row managed in the admin area; these values are the fallback.
+    */
+    'bank' => [
+        'holder' => env('BANK_ACCOUNT_HOLDER') ?: 'Youssef Maajour',
+        'iban' => env('BANK_IBAN') ?: 'IT80B3608105138200720400756',
+        'bic' => env('BANK_BIC') ?: 'PPAYITR1XXX',
+        'name' => env('BANK_NAME') ?: '',
+    ],
 
     'activity' => env(
         'COMPANY_ACTIVITY',

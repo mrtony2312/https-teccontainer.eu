@@ -6,6 +6,7 @@ use App\Support\GoogleShoppingFeed;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
+use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Str;
 
 class Order extends Model
@@ -82,5 +83,19 @@ class Order extends Model
     public function billingName(): string
     {
         return trim("{$this->billing_first_name} {$this->billing_last_name}");
+    }
+
+    /**
+     * Private directory (local disk, never web-accessible) holding the
+     * bank transfer receipts uploaded by the customer for this order.
+     */
+    public function paymentReceiptDirectory(): string
+    {
+        return 'payment-receipts/'.$this->order_number;
+    }
+
+    public function hasPaymentReceipt(): bool
+    {
+        return Storage::disk('local')->files($this->paymentReceiptDirectory()) !== [];
     }
 }

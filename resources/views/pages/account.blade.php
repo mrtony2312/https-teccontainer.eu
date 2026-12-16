@@ -32,6 +32,12 @@
                     <div class="woocommerce-MyAccount-content" style="max-width:900px;">
                         <p>{{ __('Hola') }} <strong>{{ auth()->user()->name }}</strong> — <a href="#" onclick="event.preventDefault(); document.getElementById('mm-logout-form').submit();">{{ __('Cerrar sesión') }}</a></p>
 
+                        @if (auth()->user()->is_admin)
+                            <p style="margin-top:16px;">
+                                <a href="{{ route('admin.bank-account.edit') }}" class="button">{{ __('Gestionar cuenta bancaria') }}</a>
+                            </p>
+                        @endif
+
                         <h2 class="wd-login-title" style="margin-top:30px;">{{ __('Mis pedidos') }}</h2>
 
                         @if ($orders->isEmpty())

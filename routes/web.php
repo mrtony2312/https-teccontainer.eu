@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\Admin\BankAccountController;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\ContactController;
 use App\Http\Controllers\FeedController;
@@ -99,6 +100,8 @@ Route::middleware(SetLocale::class)->where(['locale' => $locales])->group(functi
 
                 Route::get("{locale}/{{$checkout}}/{{$param}}/{orderNumber}", [ShopController::class, 'orderConfirmation'])
                     ->where([$checkout => $checkoutAlts, $param => $alternatives])->name('shop.order-confirmation');
+                Route::post("{locale}/{{$checkout}}/{{$param}}/{orderNumber}", [OrderController::class, 'uploadReceipt'])
+                    ->where([$checkout => $checkoutAlts, $param => $alternatives])->middleware('throttle:5,1')->name('shop.order-confirmation.receipt');
             })(),
             default => null,
         };
@@ -109,6 +112,12 @@ Route::middleware(SetLocale::class)->where(['locale' => $locales])->group(functi
     Route::post('{locale}/login', [AuthController::class, 'login'])->middleware('throttle:10,1')->name('login');
     Route::post('{locale}/register', [AuthController::class, 'register'])->middleware('throttle:5,1')->name('register');
     Route::post('{locale}/logout', [AuthController::class, 'logout'])->name('logout');
+
+    Route::middleware(['auth', 'admin'])->prefix('{locale}/admin')->group(function (): void {
+        Route::get('cuenta-bancaria', [BankAccountController::class, 'edit'])->name('admin.bank-account.edit');
+        Route::put('cuenta-bancaria', [BankAccountController::class, 'update'])->middleware('throttle:10,1')->name('admin.bank-account.update');
+        Route::delete('cuenta-bancaria', [BankAccountController::class, 'destroy'])->middleware('throttle:5,1')->name('admin.bank-account.destroy');
+    });
 });
 
 // --- Google Merchant Center product feed --- (not locale-prefixed: a feed
